@@ -7,7 +7,7 @@ const Footer = () => {
 
    <footer className='footer py-3 my-3'>
     <hr className='border-bottom'/>
-    <p className='text-light text-center'>&copy; 2026 -built with deication by abolagba</p>
+    <p className='text-light text-center'>&copy; 2026 -built with dedication by Abolagba</p>
 
    </footer>
    
