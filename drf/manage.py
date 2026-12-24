@@ -1,5 +1,13 @@
 #!/usr/bin/env python
-"""Django's command-line utility for administrative tasks."""
+"""Django's command-line utility for administrative tasks.
+
+Run from the drf/ folder (with the virtual environment active):
+    python manage.py runserver         -> start the API on http://127.0.0.1:8000
+    python manage.py makemigrations    -> turn model changes into migration files
+    python manage.py migrate           -> apply migrations to db.sqlite3
+    python manage.py createsuperuser   -> create an admin login for /admin/
+    python manage.py startapp <name>   -> create a new app (like accounts, api)
+"""
 import os
 import sys
 

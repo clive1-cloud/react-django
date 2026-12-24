@@ -1,3 +1,18 @@
+/* =====================================================================
+   AuthProvider.jsx  -- global login state shared by the whole app
+   ---------------------------------------------------------------------
+   Who uses it?
+     App.jsx           wraps everything in <AuthProvider>
+     Header.jsx        reads isLoggedIn (which buttons to show), calls setIsLoggedIn(false) on logout
+     Login.jsx         calls setIsLoggedIn(true) after Django returns the tokens
+     PrivateRoute.jsx  reads isLoggedIn to protect /dashboard
+     PublicRoute.jsx   reads isLoggedIn to keep logged-in users off /login and /register
+
+   Where do the tokens live?
+     localStorage keys 'accessToken' and 'refreshToken' (written by Login.jsx,
+     read by axioInstance.js, removed by Header.jsx on logout).
+   ===================================================================== */
+
 // useState: memory for a value
 // createContext: builds the "notice board"
 // useContext: lets a component read the notice board (used in other files)

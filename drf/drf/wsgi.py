@@ -7,6 +7,8 @@ For more information on this file, see
 https://docs.djangoproject.com/en/6.1/howto/deployment/wsgi/
 """
 
+# Only used in production by gunicorn/uWSGI (classic synchronous servers).
+# During development `python manage.py runserver` is used instead.
 import os
 
 from django.core.wsgi import get_wsgi_application

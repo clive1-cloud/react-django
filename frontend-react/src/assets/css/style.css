@@ -1,17 +1,28 @@
+/* =====================================================================
+   style.css -- custom global styles, imported once in App.jsx.
+   Bootstrap (loaded from a CDN in index.html) does most of the styling;
+   this file only adds the dark theme and the "sticky footer" layout.
+   ===================================================================== */
+
+/* dark page background behind everything */
 body{
     background-color: #212529;
 }
 
+/* custom card colour used by Main, Login and Register */
 .bg-light-dark{
     background-color:#2B2035;
 }
 
+/* #root is the div React draws into (index.html). Making it a full-height
+   column lets the footer sit at the bottom of the window. */
 #root{
     display: flex;
     flex-direction: column;
     min-height: 100vh;
 }
 
+/* the page content grows to fill the free space, pushing the footer down */
 .container{
     flex:1;
 }

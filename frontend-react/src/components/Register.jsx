@@ -5,6 +5,14 @@
    To reuse in another project, change only:
      1. API_URL (section 2)
      2. The field names in userData (they must match your Django serializer)
+
+   How it connects to the backend:
+     POST /api/v1/register/  ->  api/urls.py  ->  accounts/views.py RegisterView
+       ->  accounts/serializers.py UserSerializer (validates, hashes password)
+     201 Created  -> success message
+     400 Bad Request -> {field: [messages]} shown under each input
+   It is wrapped in <PublicRoute> in App.jsx (logged-in users are redirected).
+   After registering, the user still has to log in on /login to get tokens.
    ===================================================================== */
 
 
