@@ -1,0 +1,1009 @@
+sale_id,sale_date,brand,model,year,body_type,condition,fuel_type,transmission,mileage_km,list_price_ngn,discount_pct,sale_price_ngn,payment_method,city,salesperson,customer_rating
+S0001,2025-01-01,Kia,Rio,2018,Hatchback,Used,Petrol,Manual,110627,4840000,0,4840000,Bank transfer,Ibadan,Salesperson B,4
+S0002,2025-01-01,Toyota,RAV4,2017,SUV,Used,Petrol,Automatic,104293,10590000,0,10590000,Bank transfer,Lagos,Salesperson G,3
+S0003,2025-01-05,Toyota,Camry,2014,Sedan,Used,Petrol,Automatic,145754,6260000,5,5947000,Bank transfer,Port Harcourt,Salesperson A,4
+S0004,2025-01-06,Kia,Rio,2022,Hatchback,Used,Petrol,Manual,53484,8830000,0,8830000,Bank transfer,Abuja,Salesperson A,5
+S0005,2025-01-07,Toyota,Hilux,2020,Pickup,Used,Diesel,Automatic,75239,22520000,0,22520000,Bank transfer,Lagos,Salesperson A,4
+S0006,2025-01-10,Hyundai,Tucson,2025,SUV,New,Petrol,Automatic,,29380000,10,26442000,Financing,Lagos,Salesperson D,3
+S0007,2025-01-10,Toyota,Camry,2024,Sedan,New,Petrol,Automatic,135,25140000,0,25140000,Financing,Kano,Salesperson H,5
+S0008,2025-01-10,Honda,Accord,2017,Sedan,Used,Petrol,Automatic,134275,9160000,0,9160000,Cash,Kano,Salesperson G,5
+S0009,2025-01-11,Kia,Rio,2022,Hatchback,Used,Diesel,Automatic,41362,8020000,10,7218000,Bank transfer,Abuja,Salesperson C,4
+S0010,2025-01-12,Kia,Rio,2025,Hatchback,New,Petrol,Automatic,73,12520000,0,12520000,Cash,Ibadan,Salesperson C,5
+S0011,2025-01-12,Toyota,Corolla,2025,Sedan,New,Hybrid,Automatic,127,18930000,0,18930000,Financing,Lagos,Salesperson D,4
+S0012,2025-01-12,Ford,Ranger,2024,Pickup,New,Diesel,Automatic,58,37780000,7,35135400,Financing,Lagos,Salesperson E,4
+S0013,2025-01-12,Honda,CR-V,2021,SUV,Used,Petrol,Automatic,52610,17690000,0,17690000,Bank transfer,Kano,Salesperson B,4
+S0014,2025-01-13,Toyota,Corolla,2015,Sedan,Used,Petrol,Automatic,153038,5130000,0,5130000,Bank transfer,Ibadan,Salesperson C,3
+S0015,2025-01-13,Toyota,Hilux,2018,Pickup,Used,Diesel,Automatic,131979,18100000,7,16833000,Cash,Lagos,Salesperson B,4
+S0016,2025-01-14,Ford,Ranger,2017,Pickup,Used,Diesel,Automatic,97738,13700000,0,13700000,Cash,Lagos,Salesperson A,5
+S0017,2025-01-15,Honda,CR-V,2025,SUV,New,Petrol,Automatic,13,28770000,0,28770000,Bank transfer,Ibadan,Salesperson C,4
+S0018,2025-01-15,Kia,Rio,2016,Hatchback,Used,Petrol,Automatic,143688,3950000,7,3673500,Bank transfer,Lagos,Salesperson D,4
+S0019,2025-01-16,Honda,CR-V,2024,SUV,New,Petrol,Automatic,53,29430000,10,26487000,Bank transfer,Port Harcourt,Salesperson B,4
+S0020,2025-01-16,Toyota,Camry,2018,Sedan,Used,Petrol,Automatic,86311,10630000,0,10630000,Financing,Kano,Salesperson D,4
+S0021,2025-01-16,Toyota,Corolla,2021,Sedan,Used,Petrol,Automatic,56659,10610000,10,9549000,Bank transfer,Kano,Salesperson F,3
+S0022,2025-01-16,Kia,Sportage,2020,SUV,Used,Petrol,Automatic,76389,14330000,0,14330000,Financing,Kano,Salesperson F,4
+S0023,2025-01-17,Toyota,Corolla,2018,Sedan,Used,Petrol,Automatic,132188,7730000,5,7343500,Financing,Lagos,Salesperson B,4
+S0024,2025-01-17,Toyota,Hilux,2020,Pickup,Used,Diesel,Automatic,67071,22800000,7,21204000,Financing,Lagos,Salesperson G,4
+S0025,2025-01-18,Toyota,Corolla,2013,Sedan,Used,Petrol,Automatic,230212,3940000,5,3743000,Bank transfer,Lagos,Salesperson A,5
+S0026,2025-01-19,Kia,Rio,2015,Hatchback,Used,Petrol,Automatic,122666,3440000,7,3199200,Financing,Ibadan,Salesperson G,5
+S0027,2025-01-19,Toyota,Corolla,2024,Sedan,New,Diesel,Automatic,139,18550000,7,17251500,Cash,Port Harcourt,Salesperson G,5
+S0028,2025-01-20,Honda,CR-V,2018,SUV,Used,Petrol,Automatic,91081,12820000,0,12820000,Bank transfer,Ibadan,Salesperson A,4
+S0029,2025-01-21,Toyota,Corolla,2014,Sedan,Used,Hybrid,Automatic,153529,4390000,0,4390000,Financing,Lagos,Salesperson G,4
+S0030,2025-01-22,Toyota,Camry,2016,Sedan,Used,Petrol,Automatic,160414,8290000,0,8290000,Cash,Abuja,Salesperson H,1
+S0031,2025-01-23,Toyota,Camry,2024,Sedan,New,Petrol,Automatic,49,24640000,10,22176000,Bank transfer,Abuja,Salesperson A,4
+S0032,2025-01-24,Honda,Accord,2024,Sedan,New,Petrol,Automatic,132,23930000,10,21537000,Financing,Port Harcourt,Salesperson A,3
+S0033,2025-01-24,Kia,Rio,2015,Hatchback,Used,Petrol,Automatic,192398,3560000,2,3488800,Financing,Kano,Salesperson B,4
+S0034,2025-01-24,Kia,Rio,2018,Hatchback,Used,Petrol,Manual,108000,5340000,0,5340000,Financing,Abuja,Salesperson C,3
+S0035,2025-01-25,Toyota,RAV4,2019,SUV,Used,Petrol,Automatic,86587,14400000,3,13968000,Bank transfer,Ibadan,Salesperson D,5
+S0036,2025-01-25,Kia,Sportage,2025,SUV,New,Petrol,Automatic,75,25810000,0,25810000,Financing,Lagos,Salesperson A,1
+S0037,2025-01-26,Honda,CR-V,2016,SUV,Used,Petrol,Manual,177784,9840000,0,9840000,Cash,Lagos,Salesperson A,3
+S0038,2025-01-28,Kia,Sportage,2022,SUV,Used,Hybrid,Automatic,30549,18590000,0,18590000,Cash,Abuja,Salesperson F,4
+S0039,2025-01-28,Honda,Accord,2024,Sedan,New,Petrol,Automatic,134,25980000,0,25980000,Cash,Abuja,Salesperson H,4
+S0040,2025-01-29,Toyota,Camry,2019,Sedan,Used,Petrol,Automatic,62198,11730000,2,11495400,Bank transfer,Lagos,Salesperson A,4
+S0040,2025-01-29,Toyota,Camry,2019,Sedan,Used,Petrol,Automatic,62198,11730000,2,11495400,Bank transfer,Lagos,Salesperson A,4
+S0041,2025-01-30,Kia,Sportage,2025,SUV,New,Petrol,Automatic,9,27350000,7,25435500,Financing,Lagos,Salesperson B,5
+S0042,2025-01-31,Honda,CR-V,2019,SUV,Used,Petrol,Automatic,85712,13810000,5,13119500,Financing,Port Harcourt,Salesperson H,
+S0043,2025-01-31,Kia,Rio,2024,Hatchback,New,Petrol,Automatic,68,11990000,10,10791000,Bank transfer,Lagos,Salesperson A,3
+S0044,2025-01-31,Hyundai,Tucson,2020,SUV,Used,Petrol,Manual,71506,14150000,10,12735000,Cash,Abuja,Salesperson C,2
+S0045,2025-01-31,Honda,CR-V,2021,SUV,Used,Petrol,Automatic,77824,18460000,2,18090800,Financing,Abuja,Salesperson B,5
+S0045,2025-01-31,Honda,CR-V,2021,SUV,Used,Petrol,Automatic,77824,18460000,2,18090800,Financing,Abuja,Salesperson B,5
+S0046,2025-01-31,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,15,29740000,0,29740000,Financing,Ibadan,Salesperson C,4
+S0047,2025-02-02,Toyota,Hilux,2016,Pickup,Used,Diesel,Automatic,127777,13100000,0,13100000,Cash,Abuja,Salesperson C,4
+S0048,2025-02-04,Toyota,Hilux,2018,Pickup,Used,Diesel,Automatic,80983,17430000,0,17430000,Bank transfer,Lagos,Salesperson E,4
+S0049,2025-02-05,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,72,31050000,2,30429000,Cash,Kano,Salesperson F,3
+S0050,2025-02-05,Toyota,Camry,2021,Sedan,Used,Petrol,Automatic,62389,14690000,5,13955500,Financing,Lagos,Salesperson E,5
+S0051,2025-02-06,Honda,Accord,2024,Sedan,New,Petrol,Automatic,66,24970000,2,24470600,Cash,Lagos,Salesperson G,4
+S0051,2025-02-06,Honda,Accord,2024,Sedan,New,Petrol,Automatic,66,24970000,2,24470600,Cash,Lagos,Salesperson G,4
+S0052,2025-02-06,Hyundai,Elantra,2014,Sedan,Used,Petrol,Automatic,161538,4250000,0,4250000,Bank transfer,Abuja,Salesperson C,4
+S0053,2025-02-07,Kia,Sportage,2024,SUV,New,Petrol,Automatic,99,26500000,2,25970000,Bank transfer,Abuja,Salesperson A,5
+S0054,2025-02-08,Lexus,RX 350,2025,SUV,New,Petrol,Manual,60,55380000,5,52611000,Financing,Lagos,Salesperson E,2
+S0055,2025-02-08,Toyota,Hilux,2022,Pickup,Used,Diesel,Automatic,59440,28590000,5,27160500,Bank transfer,Kano,Salesperson D,4
+S0056,2025-02-08,Toyota,Camry,2019,Sedan,Used,Petrol,Automatic,60581,12660000,0,12660000,Financing,Lagos,Salesperson A,5
+S0057,2025-02-09,Toyota,Corolla,2016,Sedan,Used,Petrol,Automatic,129300,5690000,7,5291700,Bank transfer,Lagos,Salesperson E,2
+S0058,2025-02-10,Toyota,Corolla,2024,Sedan,New,Petrol,Automatic,149,18050000,0,18050000,Bank transfer,Ibadan,Salesperson A,4
+S0059,2025-02-11,Ford,Ranger,2022,Pickup,Used,Petrol,Automatic,38282,26980000,3,26170600,Bank transfer,Kano,Salesperson G,1
+S0060,2025-02-11,Toyota,Corolla,2018,Sedan,Used,Hybrid,Automatic,90129,7560000,10,6804000,Cash,Lagos,Salesperson D,3
+S0061,2025-02-12,Toyota,Corolla,2016,Sedan,Used,Petrol,Automatic,168970,6100000,0,6100000,Financing,Kano,Salesperson F,3
+S0062,2025-02-12,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,106,18910000,2,18531800,Bank transfer,Abuja,Salesperson E,4
+S0063,2025-02-13,Toyota,RAV4,2014,SUV,Used,Petrol,Automatic,165912,7600000,2,7448000,Financing,Port Harcourt,Salesperson B,5
+S0064,2025-02-13,Kia,Rio,2018,Hatchback,Used,Petrol,Automatic,122477,5280000,10,4752000,Bank transfer,Abuja,Salesperson F,3
+S0065,2025-02-15,Honda,Accord,2016,Sedan,Used,Petrol,Automatic,154258,7680000,3,7449600,Cash,Ibadan,Salesperson D,5
+S0066,2025-02-15,Kia,Rio,2016,Hatchback,Used,Petrol,Automatic,126169,4070000,3,3947900,Bank transfer,Port Harcourt,Salesperson D,4
+S0067,2025-02-16,Lexus,RX 350,2020,SUV,Used,Petrol,Automatic,68974,28220000,3,27373400,Bank transfer,Kano,Salesperson C,2
+S0068,2025-02-16,Hyundai,Tucson,2025,SUV,New,Petrol,Manual,54,27280000,0,27280000,Financing,Ibadan,Salesperson C,4
+S0069,2025-02-17,Toyota,RAV4,2018,SUV,Used,Hybrid,Automatic,110532,12530000,0,12530000,Bank transfer,Abuja,Salesperson C,4
+S0070,2025-02-18,Kia,Rio,2018,Hatchback,Used,Petrol,Automatic,138137,5340000,7,4966200,Cash,Abuja,Salesperson C,3
+S0071,2025-02-18,Toyota,Hilux,2025,Pickup,New,Diesel,Automatic,128,40490000,3,39275300,Cash,Port Harcourt,Salesperson B,1
+S0072,2025-02-20,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,109,30940000,7,28774200,Bank transfer,Lagos,Salesperson E,
+S0073,2025-02-21,Ford,Ranger,2015,Pickup,Used,Hybrid,Automatic,85698,10530000,0,10530000,Bank transfer,Lagos,Salesperson A,5
+S0074,2025-02-21,Toyota,RAV4,2022,SUV,Used,Hybrid,Automatic,35736,22110000,0,22110000,Bank transfer,Ibadan,Salesperson H,4
+S0075,2025-02-21,Kia,Rio,2021,Hatchback,Used,Petrol,Manual,72672,7800000,7,7254000,Cash,Abuja,Salesperson D,4
+S0076,2025-02-23,Hyundai,Tucson,2018,SUV,Used,Petrol,Automatic,95591,11870000,5,11276500,Bank transfer,Lagos,Salesperson F,4
+S0077,2025-02-23,Toyota,Camry,2025,Sedan,New,Petrol,Automatic,59,24590000,0,24590000,Cash,Lagos,Salesperson C,4
+S0078,2025-02-24,Toyota,Camry,2024,Sedan,New,Petrol,Automatic,133,24600000,0,24600000,Financing,Lagos,Salesperson C,4
+S0079,2025-03-01,Hyundai,Tucson,2024,SUV,New,Petrol,Automatic,115,27910000,2,27351800,Financing,Ibadan,Salesperson B,4
+S0080,2025-03-02,Ford,Ranger,2025,Pickup,New,Diesel,Automatic,96,40120000,0,40120000,Bank transfer,Abuja,Salesperson D,4
+S0081,2025-03-03,Toyota,RAV4,2016,SUV,Used,Petrol,Automatic,100046,9360000,10,8424000,Financing,Abuja,Salesperson G,4
+S0082,2025-03-03,Honda,CR-V,2022,SUV,Used,Petrol,Automatic,44644,20510000,10,18459000,Bank transfer,Kano,Salesperson C,4
+S0083,2025-03-04,Toyota,RAV4,2024,SUV,New,Petrol,Manual,53,31880000,7,29648400,Financing,Ibadan,Salesperson B,3
+S0084,2025-03-05,Kia,Rio,2020,Hatchback,Used,Petrol,Automatic,87811,6610000,3,6411700,Bank transfer,Lagos,Salesperson F,4
+S0085,2025-03-06,Honda,Accord,2019,Sedan,Used,Petrol,Automatic,61732,11590000,2,11358200,Financing,Abuja,Salesperson D,2
+S0086,2025-03-07,Honda,Accord,2025,Sedan,New,Petrol,Automatic,43,25930000,0,25930000,Bank transfer,Ibadan,Salesperson E,3
+S0087,2025-03-07,Toyota,Camry,2013,Sedan,Used,Petrol,Automatic,139240,5330000,2,5223400,Financing,Kano,Salesperson G,4
+S0088,2025-03-09,Kia,Rio,2018,Hatchback,Used,Petrol,Automatic,110208,5210000,2,5105800,Cash,Port Harcourt,Salesperson H,2
+S0089,2025-03-10,Toyota,RAV4,2024,SUV,New,Hybrid,Automatic,96,30280000,0,30280000,Bank transfer,Lagos,Salesperson E,5
+S0090,2025-03-10,Toyota,Camry,2024,Sedan,New,Petrol,Automatic,113,25610000,7,23817300,Cash,Lagos,Salesperson G,3
+S0091,2025-03-12,Honda,CR-V,2024,SUV,New,Petrol,Automatic,25,30640000,10,27576000,Cash,Abuja,Salesperson D,4
+S0092,2025-03-12,Toyota,Corolla,2018,Sedan,Used,Petrol,Automatic,78433,7350000,0,7350000,Bank transfer,Lagos,Salesperson E,4
+S0093,2025-03-13,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,144,31590000,10,28431000,Bank transfer,Lagos,Salesperson F,5
+S0094,2025-03-14,Kia,Rio,2020,Hatchback,Used,Petrol,Automatic,63891,6570000,5,6241500,Bank transfer,Port Harcourt,Salesperson A,5
+S0095,2025-03-14,Lexus,RX 350,2016,SUV,Used,Hybrid,Automatic,117166,17490000,0,17490000,Bank transfer,Abuja,Salesperson D,4
+S0096,2025-03-15,Honda,CR-V,2020,SUV,Used,Petrol,Automatic,79408,15860000,0,15860000,Cash,Abuja,Salesperson E,
+S0097,2025-03-16,Lexus,RX 350,2021,SUV,Used,Hybrid,Manual,53623,32470000,5,30846500,Cash,Lagos,Salesperson B,5
+S0098,2025-03-16,Toyota,Corolla,2013,Sedan,Used,Petrol,Automatic,188545,3810000,2,3733800,Bank transfer,Lagos,Salesperson D,3
+S0099,2025-03-16,Toyota,Hilux,2025,Pickup,New,Diesel,Automatic,120,40340000,0,40340000,Cash,Ibadan,Salesperson C,3
+S0100,2025-03-17,Honda,CR-V,2025,SUV,New,Petrol,Automatic,110,31160000,2,30536800,Bank transfer,Port Harcourt,Salesperson C,3
+S0101,2025-03-17,Honda,CR-V,2015,SUV,Used,Petrol,Automatic,125517,8500000,0,8500000,Bank transfer,Abuja,Salesperson G,4
+S0102,2025-03-17,Honda,Accord,2014,Sedan,Used,Petrol,Automatic,246563,6460000,0,6460000,Bank transfer,Lagos,Salesperson F,2
+S0103,2025-03-18,Kia,Rio,2016,Hatchback,Used,Petrol,Automatic,128232,3870000,0,3870000,Bank transfer,Ibadan,Salesperson B,5
+S0104,2025-03-18,Toyota,Corolla,2019,Sedan,Used,Petrol,Automatic,97754,8610000,10,7749000,Bank transfer,Lagos,Salesperson F,5
+S0105,2025-03-18,Toyota,RAV4,2017,SUV,Used,Petrol,Automatic,128832,11500000,0,11500000,Bank transfer,Port Harcourt,Salesperson A,5
+S0106,2025-03-18,Toyota,Camry,2016,Sedan,Used,Petrol,Automatic,119360,8370000,5,7951500,Bank transfer,Lagos,Salesperson D,
+S0107,2025-03-19,Toyota,RAV4,2025,SUV,New,Hybrid,Automatic,78,31530000,0,31530000,Bank transfer,Lagos,Salesperson C,5
+S0108,2025-03-19,Hyundai,Elantra,2025,Sedan,New,Petrol,Automatic,144,15990000,10,14391000,Financing,Ibadan,Salesperson B,3
+S0109,2025-03-20,Toyota,Corolla,2020,Sedan,Used,Petrol,Manual,63238,9690000,0,9690000,Bank transfer,Ibadan,Salesperson F,4
+S0110,2025-03-20,Honda,CR-V,2025,SUV,New,Hybrid,Automatic,106,29320000,0,29320000,Bank transfer,Abuja,Salesperson B,3
+S0111,2025-03-21,Toyota,RAV4,2016,SUV,Used,Petrol,Manual,155428,10320000,2,10113600,Bank transfer,Port Harcourt,Salesperson G,4
+S0112,2025-03-21,Honda,Accord,2020,Sedan,Used,Petrol,Automatic,76908,12430000,0,12430000,Financing,Port Harcourt,Salesperson H,4
+S0113,2025-03-21,Kia,Sportage,2013,SUV,Used,Petrol,Automatic,148468,5580000,7,5189400,Bank transfer,Lagos,Salesperson G,4
+S0114,2025-03-22,Toyota,Camry,2024,Sedan,New,Petrol,Automatic,101,25200000,2,24696000,Bank transfer,Kano,Salesperson H,4
+S0115,2025-03-22,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,83,18500000,0,18500000,Bank transfer,Abuja,Salesperson F,
+S0116,2025-03-24,Honda,Accord,2017,Sedan,Used,Hybrid,Automatic,123734,9300000,2,9114000,Bank transfer,Lagos,Salesperson C,5
+S0117,2025-03-25,Honda,CR-V,2017,SUV,Used,Petrol,Automatic,109779,11030000,5,10478500,Financing,Abuja,Salesperson E,3
+S0118,2025-03-26,Toyota,RAV4,2024,SUV,New,Petrol,Automatic,80,30210000,0,30210000,Cash,Port Harcourt,Salesperson C,5
+S0119,2025-03-27,Toyota,Camry,2020,Sedan,Used,Petrol,Automatic,60474,14110000,3,13686700,Financing,Port Harcourt,Salesperson D,4
+S0120,2025-03-27,Hyundai,Elantra,2025,Sedan,New,Petrol,Automatic,134,16530000,5,15703500,Bank transfer,Abuja,Salesperson B,4
+S0121,2025-03-27,Toyota,Corolla,2021,Sedan,Used,Petrol,Automatic,50460,10690000,5,10155500,Cash,Port Harcourt,Salesperson B,3
+S0122,2025-03-28,Toyota,Hilux,2025,Pickup,New,Petrol,Automatic,116,42140000,0,42140000,Bank transfer,Kano,Salesperson B,4
+S0123,2025-03-28,Honda,Accord,2024,Sedan,New,Petrol,Automatic,12,25170000,0,25170000,Bank transfer,Port Harcourt,Salesperson C,5
+S0124,2025-03-28,Ford,Ranger,2016,Pickup,Used,Hybrid,Automatic,140003,12640000,5,12008000,Bank transfer,Kano,Salesperson A,2
+S0125,2025-03-29,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,111,29260000,0,29260000,Bank transfer,Port Harcourt,Salesperson B,1
+S0126,2025-03-30,Toyota,Corolla,2016,Sedan,Used,Petrol,Automatic,132833,6090000,7,5663700,Bank transfer,Ibadan,Salesperson D,3
+S0127,2025-03-30,Honda,CR-V,2017,SUV,Used,Petrol,Automatic,97844,10990000,7,10220700,Bank transfer,Abuja,Salesperson F,3
+S0128,2025-03-31,Hyundai,Elantra,2013,Sedan,Used,Petrol,Automatic,175559,3680000,3,3569600,Bank transfer,Lagos,Salesperson F,5
+S0129,2025-03-31,Toyota,Camry,2025,Sedan,New,Petrol,Automatic,143,24730000,2,24235400,Bank transfer,Lagos,Salesperson F,2
+S0130,2025-03-31,Toyota,Corolla,2020,Sedan,Used,Petrol,Automatic,55475,9450000,2,9261000,Bank transfer,Port Harcourt,Salesperson H,5
+S0131,2025-03-31,Ford,Ranger,2025,Pickup,New,Hybrid,Automatic,102,42180000,7,39227400,Bank transfer,Ibadan,Salesperson D,5
+S0132,2025-04-01,Toyota,RAV4,2020,SUV,Used,Hybrid,Automatic,85877,16960000,5,16112000,Cash,Port Harcourt,Salesperson H,4
+S0133,2025-04-02,Hyundai,Tucson,2020,SUV,Used,Petrol,Automatic,80362,14220000,5,13509000,Bank transfer,Abuja,Salesperson E,4
+S0134,2025-04-03,Honda,CR-V,2014,SUV,Used,Petrol,Automatic,160232,7140000,0,7140000,Cash,Lagos,Salesperson C,3
+S0135,2025-04-03,Toyota,RAV4,2018,SUV,Used,Petrol,Automatic,60820,12820000,5,12179000,Bank transfer,Lagos,Salesperson H,5
+S0136,2025-04-03,Toyota,Corolla,2016,Sedan,Used,Petrol,Automatic,140858,5890000,3,5713300,Bank transfer,Lagos,Salesperson A,1
+S0137,2025-04-05,Toyota,Hilux,2013,Pickup,Used,Diesel,Manual,156906,8710000,0,8710000,Bank transfer,Ibadan,Salesperson F,5
+S0138,2025-04-06,Toyota,Camry,2020,Sedan,Used,Petrol,Automatic,61253,13480000,7,12536400,Bank transfer,Kano,Salesperson H,3
+S0139,2025-04-07,Ford,Ranger,2020,Pickup,Used,Hybrid,Automatic,56120,22170000,0,22170000,Bank transfer,Abuja,Salesperson F,3
+S0140,2025-04-08,Toyota,Corolla,2017,Sedan,Used,Petrol,Manual,126085,6640000,0,6640000,Bank transfer,Lagos,Salesperson A,4
+S0141,2025-04-08,Toyota,Hilux,2013,Pickup,Used,Petrol,Automatic,164808,9060000,10,8154000,Cash,Abuja,Salesperson A,2
+S0142,2025-04-09,Kia,Rio,2024,Hatchback,New,Petrol,Automatic,15,12130000,0,12130000,Financing,Abuja,Salesperson H,3
+S0143,2025-04-10,Toyota,RAV4,2014,SUV,Used,Petrol,Automatic,168365,7450000,2,7301000,Bank transfer,Lagos,Salesperson C,5
+S0144,2025-04-10,Kia,Rio,2018,Hatchback,Used,Petrol,Automatic,109140,5300000,3,5141000,Financing,Kano,Salesperson F,4
+S0145,2025-04-10,Hyundai,Elantra,2016,Sedan,Used,Hybrid,Automatic,119053,5660000,0,5660000,Bank transfer,Lagos,Salesperson G,4
+S0146,2025-04-10,Toyota,Camry,2018,Sedan,Used,Petrol,Automatic,134198,10150000,0,10150000,Bank transfer,Port Harcourt,Salesperson A,4
+S0147,2025-04-11,Ford,Ranger,2015,Pickup,Used,Petrol,Manual,146063,10770000,5,10231500,Bank transfer,Kano,Salesperson D,4
+S0148,2025-04-11,Kia,Rio,2014,Hatchback,Used,Petrol,Automatic,131387,3130000,0,3130000,Financing,Lagos,Salesperson A,5
+S0149,2025-04-12,Toyota,RAV4,2013,SUV,Used,Petrol,Automatic,196890,6530000,10,5877000,Bank transfer,Abuja,Salesperson H,2
+S0150,2025-04-13,Toyota,Corolla,2022,Sedan,Used,Hybrid,Automatic,30343,12230000,2,11985400,Bank transfer,Lagos,Salesperson F,2
+S0151,2025-04-13,Toyota,RAV4,2014,SUV,Used,Hybrid,Automatic,174195,7520000,7,6993600,Financing,Lagos,Salesperson G,4
+S0152,2025-04-14,Hyundai,Elantra,2014,Sedan,Used,Petrol,Automatic,192031,4170000,3,4044900,Cash,Lagos,Salesperson C,5
+S0153,2025-04-14,Toyota,Corolla,2024,Sedan,New,Petrol,Automatic,86,17990000,0,17990000,Bank transfer,Lagos,Salesperson H,3
+S0154,2025-04-15,Toyota,Camry,2014,Sedan,Used,Petrol,Automatic,94986,6040000,3,5858800,Financing,Kano,Salesperson H,4
+S0155,2025-04-17,Hyundai,Tucson,2019,SUV,Used,Petrol,Automatic,79587,12300000,0,12300000,Bank transfer,Lagos,Salesperson G,5
+S0156,2025-04-18,Honda,CR-V,2025,SUV,New,Hybrid,Automatic,129,31750000,5,30162500,Bank transfer,Lagos,Salesperson G,5
+S0157,2025-04-19,Kia,Sportage,2025,SUV,New,Petrol,Automatic,28,27670000,10,24903000,Bank transfer,Abuja,Salesperson D,4
+S0158,2025-04-21,Toyota,Hilux,2025,Pickup,New,Diesel,Automatic,121,43180000,10,38862000,Bank transfer,Ibadan,Salesperson G,5
+S0159,2025-04-21,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,121,18360000,3,17809200,Bank transfer,Kano,Salesperson F,4
+S0160,2025-04-21,Toyota,Hilux,2017,Pickup,Used,Petrol,Automatic,89852,15590000,3,15122300,Financing,Lagos,Salesperson D,5
+S0161,2025-04-22,Toyota,Hilux,2022,Pickup,Used,Diesel,Automatic,52427,28250000,5,26837500,Bank transfer,Port Harcourt,Salesperson G,4
+S0162,2025-04-22,Lexus,RX 350,2024,SUV,New,Petrol,Automatic,135,57970000,3,56230900,Financing,Lagos,Salesperson H,4
+S0163,2025-04-22,Toyota,RAV4,2016,SUV,Used,Petrol,Automatic,88618,10020000,0,10020000,Bank transfer,Kano,Salesperson A,5
+S0164,2025-04-26,Toyota,RAV4,2021,SUV,Used,Petrol,Automatic,75054,17850000,5,16957500,Bank transfer,Lagos,Salesperson A,4
+S0165,2025-04-26,Toyota,Hilux,2018,Pickup,Used,Diesel,Automatic,106499,17420000,2,17071600,Financing,Abuja,Salesperson A,5
+S0166,2025-04-27,Toyota,Camry,2013,Sedan,Used,Petrol,Automatic,245516,5850000,2,5733000,Bank transfer,Ibadan,Salesperson D,5
+S0167,2025-04-28,Hyundai,Tucson,2024,SUV,New,Petrol,Automatic,134,29640000,2,29047200,Bank transfer,Abuja,Salesperson F,5
+S0168,2025-04-28,Kia,Sportage,2025,SUV,New,Petrol,Manual,48,26910000,5,25564500,Financing,Lagos,Salesperson F,2
+S0169,2025-04-28,Honda,Accord,2021,Sedan,Used,Petrol,Automatic,63894,15470000,0,15470000,Bank transfer,Kano,Salesperson G,2
+S0170,2025-04-28,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,146,18000000,0,18000000,Bank transfer,Lagos,Salesperson A,4
+S0171,2025-04-29,Toyota,RAV4,2024,SUV,New,Petrol,Automatic,81,30110000,0,30110000,Cash,Lagos,Salesperson C,5
+S0172,2025-04-29,Honda,Accord,2018,Sedan,Used,Petrol,Automatic,63452,10670000,10,9603000,Bank transfer,Lagos,Salesperson E,4
+S0173,2025-04-29,Honda,Accord,2019,Sedan,Used,Petrol,Automatic,79647,11310000,3,10970700,Financing,Abuja,Salesperson E,4
+S0174,2025-04-30,Toyota,RAV4,2014,SUV,Used,Petrol,Automatic,144503,7820000,10,7038000,Bank transfer,Abuja,Salesperson D,2
+S0175,2025-04-30,Toyota,Camry,2014,Sedan,Used,Petrol,Automatic,118709,6320000,3,6130400,Bank transfer,Kano,Salesperson B,1
+S0176,2025-05-01,Toyota,Camry,2021,Sedan,Used,Petrol,Automatic,25666,16330000,0,16330000,Bank transfer,Ibadan,Salesperson H,3
+S0177,2025-05-01,Honda,Accord,2017,Sedan,Used,Petrol,Automatic,143432,9520000,0,9520000,Financing,Abuja,Salesperson D,5
+S0178,2025-05-01,Toyota,RAV4,2014,SUV,Used,Petrol,Automatic,75559,7310000,2,7163800,Financing,Lagos,Salesperson A,5
+S0179,2025-05-03,Hyundai,Tucson,2022,SUV,Used,Petrol,Manual,41425,19630000,10,17667000,Financing,Ibadan,Salesperson C,4
+S0180,2025-05-03,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,149,18070000,3,17527900,Bank transfer,Port Harcourt,Salesperson A,3
+S0181,2025-05-05,Toyota,RAV4,2021,SUV,Used,Hybrid,Automatic,67058,18000000,3,17460000,Cash,Abuja,Salesperson G,5
+S0182,2025-05-06,Toyota,RAV4,2024,SUV,New,Petrol,Automatic,130,31330000,0,31330000,Cash,Kano,Salesperson F,4
+S0183,2025-05-07,Toyota,Hilux,2013,Pickup,Used,Diesel,Automatic,189305,8710000,0,8710000,Bank transfer,Lagos,Salesperson D,4
+S0184,2025-05-08,Toyota,Corolla,2022,Sedan,Used,Petrol,Automatic,51058,12190000,7,11336700,Financing,Port Harcourt,Salesperson A,4
+S0185,2025-05-10,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,12,17930000,7,16674900,Cash,Lagos,Salesperson A,4
+S0186,2025-05-10,Toyota,Camry,2024,Sedan,New,Petrol,Automatic,33,25800000,0,25800000,Cash,Abuja,Salesperson G,4
+S0187,2025-05-11,Toyota,Hilux,2021,Pickup,Used,Diesel,Manual,68605,24850000,10,22365000,Cash,Ibadan,Salesperson A,4
+S0188,2025-05-11,Kia,Rio,2018,Hatchback,Used,Petrol,Manual,56916,4880000,7,4538400,Financing,Lagos,Salesperson A,
+S0189,2025-05-12,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,52,31480000,5,29906000,Financing,Port Harcourt,Salesperson F,4
+S0190,2025-05-13,Hyundai,Elantra,2013,Sedan,Used,Hybrid,Automatic,157811,3840000,3,3724800,Bank transfer,Kano,Salesperson C,3
+S0191,2025-05-13,Honda,Accord,2025,Sedan,New,Petrol,Manual,116,25390000,3,24628300,Bank transfer,Lagos,Salesperson A,3
+S0192,2025-05-14,Toyota,RAV4,2019,SUV,Used,Petrol,Automatic,76436,14190000,5,13480500,Bank transfer,Abuja,Salesperson E,4
+S0193,2025-05-15,Honda,Accord,2024,Sedan,New,Petrol,Automatic,64,25900000,0,25900000,Financing,Abuja,Salesperson F,4
+S0194,2025-05-15,Toyota,Camry,2015,Sedan,Used,Diesel,Automatic,143850,7270000,0,7270000,Financing,Lagos,Salesperson C,5
+S0195,2025-05-16,Toyota,Hilux,2014,Pickup,Used,Diesel,Manual,159798,10510000,0,10510000,Cash,Port Harcourt,Salesperson E,5
+S0196,2025-05-17,Honda,CR-V,2017,SUV,Used,Petrol,Automatic,88948,11360000,0,11360000,Bank transfer,Lagos,Salesperson C,5
+S0197,2025-05-17,Toyota,Camry,2025,Sedan,New,Petrol,Automatic,93,27310000,5,25944500,Financing,Abuja,Salesperson D,5
+S0198,2025-05-18,Hyundai,Elantra,2018,Sedan,Used,Petrol,Automatic,88815,6880000,2,6742400,Bank transfer,Abuja,Salesperson C,4
+S0199,2025-05-18,Toyota,Corolla,2024,Sedan,New,Petrol,Automatic,29,19590000,3,19002300,Bank transfer,Lagos,Salesperson H,5
+S0200,2025-05-18,Hyundai,Elantra,2021,Sedan,Used,Petrol,Automatic,63392,10810000,0,10810000,Financing,Kano,Salesperson H,3
+S0201,2025-05-18,Toyota,Hilux,2020,Pickup,Used,Diesel,Automatic,63210,21810000,2,21373800,Cash,Lagos,Salesperson C,3
+S0202,2025-05-19,Kia,Sportage,2021,SUV,Used,Petrol,Automatic,63429,16320000,0,16320000,Bank transfer,Lagos,Salesperson A,4
+S0203,2025-05-20,Toyota,Corolla,2021,Sedan,Used,Diesel,Automatic,29046,10870000,7,10109100,Bank transfer,Lagos,Salesperson C,4
+S0204,2025-05-20,Toyota,RAV4,2019,SUV,Used,Petrol,Automatic,74007,14870000,0,14870000,Bank transfer,Lagos,Salesperson A,5
+S0205,2025-05-20,Kia,Sportage,2022,SUV,Used,Petrol,Automatic,47697,19160000,3,18585200,Bank transfer,Lagos,Salesperson E,5
+S0206,2025-05-20,Toyota,RAV4,2019,SUV,Used,Petrol,Automatic,77853,14330000,0,14330000,Bank transfer,Abuja,Salesperson H,4
+S0207,2025-05-21,Toyota,Hilux,2025,Pickup,New,Diesel,Automatic,37,39930000,7,37134900,Bank transfer,Abuja,Salesperson F,3
+S0208,2025-05-22,Toyota,Camry,2014,Sedan,Used,Petrol,Automatic,198811,6510000,3,6314700,Bank transfer,Lagos,Salesperson B,5
+S0209,2025-05-24,Toyota,Camry,2013,Sedan,Used,Petrol,Manual,127012,5530000,0,5530000,Bank transfer,Abuja,Salesperson E,5
+S0210,2025-05-24,Honda,Accord,2025,Sedan,New,Petrol,Manual,95,25600000,2,25088000,Financing,Lagos,Salesperson H,1
+S0211,2025-05-24,Hyundai,Elantra,2017,Sedan,Used,Petrol,Automatic,116287,6050000,0,6050000,Cash,Abuja,Salesperson H,4
+S0212,2025-05-25,Toyota,Corolla,2017,Sedan,Used,Petrol,Manual,120082,6460000,0,6460000,Financing,Abuja,Salesperson C,4
+S0213,2025-05-25,Hyundai,Elantra,2025,Sedan,New,Petrol,Automatic,133,16170000,7,15038100,Bank transfer,Lagos,Salesperson E,5
+S0214,2025-05-26,Kia,Rio,2015,Hatchback,Used,Petrol,Automatic,167447,3320000,7,3087600,Financing,Abuja,Salesperson H,2
+S0215,2025-05-27,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,84,17640000,0,17640000,Bank transfer,Port Harcourt,Salesperson F,2
+S0216,2025-05-27,Toyota,RAV4,2015,SUV,Used,Diesel,Automatic,169246,8680000,0,8680000,Bank transfer,Abuja,Salesperson C,4
+S0217,2025-05-28,Honda,Accord,2024,Sedan,New,Petrol,Automatic,15,24270000,10,21843000,Cash,Abuja,Salesperson H,1
+S0218,2025-05-30,Lexus,RX 350,2016,SUV,Used,Petrol,Automatic,113514,17740000,10,15966000,Financing,Kano,Salesperson D,4
+S0219,2025-05-31,Toyota,RAV4,2021,SUV,Used,Petrol,Manual,50254,19510000,10,17559000,Cash,Lagos,Salesperson F,4
+S0220,2025-06-02,Honda,Accord,2017,Sedan,Used,Hybrid,Automatic,127744,9480000,5,9006000,Cash,Abuja,Salesperson F,5
+S0221,2025-06-04,Honda,CR-V,2019,SUV,Used,Petrol,Automatic,69437,14500000,0,14500000,Cash,Port Harcourt,Salesperson A,4
+S0222,2025-06-07,Kia,Rio,2020,Hatchback,Used,Petrol,Automatic,80496,6550000,2,6419000,Financing,Lagos,Salesperson G,4
+S0223,2025-06-07,Kia,Rio,2018,Hatchback,Used,Petrol,Automatic,122575,4830000,10,4347000,Financing,Lagos,Salesperson B,5
+S0224,2025-06-08,Honda,CR-V,2021,SUV,Used,Petrol,Automatic,77610,17340000,2,16993200,Bank transfer,Ibadan,Salesperson F,
+S0225,2025-06-08,Kia,Sportage,2014,SUV,Used,Petrol,Automatic,,6250000,3,6062500,Bank transfer,Kano,Salesperson G,2
+S0226,2025-06-09,Toyota,Camry,2017,Sedan,Used,Petrol,Automatic,93886,9660000,3,9370200,Bank transfer,Abuja,Salesperson E,4
+S0227,2025-06-10,Honda,Accord,2024,Sedan,New,Petrol,Automatic,101,23780000,0,23780000,Cash,Lagos,Salesperson H,4
+S0228,2025-06-11,Hyundai,Tucson,2025,SUV,New,Petrol,Automatic,118,28120000,0,28120000,Financing,Abuja,Salesperson H,2
+S0229,2025-06-11,Toyota,Hilux,2024,Pickup,New,Hybrid,Manual,41,42880000,10,38592000,Financing,Abuja,Salesperson A,5
+S0230,2025-06-12,Kia,Rio,2014,Hatchback,Used,Petrol,Automatic,179830,3210000,0,3210000,Cash,Abuja,Salesperson E,3
+S0231,2025-06-13,Hyundai,Tucson,2018,SUV,Used,Petrol,Automatic,114452,11210000,7,10425300,Bank transfer,Lagos,Salesperson H,5
+S0232,2025-06-13,Toyota,Corolla,2014,Sedan,Used,Petrol,Automatic,133233,4300000,10,3870000,Cash,Ibadan,Salesperson H,3
+S0233,2025-06-13,Honda,Accord,2025,Sedan,New,Petrol,Automatic,51,24500000,7,22785000,Cash,Lagos,Salesperson A,5
+S0234,2025-06-13,Ford,Ranger,2019,Pickup,Used,Diesel,Automatic,86855,19500000,10,17550000,Financing,Lagos,Salesperson A,3
+S0235,2025-06-14,Ford,Ranger,2022,Pickup,Used,Diesel,Automatic,39231,27780000,0,27780000,Financing,Lagos,Salesperson B,4
+S0236,2025-06-18,Toyota,RAV4,2013,SUV,Used,Hybrid,Automatic,121210,6900000,3,6693000,Bank transfer,Port Harcourt,Salesperson C,3
+S0237,2025-06-19,Lexus,RX 350,2025,SUV,New,Petrol,Automatic,34,57970000,7,53912100,Bank transfer,Lagos,Salesperson A,2
+S0238,2025-06-20,Toyota,Corolla,2015,Sedan,Used,Petrol,Automatic,158505,4870000,10,4383000,Bank transfer,Abuja,Salesperson A,4
+S0239,2025-06-23,Toyota,Corolla,2016,Sedan,Used,Petrol,Manual,117217,5820000,0,5820000,Financing,Ibadan,Salesperson C,3
+S0240,2025-06-23,Toyota,Hilux,2020,Pickup,Used,Diesel,Automatic,77388,22630000,0,22630000,Cash,Lagos,Salesperson C,4
+S0241,2025-06-23,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,145,32530000,10,29277000,Financing,Ibadan,Salesperson H,4
+S0242,2025-06-26,Toyota,Corolla,2020,Sedan,Used,Petrol,Automatic,88462,9600000,0,9600000,Bank transfer,Abuja,Salesperson D,5
+S0243,2025-06-27,Kia,Rio,2015,Hatchback,Used,Petrol,Automatic,118696,3650000,7,3394500,Financing,Lagos,Salesperson G,4
+S0244,2025-06-29,Toyota,Corolla,2013,Sedan,Used,Petrol,Automatic,167666,3810000,7,3543300,Bank transfer,Port Harcourt,Salesperson E,3
+S0245,2025-06-30,Toyota,Corolla,2024,Sedan,New,Petrol,Automatic,91,18470000,3,17915900,Bank transfer,Ibadan,Salesperson C,5
+S0246,2025-06-30,Hyundai,Tucson,2025,SUV,New,Petrol,Automatic,68,28830000,0,28830000,Bank transfer,Abuja,Salesperson G,5
+S0247,2025-07-01,Honda,Accord,2024,Sedan,New,Petrol,Automatic,103,25970000,0,25970000,Bank transfer,Abuja,Salesperson F,5
+S0248,2025-07-01,Lexus,RX 350,2019,SUV,Used,Diesel,Automatic,106959,26730000,3,25928100,Bank transfer,Ibadan,Salesperson H,2
+S0249,2025-07-02,Ford,Ranger,2025,Pickup,New,Diesel,Automatic,38,37890000,10,34101000,Bank transfer,Lagos,Salesperson A,5
+S0250,2025-07-03,Hyundai,Elantra,2025,Sedan,New,Petrol,Automatic,111,16650000,0,16650000,Bank transfer,Lagos,Salesperson E,4
+S0250,2025-07-03,Hyundai,Elantra,2025,Sedan,New,Petrol,Automatic,111,16650000,0,16650000,Bank transfer,Lagos,Salesperson E,4
+S0251,2025-07-05,Kia,Rio,2019,Hatchback,Used,Petrol,Automatic,97222,5520000,10,4968000,Cash,Abuja,Salesperson G,5
+S0252,2025-07-05,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,9,29690000,0,29690000,Bank transfer,Abuja,Salesperson F,4
+S0253,2025-07-05,Toyota,Camry,2015,Sedan,Used,Petrol,Automatic,143274,6830000,0,6830000,Bank transfer,Ibadan,Salesperson D,3
+S0254,2025-07-06,Toyota,Camry,2021,Sedan,Used,Petrol,Automatic,73276,14750000,5,14012500,Cash,Port Harcourt,Salesperson A,5
+S0255,2025-07-07,Toyota,RAV4,2024,SUV,New,Petrol,Automatic,16,29900000,7,27807000,Bank transfer,Lagos,Salesperson E,2
+S0256,2025-07-08,Toyota,Hilux,2018,Pickup,Used,Diesel,Automatic,92868,17040000,0,17040000,Financing,Lagos,Salesperson G,4
+S0257,2025-07-08,Hyundai,Tucson,2015,SUV,Used,Petrol,Manual,153306,7780000,3,7546600,Bank transfer,Lagos,Salesperson A,4
+S0257,2025-07-08,Hyundai,Tucson,2015,SUV,Used,Petrol,Manual,153306,7780000,3,7546600,Bank transfer,Lagos,Salesperson A,4
+S0258,2025-07-09,Toyota,Corolla,2015,Sedan,Used,Hybrid,Automatic,169712,5390000,7,5012700,Cash,Abuja,Salesperson D,5
+S0259,2025-07-09,Toyota,Camry,2017,Sedan,Used,Hybrid,Automatic,130818,9320000,0,9320000,Bank transfer,Lagos,Salesperson E,4
+S0260,2025-07-10,Kia,Rio,2020,Hatchback,Used,Petrol,Automatic,55672,6660000,10,5994000,Cash,Ibadan,Salesperson H,5
+S0261,2025-07-11,Toyota,Camry,2019,Sedan,Used,Petrol,Manual,85060,12000000,10,10800000,Bank transfer,Abuja,Salesperson E,5
+S0262,2025-07-12,Kia,Sportage,2018,SUV,Used,Hybrid,Manual,117856,10770000,0,10770000,Bank transfer,Abuja,Salesperson B,4
+S0263,2025-07-13,Lexus,RX 350,2015,SUV,Used,Petrol,Automatic,170346,15970000,10,14373000,Financing,Lagos,Salesperson G,5
+S0263,2025-07-13,Lexus,RX 350,2015,SUV,Used,Petrol,Automatic,170346,15970000,10,14373000,Financing,Lagos,Salesperson G,5
+S0264,2025-07-14,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,52602,8560000,0,8560000,Cash,Lagos,Salesperson B,5
+S0265,2025-07-14,Honda,CR-V,2024,SUV,New,Petrol,Automatic,144,28370000,2,27802600,Bank transfer,Lagos,Salesperson B,3
+S0266,2025-07-14,Toyota,Corolla,2016,Sedan,Used,Petrol,Automatic,153161,5830000,2,5713400,Financing,Ibadan,Salesperson C,4
+S0267,2025-07-14,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,56,32530000,3,31554100,Bank transfer,Lagos,Salesperson D,5
+S0268,2025-07-14,Toyota,RAV4,2013,SUV,Used,Petrol,Automatic,144305,6310000,0,6310000,Cash,Abuja,Salesperson D,2
+S0269,2025-07-14,Toyota,Camry,2015,Sedan,Used,Petrol,Manual,145895,7620000,0,7620000,Bank transfer,Abuja,Salesperson F,2
+S0270,2025-07-14,Honda,CR-V,2024,SUV,New,Petrol,Automatic,47,30790000,2,30174200,Cash,Lagos,Salesperson E,4
+S0271,2025-07-15,Honda,CR-V,2020,SUV,Used,Petrol,Automatic,89106,15940000,2,15621200,Bank transfer,Lagos,Salesperson E,1
+S0272,2025-07-15,Toyota,Hilux,2015,Pickup,Used,Diesel,Automatic,173067,11110000,2,10887800,Cash,Port Harcourt,Salesperson C,4
+S0273,2025-07-16,Toyota,Camry,2013,Sedan,Used,Petrol,Automatic,237173,5810000,10,5229000,Bank transfer,Abuja,Salesperson D,3
+S0274,2025-07-18,Toyota,Corolla,2018,Sedan,Used,Petrol,Automatic,85267,7800000,3,7566000,Bank transfer,Ibadan,Salesperson C,4
+S0275,2025-07-19,Toyota,Corolla,2014,Sedan,Used,Petrol,Automatic,137213,4800000,0,4800000,Cash,Abuja,Salesperson D,5
+S0276,2025-07-19,Toyota,Hilux,2013,Pickup,Used,Petrol,Automatic,208181,8910000,3,8642700,Bank transfer,Abuja,Salesperson H,5
+S0277,2025-07-19,Toyota,Hilux,2018,Pickup,Used,Diesel,Automatic,78303,16480000,0,16480000,Cash,Abuja,Salesperson E,2
+S0278,2025-07-19,Kia,Sportage,2025,SUV,New,Hybrid,Automatic,119,25630000,10,23067000,Bank transfer,Lagos,Salesperson B,4
+S0279,2025-07-20,Lexus,RX 350,2022,SUV,Used,Petrol,Automatic,48198,36690000,3,35589300,Bank transfer,Ibadan,Salesperson D,4
+S0280,2025-07-20,Toyota,RAV4,2025,SUV,New,Petrol,Manual,58,30770000,7,28616100,Bank transfer,Abuja,Salesperson C,3
+S0281,2025-07-20,Lexus,RX 350,2017,SUV,Used,Petrol,Automatic,88679,19450000,7,18088500,Bank transfer,Lagos,Salesperson E,4
+S0282,2025-07-21,Lexus,RX 350,2016,SUV,Used,Hybrid,Automatic,105979,17510000,2,17159800,Cash,Kano,Salesperson A,4
+S0283,2025-07-21,Kia,Sportage,2022,SUV,Used,Petrol,Automatic,39871,19040000,10,17136000,Financing,Lagos,Salesperson A,4
+S0284,2025-07-22,Honda,Accord,2013,Sedan,Used,Petrol,Automatic,137781,5450000,0,5450000,Bank transfer,Abuja,Salesperson B,4
+S0285,2025-07-22,Toyota,Hilux,2025,Pickup,New,Diesel,Automatic,130,43270000,10,38943000,Cash,Lagos,Salesperson C,4
+S0286,2025-07-23,Toyota,Hilux,2025,Pickup,New,Diesel,Manual,72,43260000,0,43260000,Bank transfer,Abuja,Salesperson C,3
+S0287,2025-07-23,Hyundai,Tucson,2022,SUV,Used,Petrol,Automatic,30819,18190000,0,18190000,Bank transfer,Port Harcourt,Salesperson H,4
+S0288,2025-07-24,Honda,Accord,2014,Sedan,Used,Petrol,Automatic,139211,6160000,7,5728800,Financing,Lagos,Salesperson C,2
+S0289,2025-07-25,Toyota,Camry,2018,Sedan,Used,Petrol,Automatic,89186,10350000,5,9832500,Financing,Abuja,Salesperson A,4
+S0290,2025-07-25,Toyota,Hilux,2024,Pickup,New,Diesel,Automatic,109,41080000,5,39026000,Bank transfer,Port Harcourt,Salesperson E,4
+S0291,2025-07-25,Toyota,Corolla,2018,Sedan,Used,Petrol,Automatic,107904,7400000,7,6882000,Bank transfer,Lagos,Salesperson B,4
+S0292,2025-07-25,Honda,CR-V,2016,SUV,Used,Petrol,Automatic,131545,10000000,10,9000000,Bank transfer,Ibadan,Salesperson G,3
+S0293,2025-07-25,Toyota,Corolla,2024,Sedan,New,Petrol,Automatic,99,19010000,10,17109000,Financing,Lagos,Salesperson D,1
+S0294,2025-07-27,Honda,Accord,2015,Sedan,Used,Petrol,Automatic,96215,7050000,0,7050000,Bank transfer,Port Harcourt,Salesperson H,4
+S0295,2025-07-28,Hyundai,Elantra,2015,Sedan,Used,Petrol,Manual,147205,4680000,5,4446000,Financing,Port Harcourt,Salesperson D,4
+S0296,2025-07-28,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,145,18360000,5,17442000,Bank transfer,Port Harcourt,Salesperson C,4
+S0297,2025-07-28,Toyota,RAV4,2016,SUV,Used,Petrol,Automatic,83388,9250000,7,8602500,Bank transfer,Lagos,Salesperson E,4
+S0298,2025-07-29,Honda,CR-V,2017,SUV,Used,Petrol,Automatic,96755,10510000,3,10194700,Financing,Lagos,Salesperson B,5
+S0299,2025-07-29,Toyota,RAV4,2025,SUV,New,Hybrid,Automatic,22,32650000,5,31017500,Financing,Ibadan,Salesperson C,5
+S0300,2025-07-31,Kia,Sportage,2019,SUV,Used,Petrol,Automatic,56827,12220000,0,12220000,Financing,Abuja,Salesperson G,4
+S0301,2025-08-02,Toyota,Hilux,2025,Pickup,New,Diesel,Manual,138,40950000,0,40950000,Bank transfer,Lagos,Salesperson F,4
+S0302,2025-08-02,Toyota,Camry,2020,Sedan,Used,Petrol,Automatic,75728,14300000,3,13871000,Bank transfer,Lagos,Salesperson G,3
+S0303,2025-08-03,Toyota,Camry,2025,Sedan,New,Petrol,Automatic,139,25860000,7,24049800,Bank transfer,Lagos,Salesperson F,5
+S0304,2025-08-03,Hyundai,Tucson,2024,SUV,New,Petrol,Automatic,107,26920000,0,26920000,Bank transfer,Lagos,Salesperson F,3
+S0305,2025-08-04,Toyota,Camry,2018,Sedan,Used,Hybrid,Automatic,110557,10900000,7,10137000,Cash,Abuja,Salesperson E,5
+S0306,2025-08-04,Ford,Ranger,2013,Pickup,Used,Diesel,Automatic,147734,8580000,0,8580000,Bank transfer,Lagos,Salesperson H,2
+S0307,2025-08-04,Toyota,Hilux,2022,Pickup,Used,Diesel,Automatic,41572,29190000,2,28606200,Bank transfer,Port Harcourt,Salesperson D,3
+S0308,2025-08-06,Toyota,RAV4,2017,SUV,Used,Petrol,Automatic,109973,10910000,0,10910000,Financing,Lagos,Salesperson F,4
+S0309,2025-08-06,Kia,Rio,2021,Hatchback,Used,Petrol,Automatic,47870,7390000,2,7242200,Cash,Lagos,Salesperson C,4
+S0310,2025-08-07,Ford,Ranger,2014,Pickup,Used,Diesel,Automatic,132792,9380000,10,8442000,Bank transfer,Port Harcourt,Salesperson E,4
+S0311,2025-08-07,Toyota,Corolla,2016,Sedan,Used,Petrol,Automatic,159644,5960000,0,5960000,Financing,Lagos,Salesperson G,4
+S0312,2025-08-07,Hyundai,Tucson,2015,SUV,Used,Petrol,Automatic,221863,7430000,10,6687000,Cash,Lagos,Salesperson B,5
+S0313,2025-08-07,Toyota,Hilux,2025,Pickup,New,Diesel,Automatic,85,42100000,3,40837000,Bank transfer,Port Harcourt,Salesperson G,
+S0314,2025-08-07,Kia,Sportage,2022,SUV,Used,Petrol,Automatic,31799,17530000,7,16302900,Cash,Ibadan,Salesperson H,4
+S0315,2025-08-07,Toyota,Camry,2016,Sedan,Used,Petrol,Automatic,124987,7960000,0,7960000,Bank transfer,Kano,Salesperson F,5
+S0316,2025-08-08,Kia,Rio,2016,Hatchback,Used,Petrol,Manual,101873,3930000,10,3537000,Bank transfer,Lagos,Salesperson B,4
+S0317,2025-08-08,Hyundai,Elantra,2025,Sedan,New,Petrol,Automatic,130,16570000,0,16570000,Cash,Port Harcourt,Salesperson A,5
+S0318,2025-08-10,Hyundai,Tucson,2020,SUV,Used,Petrol,Automatic,92151,14730000,0,14730000,Bank transfer,Lagos,Salesperson E,4
+S0319,2025-08-10,Kia,Sportage,2025,SUV,New,Hybrid,Automatic,59,26200000,7,24366000,Cash,Abuja,Salesperson E,5
+S0320,2025-08-12,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,34,29820000,3,28925400,Bank transfer,Abuja,Salesperson B,5
+S0321,2025-08-12,Hyundai,Tucson,2022,SUV,Used,Petrol,Automatic,41604,19510000,2,19119800,Financing,Lagos,Salesperson D,4
+S0322,2025-08-12,Honda,Accord,2017,Sedan,Used,Petrol,Automatic,128317,9510000,0,9510000,Bank transfer,Abuja,Salesperson C,2
+S0323,2025-08-13,Kia,Sportage,2021,SUV,Used,Petrol,Manual,55371,16660000,10,14994000,Bank transfer,Abuja,Salesperson F,4
+S0324,2025-08-13,Ford,Ranger,2024,Pickup,New,Diesel,Automatic,93,41300000,3,40061000,Financing,Abuja,Salesperson D,3
+S0325,2025-08-15,Hyundai,Elantra,2019,Sedan,Used,Diesel,Automatic,86941,8230000,5,7818500,Cash,Kano,Salesperson C,5
+S0326,2025-08-15,Toyota,Corolla,2024,Sedan,New,Petrol,Automatic,11,18050000,2,17689000,Bank transfer,Lagos,Salesperson B,4
+S0327,2025-08-16,Toyota,Hilux,2025,Pickup,New,Diesel,Automatic,62,42280000,10,38052000,Financing,Kano,Salesperson D,4
+S0328,2025-08-18,Toyota,Camry,2019,Sedan,Used,Petrol,Automatic,109848,11900000,3,11543000,Bank transfer,Abuja,Salesperson C,5
+S0329,2025-08-18,Ford,Ranger,2016,Pickup,Used,Diesel,Automatic,123117,13060000,10,11754000,Cash,Lagos,Salesperson F,3
+S0330,2025-08-20,Toyota,Corolla,2016,Sedan,Used,Petrol,Automatic,117613,6100000,0,6100000,Bank transfer,Kano,Salesperson F,2
+S0331,2025-08-21,Honda,CR-V,2021,SUV,Used,Hybrid,Manual,57037,17920000,0,17920000,Bank transfer,Lagos,Salesperson B,4
+S0332,2025-08-22,Kia,Rio,2013,Hatchback,Used,Petrol,Automatic,212395,2720000,7,2529600,Financing,Lagos,Salesperson B,3
+S0333,2025-08-22,Toyota,Corolla,2019,Sedan,Used,Petrol,Automatic,71925,8320000,2,8153600,Cash,Port Harcourt,Salesperson F,1
+S0334,2025-08-24,Honda,Accord,2021,Sedan,Used,Petrol,Automatic,50076,15770000,10,14193000,Cash,Abuja,Salesperson B,4
+S0335,2025-08-24,Toyota,Hilux,2013,Pickup,Used,Diesel,Manual,195554,8750000,3,8487500,Bank transfer,Abuja,Salesperson C,3
+S0336,2025-08-26,Toyota,RAV4,2021,SUV,Used,Petrol,Automatic,52128,19030000,0,19030000,Bank transfer,Abuja,Salesperson E,4
+S0337,2025-08-27,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,66,18720000,0,18720000,Financing,Lagos,Salesperson E,5
+S0338,2025-08-28,Honda,CR-V,2018,SUV,Used,Petrol,Automatic,87465,12340000,2,12093200,Bank transfer,Lagos,Salesperson H,2
+S0339,2025-08-29,Kia,Sportage,2020,SUV,Used,Petrol,Automatic,58058,14400000,7,13392000,Bank transfer,Lagos,Salesperson D,4
+S0340,2025-08-31,Toyota,Corolla,2017,Sedan,Used,Petrol,Automatic,128518,6440000,10,5796000,Financing,Lagos,Salesperson F,5
+S0341,2025-09-01,Toyota,RAV4,2017,SUV,Used,Petrol,Automatic,135428,11050000,3,10718500,Bank transfer,Ibadan,Salesperson B,5
+S0342,2025-09-02,Hyundai,Elantra,2015,Sedan,Used,Petrol,Manual,98499,4970000,10,4473000,Bank transfer,Lagos,Salesperson E,3
+S0343,2025-09-02,Toyota,RAV4,2017,SUV,Used,Petrol,Manual,128521,11010000,10,9909000,Bank transfer,Lagos,Salesperson H,4
+S0344,2025-09-03,Honda,CR-V,2014,SUV,Used,Petrol,Automatic,209331,7140000,7,6640200,Bank transfer,Kano,Salesperson B,5
+S0345,2025-09-03,Toyota,Corolla,2013,Sedan,Used,Petrol,Automatic,202912,3980000,0,3980000,Financing,Kano,Salesperson B,2
+S0346,2025-09-05,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,129,18040000,3,17498800,Cash,Abuja,Salesperson E,5
+S0347,2025-09-05,Ford,Ranger,2018,Pickup,Used,Diesel,Automatic,98092,15960000,0,15960000,Bank transfer,Lagos,Salesperson A,2
+S0348,2025-09-06,Hyundai,Elantra,2021,Sedan,Used,Petrol,Automatic,62097,9920000,0,9920000,Cash,Ibadan,Salesperson F,3
+S0349,2025-09-06,Ford,Ranger,2014,Pickup,Used,Diesel,Manual,158581,9310000,0,9310000,Cash,Lagos,Salesperson E,4
+S0350,2025-09-07,Toyota,Corolla,2024,Sedan,New,Petrol,Automatic,28,19340000,0,19340000,Bank transfer,Lagos,Salesperson B,
+S0351,2025-09-08,Toyota,Corolla,2013,Sedan,Used,Petrol,Automatic,196386,4050000,5,3847500,Financing,Ibadan,Salesperson C,
+S0352,2025-09-08,Toyota,Corolla,2021,Sedan,Used,Petrol,Automatic,56960,11750000,2,11515000,Bank transfer,Abuja,Salesperson C,3
+S0353,2025-09-09,Toyota,Camry,2021,Sedan,Used,Petrol,Automatic,62647,14880000,7,13838400,Cash,Lagos,Salesperson H,4
+S0354,2025-09-10,Honda,Accord,2016,Sedan,Used,Petrol,Automatic,92557,7760000,5,7372000,Financing,Lagos,Salesperson A,3
+S0355,2025-09-10,Toyota,Hilux,2015,Pickup,Used,Diesel,Automatic,134199,11300000,3,10961000,Bank transfer,Port Harcourt,Salesperson D,3
+S0356,2025-09-12,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,93,31280000,0,31280000,Bank transfer,Port Harcourt,Salesperson C,5
+S0357,2025-09-12,Kia,Sportage,2025,SUV,New,Petrol,Automatic,6,26400000,7,24552000,Financing,Lagos,Salesperson A,5
+S0358,2025-09-13,Toyota,Camry,2024,Sedan,New,Petrol,Automatic,94,26350000,0,26350000,Bank transfer,Lagos,Salesperson F,3
+S0359,2025-09-13,Toyota,Hilux,2025,Pickup,New,Diesel,Automatic,29,44490000,5,42265500,Financing,Kano,Salesperson D,4
+S0360,2025-09-14,Toyota,Hilux,2024,Pickup,New,Petrol,Automatic,50,44510000,2,43619800,Cash,Ibadan,Salesperson E,4
+S0361,2025-09-14,Toyota,Corolla,2018,Sedan,Used,Petrol,Automatic,95110,7390000,10,6651000,Financing,Ibadan,Salesperson G,4
+S0362,2025-09-14,Toyota,Camry,2017,Sedan,Used,Petrol,Automatic,115032,9500000,7,8835000,Cash,Lagos,Salesperson E,5
+S0363,2025-09-14,Toyota,Hilux,2013,Pickup,Used,Diesel,Automatic,117138,8650000,7,8044500,Financing,Abuja,Salesperson E,5
+S0364,2025-09-18,Honda,Accord,2018,Sedan,Used,Petrol,Manual,92562,10600000,2,10388000,Financing,Lagos,Salesperson H,5
+S0365,2025-09-19,Honda,CR-V,2017,SUV,Used,Petrol,Manual,115878,10620000,5,10089000,Cash,Abuja,Salesperson E,3
+S0366,2025-09-19,Toyota,Corolla,2018,Sedan,Used,Petrol,Automatic,100649,7500000,0,7500000,Bank transfer,Port Harcourt,Salesperson F,4
+S0367,2025-09-20,Kia,Sportage,2024,SUV,New,Petrol,Automatic,18,26330000,10,23697000,Bank transfer,Lagos,Salesperson F,5
+S0368,2025-09-20,Hyundai,Tucson,2024,SUV,New,Diesel,Automatic,20,27960000,0,27960000,Cash,Ibadan,Salesperson A,4
+S0369,2025-09-20,Toyota,RAV4,2020,SUV,Used,Petrol,Automatic,61872,16220000,0,16220000,Bank transfer,Ibadan,Salesperson C,4
+S0370,2025-09-21,Toyota,Hilux,2022,Pickup,Used,Petrol,Automatic,42545,29630000,5,28148500,Bank transfer,Ibadan,Salesperson E,4
+S0371,2025-09-21,Hyundai,Tucson,2025,SUV,New,Petrol,Automatic,95,28750000,0,28750000,Bank transfer,Port Harcourt,Salesperson A,4
+S0372,2025-09-22,Lexus,RX 350,2019,SUV,Used,Hybrid,Automatic,70732,25700000,2,25186000,Financing,Port Harcourt,Salesperson H,5
+S0373,2025-09-22,Honda,CR-V,2018,SUV,Used,Petrol,Automatic,98412,12100000,5,11495000,Cash,Lagos,Salesperson D,4
+S0374,2025-09-22,Ford,Ranger,2018,Pickup,Used,Petrol,Automatic,99110,17150000,0,17150000,Cash,Lagos,Salesperson H,4
+S0375,2025-09-22,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,78770,9220000,0,9220000,Financing,Lagos,Salesperson E,4
+S0376,2025-09-23,Hyundai,Tucson,2021,SUV,Used,Petrol,Automatic,50470,16760000,5,15922000,Bank transfer,Lagos,Salesperson F,2
+S0377,2025-09-23,Toyota,Corolla,2013,Sedan,Used,Petrol,Automatic,151086,3850000,0,3850000,Cash,Lagos,Salesperson B,2
+S0378,2025-09-24,Hyundai,Tucson,2025,SUV,New,Hybrid,Manual,12,26730000,2,26195400,Cash,Lagos,Salesperson D,1
+S0379,2025-09-26,Toyota,Camry,2014,Sedan,Used,Petrol,Automatic,117619,6640000,5,6308000,Bank transfer,Lagos,Salesperson A,4
+S0380,2025-09-26,Honda,CR-V,2013,SUV,Used,Petrol,Manual,204940,6590000,3,6392300,Financing,Lagos,Salesperson A,4
+S0381,2025-09-30,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,8,17640000,3,17110800,Cash,Ibadan,Salesperson A,5
+S0382,2025-10-03,Toyota,Corolla,2024,Sedan,New,Hybrid,Automatic,145,19150000,7,17809500,Bank transfer,Port Harcourt,Salesperson B,5
+S0383,2025-10-03,Kia,Rio,2025,Hatchback,New,Petrol,Automatic,67,12030000,5,11428500,Bank transfer,Abuja,Salesperson C,4
+S0384,2025-10-04,Lexus,RX 350,2022,SUV,Used,Diesel,Automatic,46496,35780000,7,33275400,Bank transfer,Lagos,Salesperson B,4
+S0385,2025-10-04,Ford,Ranger,2025,Pickup,New,Diesel,Automatic,9,38990000,0,38990000,Bank transfer,Lagos,Salesperson H,4
+S0386,2025-10-04,Kia,Rio,2025,Hatchback,New,Petrol,Automatic,22,12090000,0,12090000,Bank transfer,Lagos,Salesperson B,5
+S0387,2025-10-05,Toyota,Camry,2017,Sedan,Used,Petrol,Automatic,98674,9510000,0,9510000,Bank transfer,Abuja,Salesperson F,4
+S0388,2025-10-06,Honda,Accord,2016,Sedan,Used,Petrol,Automatic,150623,7620000,0,7620000,Financing,Abuja,Salesperson H,5
+S0389,2025-10-06,Hyundai,Tucson,2016,SUV,Used,Petrol,Automatic,68356,8860000,0,8860000,Bank transfer,Abuja,Salesperson D,5
+S0390,2025-10-07,Toyota,Corolla,2015,Sedan,Used,Hybrid,Automatic,149104,5000000,3,4850000,Financing,Abuja,Salesperson C,4
+S0391,2025-10-07,Honda,Accord,2022,Sedan,Used,Petrol,Automatic,35199,18010000,0,18010000,Bank transfer,Abuja,Salesperson G,5
+S0392,2025-10-09,Ford,Ranger,2018,Pickup,Used,Diesel,Automatic,112283,16530000,0,16530000,Financing,Lagos,Salesperson F,4
+S0393,2025-10-09,Toyota,Corolla,2019,Sedan,Used,Petrol,Automatic,84824,8080000,0,8080000,Financing,Lagos,Salesperson H,4
+S0394,2025-10-09,Honda,CR-V,2024,SUV,New,Petrol,Manual,117,28270000,3,27421900,Bank transfer,Abuja,Salesperson A,5
+S0395,2025-10-10,Kia,Rio,2014,Hatchback,Used,Petrol,Automatic,132278,3130000,0,3130000,Bank transfer,Lagos,Salesperson F,4
+S0396,2025-10-11,Toyota,Hilux,2020,Pickup,Used,Diesel,Automatic,79185,22150000,3,21485500,Bank transfer,Abuja,Salesperson E,5
+S0397,2025-10-12,Honda,Accord,2021,Sedan,Used,Petrol,Automatic,36311,14260000,3,13832200,Bank transfer,Port Harcourt,Salesperson C,3
+S0398,2025-10-12,Honda,CR-V,2022,SUV,Used,Petrol,Automatic,35773,20180000,7,18767400,Cash,Abuja,Salesperson A,5
+S0399,2025-10-12,Toyota,Corolla,2019,Sedan,Used,Petrol,Automatic,65739,8800000,10,7920000,Bank transfer,Abuja,Salesperson C,4
+S0400,2025-10-13,Kia,Rio,2013,Hatchback,Used,Petrol,Automatic,198976,2740000,0,2740000,Cash,Lagos,Salesperson E,4
+S0401,2025-10-13,Lexus,RX 350,2019,SUV,Used,Petrol,Automatic,72066,24480000,3,23745600,Cash,Abuja,Salesperson H,3
+S0402,2025-10-14,Toyota,Corolla,2018,Sedan,Used,Petrol,Manual,130553,7170000,2,7026600,Bank transfer,Ibadan,Salesperson A,5
+S0403,2025-10-14,Honda,Accord,2019,Sedan,Used,Petrol,Automatic,107178,10970000,3,10640900,Financing,Lagos,Salesperson A,4
+S0404,2025-10-15,Honda,Accord,2025,Sedan,New,Petrol,Automatic,41,25720000,10,23148000,Financing,Lagos,Salesperson G,5
+S0405,2025-10-16,Toyota,Camry,2013,Sedan,Used,Petrol,Automatic,165300,5680000,0,5680000,Financing,Abuja,Salesperson H,5
+S0406,2025-10-17,Ford,Ranger,2024,Pickup,New,Diesel,Automatic,12,40800000,5,38760000,Bank transfer,Lagos,Salesperson G,5
+S0407,2025-10-17,Toyota,Camry,2024,Sedan,New,Petrol,Automatic,43,25730000,0,25730000,Cash,Ibadan,Salesperson D,5
+S0408,2025-10-18,Toyota,Corolla,2018,Sedan,Used,Petrol,Automatic,129998,7970000,7,7412100,Bank transfer,Lagos,Salesperson E,4
+S0409,2025-10-18,Honda,Accord,2016,Sedan,Used,Petrol,Automatic,133533,7940000,3,7701800,Financing,Kano,Salesperson A,4
+S0410,2025-10-19,Honda,Accord,2024,Sedan,New,Petrol,Automatic,40,24440000,0,24440000,Bank transfer,Kano,Salesperson B,4
+S0411,2025-10-20,Kia,Sportage,2025,SUV,New,Petrol,Automatic,141,26350000,3,25559500,Bank transfer,Port Harcourt,Salesperson D,4
+S0412,2025-10-23,Toyota,RAV4,2017,SUV,Used,Hybrid,Automatic,131974,10850000,3,10524500,Cash,Abuja,Salesperson A,5
+S0413,2025-10-25,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,145,18020000,7,16758600,Bank transfer,Port Harcourt,Salesperson H,5
+S0414,2025-10-25,Toyota,RAV4,2014,SUV,Used,Petrol,Manual,156096,8030000,0,8030000,Cash,Abuja,Salesperson B,5
+S0415,2025-10-25,honda,Accord,2018,Sedan,Used,Petrol,Manual,121825,10130000,5,9623500,Bank transfer,Abuja,Salesperson F,4
+S0416,2025-10-25,Toyota,Corolla,2018,Sedan,Used,Petrol,Manual,106229,7720000,7,7179600,Bank transfer,Lagos,Salesperson E,3
+S0417,2025-10-28,Toyota,Corolla,2014,Sedan,Used,Petrol,Automatic,139284,4280000,0,4280000,Bank transfer,Port Harcourt,Salesperson F,4
+S0418,2025-10-29,Toyota,Corolla,2017,Sedan,Used,Petrol,Automatic,92401,6460000,0,6460000,Bank transfer,Ibadan,Salesperson G,2
+S0419,2025-10-31,Hyundai,Elantra,2014,Sedan,Used,Petrol,Automatic,113644,4220000,7,3924600,Bank transfer,Lagos,Salesperson A,5
+S0420,2025-10-31,Toyota,Camry,2021,Sedan,Used,Petrol,Automatic,60359,16170000,7,15038100,Cash,Lagos,Salesperson G,
+S0421,2025-11-03,Honda,Accord,2024,Sedan,New,Hybrid,Automatic,142,24960000,7,23212800,Bank transfer,Lagos,Salesperson B,1
+S0422,2025-11-03,ford,Ranger,2025,Pickup,New,Diesel,Automatic,38,40280000,0,40280000,Financing,Port Harcourt,Salesperson F,4
+S0423,2025-11-05,Toyota,Camry,2017,Sedan,Used,Petrol,Automatic,106348,9360000,2,9172800,Financing,Lagos,Salesperson A,4
+S0424,2025-11-05,Toyota,Corolla,2017,Sedan,Used,Hybrid,Automatic,89914,6460000,0,6460000,Cash,Port Harcourt,Salesperson H,4
+S0424,2025-11-05,Toyota,Corolla,2017,Sedan,Used,Hybrid,Automatic,89914,6460000,0,6460000,Cash,Port Harcourt,Salesperson H,4
+S0425,2025-11-07,Honda,Accord,2025,Sedan,New,Petrol,Automatic,102,25740000,7,23938200,Financing,Abuja,Salesperson E,4
+S0426,2025-11-08,Toyota,Camry,2013,Sedan,Used,Petrol,Manual,163062,5420000,0,5420000,Cash,Abuja,Salesperson H,2
+S0427,2025-11-08,Kia,Rio,2019,Hatchback,Used,Petrol,Automatic,99824,5980000,0,5980000,Bank transfer,Lagos,Salesperson H,5
+S0428,2025-11-08,Toyota,RAV4,2018,SUV,Used,Petrol,Automatic,121424,13380000,3,12978600,Bank transfer,Lagos,Salesperson F,4
+S0429,2025-11-09,Toyota,Camry,2020,Sedan,Used,Petrol,Automatic,81579,14300000,3,13871000,Cash,Port Harcourt,Salesperson G,4
+S0430,2025-11-13,Hyundai,Tucson,2014,SUV,Used,Petrol,Automatic,164813,6480000,5,6156000,Bank transfer,Port Harcourt,Salesperson C,5
+S0431,2025-11-13,Toyota,Corolla,2017,Sedan,Used,Petrol,Manual,134559,6540000,3,6343800,Financing,Kano,Salesperson A,5
+S0432,2025-11-14,Hyundai,Tucson,2015,SUV,Used,Petrol,Manual,128853,7480000,0,7480000,Financing,Kano,Salesperson D,4
+S0433,2025-11-14,Toyota,Corolla,2015,Sedan,Used,Petrol,Automatic,150643,4860000,10,4374000,Cash,Lagos,Salesperson G,5
+S0434,2025-11-14,Toyota,Hilux,2024,Pickup,New,Diesel,Manual,9,43930000,2,43051400,Cash,Port Harcourt,Salesperson F,4
+S0435,2025-11-15,Kia,Rio,2021,Hatchback,Used,Petrol,Automatic,69460,7850000,0,7850000,Cash,Ibadan,Salesperson E,1
+S0436,2025-11-15,Kia,Rio,2025,Hatchback,New,Petrol,Automatic,47,12110000,5,11504500,Financing,Abuja,Salesperson D,4
+S0437,2025-11-15,Toyota,Corolla,2024,Sedan,New,Petrol,Manual,123,17650000,0,17650000,Bank transfer,Lagos,Salesperson E,5
+S0438,2025-11-16,Honda,Accord,2017,Sedan,Used,Petrol,Manual,85010,9270000,0,9270000,Bank transfer,Kano,Salesperson F,5
+S0438,2025-11-16,Honda,Accord,2017,Sedan,Used,Petrol,Manual,85010,9270000,0,9270000,Bank transfer,Kano,Salesperson F,5
+S0439,2025-11-16,Lexus,RX 350,2017,SUV,Used,Petrol,Automatic,114395,20590000,0,20590000,Bank transfer,Ibadan,Salesperson B,2
+S0440,2025-11-16,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,14,30540000,5,29013000,Cash,Lagos,Salesperson F,3
+S0441,2025-11-19,Honda,Accord,2015,Sedan,Used,Petrol,Manual,201066,6730000,2,6595400,Financing,Abuja,Salesperson A,
+S0442,2025-11-19,Toyota,Corolla,2022,Sedan,Used,Petrol,Automatic,50229,12870000,0,12870000,Bank transfer,Lagos,Salesperson G,4
+S0443,2025-11-19,Toyota,Camry,2019,Sedan,Used,Petrol,Automatic,105971,11440000,0,11440000,Cash,Lagos,Salesperson C,3
+S0444,2025-11-19,Honda,Accord,2025,Sedan,New,Petrol,Automatic,44,24040000,0,24040000,Financing,Lagos,Salesperson E,4
+S0445,2025-11-20,Honda,Accord,2013,Sedan,Used,Petrol,Automatic,151596,5640000,2,5527200,Financing,Abuja,Salesperson A,5
+S0446,2025-11-21,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,23,32220000,3,31253400,Bank transfer,Lagos,Salesperson H,5
+S0447,2025-11-21,Toyota,Camry,2020,Sedan,Used,Hybrid,Automatic,88700,13680000,7,12722400,Financing,Kano,Salesperson D,5
+S0448,2025-11-22,Honda,Accord,2022,Sedan,Used,Petrol,Automatic,56227,17250000,7,16042500,Cash,Lagos,Salesperson C,3
+S0449,2025-11-23,Kia,Sportage,2013,SUV,Used,Petrol,Automatic,168569,5860000,0,5860000,Bank transfer,Lagos,Salesperson C,5
+S0450,2025-11-23,Toyota,Hilux,2016,Pickup,Used,Diesel,Automatic,154946,13350000,0,13350000,Financing,Lagos,Salesperson C,1
+S0451,2025-11-25,Honda,Accord,2019,Sedan,Used,Petrol,Automatic,35512,12160000,0,12160000,Bank transfer,Ibadan,Salesperson A,2
+S0452,2025-11-25,Toyota,Hilux,2018,Pickup,Used,Diesel,Manual,,16690000,2,16356200,Cash,Lagos,Salesperson D,5
+S0453,2025-11-26,Kia,Rio,2024,Hatchback,New,Petrol,Automatic,16,12070000,5,11466500,Cash,Kano,Salesperson B,4
+S0454,2025-11-27,Honda,Accord,2024,Sedan,New,Petrol,Manual,38,26470000,10,23823000,Financing,Ibadan,Salesperson E,4
+S0455,2025-11-28,Honda,Accord,2024,Sedan,New,Petrol,Automatic,131,25820000,10,23238000,Bank transfer,Lagos,Salesperson E,3
+S0456,2025-11-28,Honda,Accord,2018,Sedan,Used,Petrol,Automatic,114398,10070000,3,9767900,Cash,Abuja,Salesperson A,4
+S0457,2025-11-30,Honda,Accord,2025,Sedan,New,Petrol,Automatic,27,25820000,3,25045400,Financing,Lagos,Salesperson C,3
+S0458,2025-12-01,Toyota,Camry,2014,Sedan,Used,Petrol,Automatic,137846,6520000,2,6389600,Cash,Lagos,Salesperson G,4
+S0459,2025-12-01,Toyota,Corolla,2025,Sedan,New,Petrol,Manual,33,17990000,0,17990000,Cash,Abuja,Salesperson A,4
+S0460,2025-12-01,Ford,Ranger,2019,Pickup,Used,Diesel,Automatic,62951,18440000,3,17886800,Bank transfer,Abuja,Salesperson H,5
+S0461,2025-12-01,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,64,32070000,3,31107900,Cash,Port Harcourt,Salesperson D,2
+S0462,2025-12-01,Kia,Rio,2022,Hatchback,Used,Petrol,Automatic,72630,8200000,5,7790000,Financing,Lagos,Salesperson C,4
+S0463,2025-12-02,Toyota,Camry,2022,Sedan,Used,Hybrid,Automatic,42462,18020000,0,18020000,Bank transfer,Port Harcourt,Salesperson A,5
+S0464,2025-12-03,Hyundai,Elantra,2014,Sedan,Used,Hybrid,Automatic,199136,4310000,0,4310000,Bank transfer,Kano,Salesperson H,4
+S0465,2025-12-04,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,71999,8450000,0,8450000,Bank transfer,Kano,Salesperson H,3
+S0466,2025-12-05,Lexus,RX 350,2021,SUV,Used,Petrol,Automatic,48920,32440000,5,30818000,Financing,Kano,Salesperson D,5
+S0467,2025-12-05,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,,17580000,0,17580000,Financing,Port Harcourt,Salesperson H,2
+S0468,2025-12-07,Toyota,Corolla,2019,Sedan,Used,Petrol,Automatic,83702,8430000,7,7839900,Cash,Port Harcourt,Salesperson F,4
+S0469,2025-12-10,Toyota,Camry,2016,Sedan,Used,Petrol,Automatic,147215,8000000,10,7200000,Cash,Abuja,Salesperson A,4
+S0470,2025-12-11,Honda,CR-V,2024,SUV,New,Petrol,Automatic,73,28990000,10,26091000,Bank transfer,Lagos,Salesperson D,4
+S0471,2025-12-12,Toyota,Hilux,2019,Pickup,Used,Diesel,Automatic,100595,20650000,7,19204500,Bank transfer,Ibadan,Salesperson G,4
+S0472,2025-12-13,Toyota,Corolla,2024,Sedan,New,Petrol,Automatic,64,17490000,0,17490000,Financing,Abuja,Salesperson C,3
+S0473,2025-12-14,Toyota,Camry,2015,Sedan,Used,Hybrid,Automatic,190297,6830000,0,6830000,Bank transfer,Kano,Salesperson C,3
+S0474,2025-12-16,Lexus,RX 350,2015,SUV,Used,Petrol,Automatic,189805,15410000,10,13869000,Bank transfer,Lagos,Salesperson B,3
+S0475,2025-12-16,Hyundai,Tucson,2025,SUV,New,Hybrid,Automatic,120,26700000,7,24831000,Financing,Lagos,Salesperson E,4
+S0476,2025-12-16,Toyota,RAV4,2024,SUV,New,Petrol,Automatic,22,32840000,0,32840000,Bank transfer,Lagos,Salesperson C,5
+S0477,2025-12-16,Honda,CR-V,2016,SUV,Used,Petrol,Automatic,110070,10020000,5,9519000,Bank transfer,Lagos,Salesperson G,3
+S0478,2025-12-17,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,149,30920000,0,30920000,Bank transfer,Abuja,Salesperson E,4
+S0479,2025-12-17,Kia,Sportage,2021,SUV,Used,Petrol,Automatic,70245,16250000,10,14625000,Bank transfer,Lagos,Salesperson C,2
+S0480,2025-12-18,Kia,Rio,2021,Hatchback,Used,Petrol,Automatic,69084,7210000,0,7210000,Bank transfer,Ibadan,Salesperson H,3
+S0481,2025-12-18,Kia,Rio,2020,Hatchback,Used,Petrol,Automatic,59572,6910000,7,6426300,Bank transfer,Lagos,Salesperson H,4
+S0482,2025-12-18,Toyota,Corolla,2016,Sedan,Used,Petrol,Manual,128110,6020000,2,5899600,Bank transfer,Lagos,Salesperson D,3
+S0483,2025-12-21,Toyota,RAV4,2024,SUV,New,Petrol,Automatic,94,30280000,3,29371600,Cash,Kano,Salesperson H,5
+S0484,2025-12-22,Toyota,RAV4,2014,SUV,Used,Petrol,Automatic,230938,7990000,7,7430700,Bank transfer,Abuja,Salesperson B,5
+S0485,2025-12-23,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,77873,8880000,5,8436000,Bank transfer,Lagos,Salesperson C,4
+S0486,2025-12-26,Toyota,RAV4,2013,SUV,Used,Hybrid,Automatic,206774,6470000,3,6275900,Bank transfer,Abuja,Salesperson A,5
+S0487,2025-12-27,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,64,18560000,2,18188800,Bank transfer,Port Harcourt,Salesperson E,5
+S0488,2025-12-29,Toyota,Corolla,2022,Sedan,Used,Petrol,Automatic,42446,12900000,3,12513000,Cash,Lagos,Salesperson F,5
+S0489,2025-12-29,Honda,Accord,2021,Sedan,Used,Petrol,Automatic,55953,14920000,2,14621600,Bank transfer,Lagos,Salesperson H,4
+S0490,2025-12-30,Toyota,Hilux,2013,Pickup,Used,Hybrid,Automatic,172209,8570000,0,8570000,Bank transfer,Lagos,Salesperson D,3
+S0491,2025-12-30,Toyota,RAV4,2024,SUV,New,Petrol,Automatic,104,31220000,5,29659000,Financing,Lagos,Salesperson A,4
+S0492,2025-12-31,Lexus,RX 350,2024,SUV,New,Petrol,Automatic,109,52180000,10,46962000,Bank transfer,Abuja,Salesperson G,4
+S0493,2026-01-01,Lexus,RX 350,2023,SUV,Used,Petrol,Automatic,46419,35960000,0,35960000,Bank transfer,Abuja,Salesperson F,5
+S0494,2026-01-02,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,62494,7940000,0,7940000,Bank transfer,Abuja,Salesperson B,5
+S0495,2026-01-02,Kia,Rio,2017,Hatchback,Used,Petrol,Automatic,111325,3940000,10,3546000,Cash,Abuja,Salesperson D,4
+S0496,2026-01-02,Honda,Accord,2023,Sedan,Used,Petrol,Automatic,35771,17680000,2,17326400,Financing,Lagos,Salesperson E,2
+S0497,2026-01-03,Honda,Accord,2016,Sedan,Used,Petrol,Automatic,170828,7220000,10,6498000,Bank transfer,Lagos,Salesperson C,4
+S0498,2026-01-04,Ford,Ranger,2025,Pickup,New,Hybrid,Automatic,60,38800000,10,34920000,Financing,Kano,Salesperson F,3
+S0499,2026-01-05,Lexus,RX 350,2023,SUV,Used,Petrol,Automatic,51415,35660000,7,33163800,Bank transfer,Port Harcourt,Salesperson G,4
+S0500,2026-01-06,Toyota,Hilux,2016,Pickup,Used,Petrol,Automatic,171359,11180000,10,10062000,Cash,Abuja,Salesperson D,5
+S0501,2026-01-06,Hyundai,Elantra,2021,Sedan,Used,Petrol,Automatic,95668,8790000,0,8790000,Financing,Abuja,Salesperson H,4
+S0502,2026-01-08,Toyota,Hilux,2026,Pickup,New,Petrol,Automatic,36,40440000,0,40440000,Bank transfer,Kano,Salesperson A,4
+S0503,2026-01-08,Toyota,Camry,2026,Sedan,New,Petrol,Automatic,31,26940000,0,26940000,Cash,Abuja,Salesperson F,3
+S0504,2026-01-08,Toyota,Camry,2022,Sedan,Used,Petrol,Automatic,62891,15570000,10,14013000,Bank transfer,Lagos,Salesperson A,2
+S0505,2026-01-10,Honda,CR-V,2015,SUV,Used,Petrol,Manual,156393,7280000,3,7061600,Bank transfer,Port Harcourt,Salesperson B,4
+S0506,2026-01-10,Kia,Rio,2023,Hatchback,Used,Petrol,Automatic,44529,8980000,7,8351400,Financing,Ibadan,Salesperson H,5
+S0507,2026-01-11,Toyota,Corolla,2016,Sedan,Used,Petrol,Automatic,114643,4990000,0,4990000,Bank transfer,Lagos,Salesperson E,1
+S0508,2026-01-12,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,86350,7770000,3,7536900,Bank transfer,Abuja,Salesperson A,3
+S0509,2026-01-12,Honda,CR-V,2017,SUV,Used,Petrol,Automatic,174215,9860000,5,9367000,Cash,Ibadan,Salesperson A,3
+S0510,2026-01-13,Ford,Ranger,2022,Pickup,Used,Diesel,Automatic,64247,23040000,0,23040000,Cash,Kano,Salesperson F,4
+S0511,2026-01-13,Hyundai,Tucson,2022,SUV,Used,Petrol,Automatic,56834,16480000,2,16150400,Cash,Kano,Salesperson E,4
+S0512,2026-01-13,Toyota,Corolla,2016,Sedan,Used,Petrol,Automatic,211281,5240000,0,5240000,Bank transfer,Abuja,Salesperson B,2
+S0513,2026-01-13,Honda,CR-V,2014,SUV,Used,Petrol,Automatic,117198,6460000,5,6137000,Bank transfer,Kano,Salesperson D,4
+S0514,2026-01-13,Toyota,Hilux,2019,Pickup,Used,Diesel,Automatic,144884,17600000,0,17600000,Cash,Port Harcourt,Salesperson A,5
+S0515,2026-01-14,Kia,Sportage,2022,SUV,Used,Petrol,Manual,50229,15340000,2,15033200,Financing,Port Harcourt,Salesperson E,5
+S0516,2026-01-14,Honda,Accord,2014,Sedan,Used,Petrol,Manual,198907,5700000,0,5700000,Financing,Ibadan,Salesperson B,5
+S0517,2026-01-15,Hyundai,Tucson,2021,SUV,Used,Diesel,Automatic,53031,14240000,0,14240000,Bank transfer,Ibadan,Salesperson E,4
+S0518,2026-01-16,Toyota,Hilux,2015,Pickup,Used,Diesel,Manual,139534,10230000,7,9513900,Financing,Lagos,Salesperson B,4
+S0519,2026-01-18,Kia,Rio,2025,Hatchback,New,Petrol,Automatic,94,12020000,10,10818000,Bank transfer,Kano,Salesperson H,4
+S0520,2026-01-18,Kia,Rio,2015,Hatchback,Used,Petrol,Automatic,193924,3030000,5,2878500,Bank transfer,Abuja,Salesperson H,4
+S0521,2026-01-20,Ford,Ranger,2026,Pickup,New,Diesel,Manual,119,37890000,10,34101000,Financing,Lagos,Salesperson A,3
+S0522,2026-01-20,Kia,Sportage,2023,SUV,Used,Hybrid,Automatic,53307,19440000,5,18468000,Financing,Lagos,Salesperson C,3
+S0523,2026-01-20,toyota,RAV4,2020,SUV,Used,Petrol,Automatic,144875,13960000,7,12982800,Bank transfer,Lagos,Salesperson B,5
+S0524,2026-01-21,Toyota,Camry,2020,Sedan,Used,Petrol,Automatic,89147,11440000,2,11211200,Financing,Lagos,Salesperson B,4
+S0525,2026-01-22,Honda,CR-V,2025,SUV,New,Petrol,Automatic,27,29090000,0,29090000,Bank transfer,Abuja,Salesperson E,3
+S0526,2026-01-24,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,107203,7530000,7,7002900,Bank transfer,Lagos,Salesperson D,3
+S0527,2026-01-26,Toyota,RAV4,2019,SUV,Used,Petrol,Automatic,77206,12300000,5,11685000,Bank transfer,Abuja,Salesperson E,3
+S0528,2026-01-27,Kia,Rio,2026,Hatchback,New,Petrol,Automatic,41,12390000,2,12142200,Bank transfer,Port Harcourt,Salesperson C,4
+S0529,2026-01-27,Toyota,Corolla,2015,Sedan,Used,Petrol,Automatic,176282,4370000,10,3933000,Bank transfer,Lagos,Salesperson E,5
+S0530,2026-01-28,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,124,32660000,5,31027000,Financing,Port Harcourt,Salesperson G,4
+S0531,2026-01-29,Honda,CR-V,2026,SUV,New,Petrol,Automatic,19,28960000,3,28091200,Financing,Port Harcourt,Salesperson C,1
+S0532,2026-01-31,Honda,CR-V,2023,SUV,Used,Petrol,Automatic,47385,19440000,0,19440000,Financing,Abuja,Salesperson E,5
+S0533,2026-01-31,Toyota,Camry,2023,Sedan,Used,Petrol,Automatic,54434,17060000,7,15865800,Financing,Lagos,Salesperson C,4
+S0534,2026-01-31,Toyota,RAV4,2016,SUV,Used,Petrol,Automatic,,8770000,0,8770000,Bank transfer,Ibadan,Salesperson E,3
+S0535,2026-01-31,Toyota,Camry,2016,Sedan,Used,Petrol,Automatic,117247,7010000,7,6519300,Bank transfer,Kano,Salesperson G,5
+S0536,2026-01-31,Kia,Rio,2016,Hatchback,Used,Petrol,Automatic,198433,3370000,2,3302600,Bank transfer,Lagos,Salesperson F,5
+S0537,2026-02-01,Hyundai,Tucson,2025,SUV,New,Petrol,Automatic,15,27880000,7,25928400,Bank transfer,Abuja,Salesperson H,4
+S0538,2026-02-02,Toyota,RAV4,2026,SUV,New,Petrol,Automatic,34,32440000,3,31466800,Bank transfer,Port Harcourt,Salesperson H,4
+S0539,2026-02-02,Ford,Ranger,2021,Pickup,Used,Hybrid,Automatic,89429,22100000,0,22100000,Bank transfer,Kano,Salesperson E,3
+S0540,2026-02-02,Toyota,RAV4,2014,SUV,Used,Petrol,Automatic,171064,6870000,0,6870000,Bank transfer,Kano,Salesperson G,4
+S0541,2026-02-02,Toyota,Corolla,2023,Sedan,Used,Petrol,Automatic,41021,12650000,2,12397000,Bank transfer,Lagos,Salesperson G,4
+S0542,2026-02-03,Toyota,RAV4,2019,SUV,Used,Petrol,Automatic,137635,12530000,2,12279400,Financing,Abuja,Salesperson E,3
+S0543,2026-02-04,Ford,Ranger,2017,Pickup,Used,Petrol,Automatic,166152,11910000,3,11552700,Financing,Abuja,Salesperson F,5
+S0544,2026-02-04,Hyundai,Elantra,2021,Sedan,Used,Hybrid,Automatic,81383,8740000,2,8565200,Cash,Lagos,Salesperson G,4
+S0545,2026-02-04,Kia,Rio,2025,Hatchback,New,Petrol,Automatic,75,12760000,0,12760000,Bank transfer,Lagos,Salesperson D,5
+S0546,2026-02-04,Toyota,Camry,2018,Sedan,Used,Petrol,Automatic,74206,9180000,0,9180000,Cash,Port Harcourt,Salesperson A,5
+S0547,2026-02-05,Toyota,Camry,2018,Sedan,Used,Petrol,Automatic,100056,9460000,5,8987000,Bank transfer,Lagos,Salesperson E,3
+S0548,2026-02-06,Toyota,Camry,2020,Sedan,Used,Petrol,Automatic,89040,12640000,10,11376000,Cash,Port Harcourt,Salesperson F,4
+S0549,2026-02-07,Honda,Accord,2025,Sedan,New,Petrol,Automatic,45,25550000,2,25039000,Bank transfer,Kano,Salesperson D,4
+S0550,2026-02-08,Ford,Ranger,2025,Pickup,New,Diesel,Automatic,101,38860000,0,38860000,Cash,Lagos,Salesperson B,3
+S0551,2026-02-09,Toyota,Camry,2015,Sedan,Used,Petrol,Automatic,159882,6580000,7,6119400,Financing,Port Harcourt,Salesperson H,4
+S0552,2026-02-09,Toyota,RAV4,2026,SUV,New,Petrol,Automatic,73,31560000,10,28404000,Bank transfer,Abuja,Salesperson B,5
+S0553,2026-02-10,Hyundai,Elantra,2025,Sedan,New,Petrol,Automatic,98,17090000,0,17090000,Bank transfer,Port Harcourt,Salesperson D,5
+S0554,2026-02-10,Toyota,Camry,2026,Sedan,New,Petrol,Automatic,104,27010000,0,27010000,Cash,Lagos,Salesperson C,5
+S0555,2026-02-11,Honda,CR-V,2026,SUV,New,Petrol,Automatic,41,28350000,0,28350000,Bank transfer,Lagos,Salesperson E,5
+S0556,2026-02-12,Toyota,Corolla,2026,Sedan,New,Hybrid,Manual,92,17710000,0,17710000,Cash,Lagos,Salesperson A,5
+S0557,2026-02-13,Kia,Rio,2019,Hatchback,Used,Petrol,Automatic,64449,4910000,7,4566300,Financing,Lagos,Salesperson E,3
+S0558,2026-02-14,Toyota,Corolla,2018,Sedan,Used,Petrol,Manual,94794,6700000,7,6231000,Financing,Lagos,Salesperson E,5
+S0559,2026-02-15,Kia,Sportage,2016,SUV,Used,Petrol,Automatic,155565,7150000,7,6649500,Cash,Kano,Salesperson D,4
+S0560,2026-02-15,Hyundai,Tucson,2021,SUV,Used,Hybrid,Automatic,69343,14920000,10,13428000,Bank transfer,Lagos,Salesperson G,3
+S0561,2026-02-16,Toyota,Corolla,2020,Sedan,Used,Petrol,Automatic,104912,8330000,2,8163400,Bank transfer,Abuja,Salesperson D,5
+S0562,2026-02-17,toyota,Corolla,2026,Sedan,New,Petrol,Automatic,91,18060000,10,16254000,Cash,Lagos,Salesperson F,5
+S0563,2026-02-18,Toyota,Hilux,2014,Pickup,Used,Petrol,Automatic,259784,9130000,5,8673500,Bank transfer,Port Harcourt,Salesperson B,5
+S0564,2026-02-19,Honda,CR-V,2025,SUV,New,Hybrid,Automatic,50,31710000,3,30758700,Cash,Lagos,Salesperson H,3
+S0565,2026-02-19,toyota,Camry,2019,Sedan,Used,Petrol,Automatic,165667,10800000,0,10800000,Bank transfer,Kano,Salesperson A,3
+S0566,2026-02-19,Hyundai,Tucson,2018,SUV,Used,Petrol,Automatic,113356,10110000,10,9099000,Financing,Lagos,Salesperson G,5
+S0567,2026-02-20,Toyota,RAV4,2021,SUV,Used,Hybrid,Automatic,47327,16770000,5,15931500,Financing,Abuja,Salesperson H,4
+S0568,2026-02-20,Hyundai,Tucson,2014,SUV,Used,Petrol,Automatic,181518,6150000,0,6150000,Bank transfer,Lagos,Salesperson G,4
+S0569,2026-02-20,Toyota,Camry,2018,Sedan,Used,Hybrid,Automatic,103392,9430000,0,9430000,Bank transfer,Abuja,Salesperson C,3
+S0570,2026-02-20,Honda,Accord,2016,Sedan,Used,Petrol,Automatic,165824,6710000,5,6374500,Cash,Ibadan,Salesperson H,5
+S0571,2026-02-21,Toyota,Camry,2018,Sedan,Used,Petrol,Automatic,151179,9020000,0,9020000,Bank transfer,Lagos,Salesperson D,3
+S0572,2026-02-22,Toyota,Corolla,2018,Sedan,Used,Petrol,Automatic,103991,6300000,2,6174000,Cash,Port Harcourt,Salesperson B,4
+S0573,2026-02-23,Toyota,Corolla,2017,Sedan,Used,Petrol,Automatic,160860,6190000,10,5571000,Cash,Ibadan,Salesperson B,4
+S0574,2026-02-24,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,73283,7750000,10,6975000,Financing,Port Harcourt,Salesperson E,5
+S0575,2026-02-25,Kia,Rio,2017,Hatchback,Used,Petrol,Automatic,147651,3740000,7,3478200,Financing,Lagos,Salesperson C,4
+S0576,2026-02-25,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,96387,8280000,7,7700400,Bank transfer,Abuja,Salesperson F,3
+S0577,2026-02-26,Honda,Accord,2026,Sedan,New,Hybrid,Automatic,46,24110000,0,24110000,Bank transfer,Lagos,Salesperson B,4
+S0578,2026-02-28,Toyota,Corolla,2017,Sedan,Used,Petrol,Automatic,134930,5850000,5,5557500,Bank transfer,Lagos,Salesperson F,5
+S0579,2026-02-28,Kia,Rio,2022,Hatchback,Used,Petrol,Manual,39388,7880000,0,7880000,Bank transfer,Lagos,Salesperson H,3
+S0580,2026-02-28,Ford,Ranger,2020,Pickup,Used,Petrol,Automatic,104062,19590000,2,19198200,Cash,Lagos,Salesperson D,5
+S0581,2026-03-02,Toyota,Corolla,2026,Sedan,New,Petrol,Automatic,35,19420000,0,19420000,Cash,Abuja,Salesperson E,3
+S0582,2026-03-03,Toyota,Corolla,2026,Sedan,New,Petrol,Automatic,6,18040000,0,18040000,Financing,Abuja,Salesperson F,3
+S0583,2026-03-03,Toyota,Hilux,2026,Pickup,New,Diesel,Automatic,104,41930000,5,39833500,Cash,Ibadan,Salesperson C,1
+S0584,2026-03-04,Lexus,RX 350,2021,SUV,Used,Petrol,Automatic,91940,29940000,0,29940000,Bank transfer,Lagos,Salesperson F,5
+S0585,2026-03-04,Honda,CR-V,2022,SUV,Used,Petrol,Automatic,34846,18380000,5,17461000,Bank transfer,Kano,Salesperson B,5
+S0586,2026-03-06,Honda,CR-V,2018,SUV,Used,Petrol,Automatic,123173,10370000,3,10058900,Cash,Lagos,Salesperson B,4
+S0587,2026-03-06,honda,CR-V,2017,SUV,Used,Hybrid,Automatic,139207,9580000,0,9580000,Bank transfer,Port Harcourt,Salesperson G,4
+S0588,2026-03-06,Toyota,RAV4,2026,SUV,New,Petrol,Automatic,148,30670000,7,28523100,Bank transfer,Lagos,Salesperson E,5
+S0589,2026-03-06,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,104,19270000,0,19270000,Bank transfer,Abuja,Salesperson E,4
+S0590,2026-03-07,Toyota,RAV4,2023,SUV,Used,Petrol,Automatic,40197,21960000,0,21960000,Bank transfer,Abuja,Salesperson D,3
+S0591,2026-03-07,Toyota,Hilux,2026,Pickup,New,Diesel,Automatic,121,42380000,10,38142000,Bank transfer,Abuja,Salesperson A,4
+S0592,2026-03-07,Kia,Rio,2026,Hatchback,New,Petrol,Automatic,57,12400000,3,12028000,Bank transfer,Ibadan,Salesperson E,5
+S0593,2026-03-08,Toyota,Corolla,2026,Sedan,New,Petrol,Automatic,97,18870000,0,18870000,Financing,Kano,Salesperson F,3
+S0594,2026-03-08,Honda,Accord,2016,Sedan,Used,Petrol,Automatic,92996,7060000,0,7060000,Cash,Abuja,Salesperson G,4
+S0595,2026-03-08,Honda,Accord,2026,Sedan,New,Petrol,Automatic,94,25750000,5,24462500,Bank transfer,Lagos,Salesperson C,3
+S0596,2026-03-11,Ford,Ranger,2026,Pickup,New,Diesel,Automatic,128,40060000,0,40060000,Bank transfer,Port Harcourt,Salesperson F,4
+S0597,2026-03-12,Honda,CR-V,2023,SUV,Used,Petrol,Automatic,39533,19890000,5,18895500,Financing,Ibadan,Salesperson D,5
+S0598,2026-03-13,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,71,32550000,3,31573500,Financing,Abuja,Salesperson F,4
+S0599,2026-03-14,Kia,Rio,2023,Hatchback,Used,Petrol,Automatic,35334,8870000,0,8870000,Bank transfer,Lagos,Salesperson A,3
+S0600,2026-03-16,Honda,CR-V,2026,SUV,New,Hybrid,Automatic,100,29720000,0,29720000,Cash,Lagos,Salesperson H,3
+S0601,2026-03-16,Toyota,Corolla,2022,Sedan,Used,Petrol,Automatic,49887,10680000,0,10680000,Financing,Abuja,Salesperson B,4
+S0602,2026-03-16,Toyota,Camry,2021,Sedan,Used,Petrol,Automatic,59004,14220000,5,13509000,Bank transfer,Port Harcourt,Salesperson F,3
+S0603,2026-03-17,Toyota,RAV4,2026,SUV,New,Petrol,Automatic,106,32220000,3,31253400,Bank transfer,Abuja,Salesperson H,4
+S0604,2026-03-18,Hyundai,Tucson,2017,SUV,Used,Petrol,Automatic,171075,9310000,2,9123800,Financing,Port Harcourt,Salesperson B,3
+S0605,2026-03-19,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,84838,7560000,0,7560000,Bank transfer,Lagos,Salesperson B,3
+S0606,2026-03-19,Honda,Accord,2026,Sedan,New,Hybrid,Automatic,128,25970000,5,24671500,Bank transfer,Abuja,Salesperson B,3
+S0607,2026-03-21,Kia,Sportage,2026,SUV,New,Hybrid,Automatic,122,26220000,0,26220000,Bank transfer,Port Harcourt,Salesperson E,3
+S0608,2026-03-22,Honda,CR-V,2026,SUV,New,Petrol,Automatic,5,31510000,7,29304300,Financing,Ibadan,Salesperson F,5
+S0609,2026-03-24,Toyota,Hilux,2022,Pickup,Used,Diesel,Automatic,40243,26270000,0,26270000,Bank transfer,Lagos,Salesperson A,
+S0610,2026-03-25,Toyota,RAV4,2015,SUV,Used,Petrol,Automatic,145723,7960000,7,7402800,Cash,Abuja,Salesperson B,5
+S0611,2026-03-26,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,84,17910000,10,16119000,Financing,Kano,Salesperson C,3
+S0612,2026-03-27,Toyota,Camry,2014,Sedan,Used,Petrol,Manual,204768,5400000,10,4860000,Bank transfer,Port Harcourt,Salesperson B,5
+S0613,2026-03-28,Lexus,RX 350,2026,SUV,New,Petrol,Automatic,18,57340000,0,57340000,Bank transfer,Lagos,Salesperson H,2
+S0614,2026-03-28,Toyota,Corolla,2020,Sedan,Used,Petrol,Manual,96604,8890000,10,8001000,Bank transfer,Abuja,Salesperson F,4
+S0615,2026-03-28,Kia,Rio,2020,Hatchback,Used,Petrol,Manual,81120,5850000,3,5674500,Bank transfer,Lagos,Salesperson D,3
+S0616,2026-03-28,Kia,Rio,2017,Hatchback,Used,Petrol,Automatic,119787,3970000,0,3970000,Bank transfer,Abuja,Salesperson G,4
+S0617,2026-03-29,Ford,Ranger,2020,Pickup,Used,Hybrid,Automatic,82836,18680000,3,18119600,Bank transfer,Ibadan,Salesperson D,3
+S0618,2026-03-29,Toyota,Corolla,2026,Sedan,New,Petrol,Automatic,86,18620000,0,18620000,Bank transfer,Lagos,Salesperson H,2
+S0619,2026-03-30,Toyota,Camry,2015,Sedan,Used,Petrol,Automatic,174592,6020000,7,5598600,Bank transfer,Abuja,Salesperson G,2
+S0620,2026-03-31,Honda,CR-V,2026,SUV,New,Petrol,Automatic,72,31480000,3,30535600,Bank transfer,Kano,Salesperson G,4
+S0621,2026-04-01,Toyota,Hilux,2025,Pickup,New,Petrol,Automatic,53,41410000,0,41410000,Bank transfer,Abuja,Salesperson D,3
+S0622,2026-04-01,Toyota,RAV4,2021,SUV,Used,Petrol,Automatic,90299,17020000,0,17020000,Bank transfer,Abuja,Salesperson D,3
+S0623,2026-04-02,Toyota,Hilux,2018,Pickup,Used,Diesel,Automatic,94570,15790000,10,14211000,Bank transfer,Port Harcourt,Salesperson G,4
+S0624,2026-04-03,Toyota,Corolla,2021,Sedan,Used,Hybrid,Automatic,46182,9450000,3,9166500,Financing,Ibadan,Salesperson G,5
+S0625,2026-04-03,Honda,Accord,2019,Sedan,Used,Petrol,Automatic,91604,9870000,0,9870000,Bank transfer,Port Harcourt,Salesperson C,1
+S0626,2026-04-04,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,81,18320000,7,17037600,Financing,Port Harcourt,Salesperson B,3
+S0627,2026-04-04,Hyundai,Tucson,2025,SUV,New,Petrol,Automatic,108,27520000,0,27520000,Bank transfer,Kano,Salesperson F,3
+S0628,2026-04-07,Hyundai,Tucson,2026,SUV,New,Petrol,Automatic,10,29130000,0,29130000,Cash,Lagos,Salesperson H,2
+S0629,2026-04-07,Honda,CR-V,2014,SUV,Used,Petrol,Automatic,142594,6440000,0,6440000,Cash,Port Harcourt,Salesperson E,4
+S0630,2026-04-07,Lexus,RX 350,2025,SUV,New,Petrol,Automatic,9,52280000,0,52280000,Bank transfer,Ibadan,Salesperson C,5
+S0631,2026-04-08,Toyota,Camry,2026,Sedan,New,Petrol,Automatic,69,27110000,3,26296700,Financing,Ibadan,Salesperson H,3
+S0632,2026-04-09,Toyota,Camry,2021,Sedan,Used,Petrol,Automatic,80182,13420000,2,13151600,Financing,Kano,Salesperson A,3
+S0633,2026-04-09,Kia,Sportage,2026,SUV,New,Petrol,Automatic,130,27070000,10,24363000,Financing,Lagos,Salesperson G,4
+S0634,2026-04-09,Honda,Accord,2022,Sedan,Used,Petrol,Automatic,56860,14150000,5,13442500,Bank transfer,Abuja,Salesperson D,3
+S0635,2026-04-09,Toyota,Camry,2025,Sedan,New,Petrol,Automatic,136,24660000,7,22933800,Bank transfer,Kano,Salesperson A,3
+S0636,2026-04-10,Kia,Rio,2014,Hatchback,Used,Petrol,Automatic,124464,2790000,3,2706300,Cash,Kano,Salesperson D,3
+S0637,2026-04-10,Lexus,RX 350,2017,SUV,Used,Petrol,Automatic,,16570000,2,16238600,Financing,Port Harcourt,Salesperson E,3
+S0638,2026-04-10,Toyota,Hilux,2014,Pickup,Used,Diesel,Automatic,118056,8690000,10,7821000,Financing,Abuja,Salesperson E,4
+S0639,2026-04-11,Toyota,Corolla,2018,Sedan,Used,Petrol,Automatic,103125,6570000,0,6570000,Financing,Ibadan,Salesperson G,5
+S0640,2026-04-12,Honda,CR-V,2023,SUV,Used,Petrol,Automatic,27601,20210000,0,20210000,Bank transfer,Lagos,Salesperson F,3
+S0641,2026-04-12,Toyota,Camry,2022,Sedan,Used,Petrol,Automatic,54330,15450000,0,15450000,Cash,Lagos,Salesperson H,5
+S0642,2026-04-14,Toyota,RAV4,2018,SUV,Used,Petrol,Automatic,110062,11140000,5,10583000,Bank transfer,Lagos,Salesperson F,5
+S0643,2026-04-14,Toyota,Hilux,2015,Pickup,Used,Diesel,Automatic,169633,9740000,5,9253000,Bank transfer,Lagos,Salesperson C,5
+S0644,2026-04-15,Toyota,Corolla,2026,Sedan,New,Petrol,Automatic,76,19350000,3,18769500,Bank transfer,Port Harcourt,Salesperson G,4
+S0645,2026-04-15,Hyundai,Tucson,2020,SUV,Used,Diesel,Automatic,77740,13320000,2,13053600,Financing,Ibadan,Salesperson F,4
+S0646,2026-04-19,Honda,CR-V,2020,SUV,Used,Petrol,Manual,71717,14080000,5,13376000,Financing,Lagos,Salesperson B,3
+S0647,2026-04-19,Honda,Accord,2025,Sedan,New,Hybrid,Automatic,135,25240000,7,23473200,Financing,Ibadan,Salesperson F,4
+S0648,2026-04-19,Toyota,Camry,2014,Sedan,Used,Petrol,Automatic,155860,5550000,0,5550000,Cash,Ibadan,Salesperson D,5
+S0649,2026-04-20,Toyota,Hilux,2022,Pickup,Used,Diesel,Automatic,62590,24270000,10,21843000,Financing,Ibadan,Salesperson C,4
+S0650,2026-04-20,Toyota,Hilux,2026,Pickup,New,Diesel,Automatic,7,42070000,0,42070000,Financing,Lagos,Salesperson H,4
+S0651,2026-04-21,Ford,Ranger,2021,Pickup,Used,Diesel,Manual,69127,21970000,7,20432100,Bank transfer,Lagos,Salesperson F,5
+S0652,2026-04-22,Hyundai,Tucson,2020,SUV,Used,Petrol,Automatic,98070,12750000,10,11475000,Bank transfer,Port Harcourt,Salesperson H,4
+S0653,2026-04-22,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,40,18850000,5,17907500,Bank transfer,Lagos,Salesperson F,4
+S0654,2026-04-24,Honda,CR-V,2018,SUV,Used,Petrol,Manual,109013,10660000,0,10660000,Bank transfer,Ibadan,Salesperson F,5
+S0655,2026-04-25,Hyundai,Elantra,2016,Sedan,Used,Petrol,Automatic,140544,4980000,0,4980000,Bank transfer,Lagos,Salesperson H,5
+S0656,2026-04-26,Toyota,Corolla,2020,Sedan,Used,Petrol,Automatic,74750,9030000,0,9030000,Financing,Lagos,Salesperson A,5
+S0657,2026-04-27,Toyota,Hilux,2020,Pickup,Used,Diesel,Automatic,95787,20390000,5,19370500,Cash,Kano,Salesperson C,4
+S0658,2026-04-27,Toyota,Camry,2016,Sedan,Used,Petrol,Automatic,166655,6870000,0,6870000,Bank transfer,Lagos,Salesperson C,2
+S0659,2026-04-28,Honda,CR-V,2026,SUV,New,Petrol,Automatic,63,28590000,10,25731000,Financing,Port Harcourt,Salesperson E,5
+S0660,2026-04-29,Toyota,RAV4,2018,SUV,Used,Petrol,Automatic,105993,11750000,10,10575000,Financing,Ibadan,Salesperson E,4
+S0661,2026-04-29,Honda,Accord,2022,Sedan,Used,Petrol,Automatic,71236,15310000,7,14238300,Financing,Kano,Salesperson F,4
+S0662,2026-04-30,Toyota,Corolla,2019,Sedan,Used,Petrol,Automatic,141743,7870000,0,7870000,Financing,Ibadan,Salesperson D,4
+S0663,2026-04-30,Toyota,Camry,2018,Sedan,Used,Diesel,Automatic,108173,8870000,0,8870000,Financing,Lagos,Salesperson E,4
+S0664,2026-05-02,Hyundai,Tucson,2021,SUV,Used,Petrol,Automatic,98101,14060000,10,12654000,Bank transfer,Lagos,Salesperson G,5
+S0665,2026-05-02,Toyota,Corolla,2017,Sedan,Used,Petrol,Automatic,111539,5830000,10,5247000,Financing,Lagos,Salesperson A,2
+S0666,2026-05-03,Toyota,Camry,2015,Sedan,Used,Petrol,Automatic,177200,6590000,0,6590000,Financing,Port Harcourt,Salesperson F,3
+S0667,2026-05-03,Hyundai,Tucson,2016,SUV,Used,Petrol,Automatic,118138,7760000,0,7760000,Bank transfer,Lagos,Salesperson G,5
+S0668,2026-05-05,Honda,CR-V,2025,SUV,New,Petrol,Automatic,18,30790000,0,30790000,Financing,Lagos,Salesperson E,5
+S0669,2026-05-06,Kia,Rio,2014,Hatchback,Used,Hybrid,Automatic,199272,2770000,0,2770000,Bank transfer,Abuja,Salesperson H,4
+S0670,2026-05-06,Kia,Rio,2014,Hatchback,Used,Petrol,Automatic,190007,2710000,0,2710000,Bank transfer,Lagos,Salesperson G,3
+S0671,2026-05-08,Toyota,Hilux,2015,Pickup,Used,Diesel,Manual,163548,10190000,5,9680500,Cash,Abuja,Salesperson H,5
+S0672,2026-05-08,Hyundai,Tucson,2025,SUV,New,Petrol,Automatic,35,26590000,3,25792300,Bank transfer,Port Harcourt,Salesperson C,5
+S0673,2026-05-08,Kia,Rio,2015,Hatchback,Used,Petrol,Automatic,150830,3020000,3,2929400,Cash,Ibadan,Salesperson G,5
+S0674,2026-05-09,Honda,CR-V,2025,SUV,New,Petrol,Automatic,55,31710000,0,31710000,Cash,Kano,Salesperson B,1
+S0675,2026-05-09,Lexus,RX 350,2018,SUV,Used,Petrol,Automatic,134036,18980000,0,18980000,Bank transfer,Kano,Salesperson C,4
+S0676,2026-05-10,Honda,CR-V,2018,SUV,Used,Petrol,Manual,153483,11400000,2,11172000,Bank transfer,Lagos,Salesperson G,4
+S0677,2026-05-10,Hyundai,Tucson,2026,SUV,New,Petrol,Manual,137,27170000,0,27170000,Financing,Abuja,Salesperson E,2
+S0678,2026-05-11,kia,Rio,2025,Hatchback,New,Hybrid,Manual,40,12570000,10,11313000,Financing,Abuja,Salesperson H,2
+S0679,2026-05-11,Toyota,Camry,2017,Sedan,Used,Petrol,Automatic,130977,7940000,0,7940000,Bank transfer,Lagos,Salesperson B,3
+S0680,2026-05-12,Hyundai,Elantra,2023,Sedan,Used,Petrol,Automatic,57906,11260000,2,11034800,Bank transfer,Lagos,Salesperson B,3
+S0681,2026-05-13,Toyota,RAV4,2022,SUV,Used,Petrol,Automatic,52022,18380000,3,17828600,Bank transfer,Abuja,Salesperson F,5
+S0682,2026-05-14,Toyota,Corolla,2017,Sedan,Used,Petrol,Automatic,121594,6160000,7,5728800,Bank transfer,Abuja,Salesperson H,1
+S0683,2026-05-15,Honda,Accord,2026,Sedan,New,Petrol,Automatic,127,25800000,5,24510000,Bank transfer,Lagos,Salesperson H,4
+S0684,2026-05-18,Honda,Accord,2020,Sedan,Used,Petrol,Manual,89900,12200000,7,11346000,Cash,Lagos,Salesperson D,4
+S0685,2026-05-18,Kia,Rio,2017,Hatchback,Used,Petrol,Automatic,95954,3830000,3,3715100,Cash,Abuja,Salesperson F,4
+S0686,2026-05-20,Honda,CR-V,2026,SUV,New,Petrol,Automatic,23,29040000,0,29040000,Bank transfer,Port Harcourt,Salesperson A,5
+S0687,2026-05-20,Honda,CR-V,2016,SUV,Used,Petrol,Automatic,115104,8140000,10,7326000,Bank transfer,Lagos,Salesperson E,2
+S0688,2026-05-21,Hyundai,Elantra,2025,Sedan,New,Petrol,Automatic,55,17870000,2,17512600,Bank transfer,Abuja,Salesperson G,4
+S0689,2026-05-22,Toyota,Corolla,2025,Sedan,New,Petrol,Manual,42,18230000,10,16407000,Bank transfer,Lagos,Salesperson F,4
+S0690,2026-05-22,Honda,CR-V,2026,SUV,New,Petrol,Automatic,116,30640000,5,29108000,Bank transfer,Kano,Salesperson D,4
+S0691,2026-05-22,Toyota,RAV4,2022,SUV,Used,Hybrid,Automatic,88246,19250000,0,19250000,Cash,Lagos,Salesperson D,5
+S0692,2026-05-23,Kia,Rio,2020,Hatchback,Used,Petrol,Automatic,118162,5600000,7,5208000,Cash,Port Harcourt,Salesperson G,5
+S0693,2026-05-24,Honda,CR-V,2016,SUV,Used,Petrol,Automatic,153430,8400000,10,7560000,Bank transfer,Abuja,Salesperson C,5
+S0694,2026-05-25,Honda,Accord,2016,Sedan,Used,Petrol,Automatic,138897,7370000,0,7370000,Cash,Port Harcourt,Salesperson F,5
+S0695,2026-05-25,Toyota,RAV4,2022,SUV,Used,Petrol,Automatic,69924,18620000,0,18620000,Bank transfer,Lagos,Salesperson C,5
+S0696,2026-05-25,Toyota,Camry,2026,Sedan,New,Petrol,Automatic,133,24460000,7,22747800,Financing,Abuja,Salesperson B,5
+S0697,2026-05-26,Toyota,Corolla,2021,Sedan,Used,Petrol,Automatic,98468,9900000,0,9900000,Financing,Abuja,Salesperson H,4
+S0698,2026-05-26,Toyota,Camry,2016,Sedan,Used,Petrol,Automatic,136842,7640000,3,7410800,Cash,Ibadan,Salesperson H,3
+S0699,2026-05-27,Toyota,Camry,2026,Sedan,New,Petrol,Automatic,21,25870000,3,25093900,Cash,Abuja,Salesperson B,3
+S0700,2026-05-27,Toyota,Hilux,2023,Pickup,Used,Diesel,Automatic,35481,28810000,3,27945700,Financing,Ibadan,Salesperson D,4
+S0701,2026-05-27,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,101982,7840000,0,7840000,Bank transfer,Port Harcourt,Salesperson E,5
+S0702,2026-05-28,Toyota,Camry,2019,Sedan,Used,Petrol,Automatic,105385,10160000,0,10160000,Bank transfer,Abuja,Salesperson F,4
+S0703,2026-05-30,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,59,29190000,0,29190000,Financing,Lagos,Salesperson B,4
+S0704,2026-05-30,Honda,Accord,2026,Sedan,New,Petrol,Manual,111,23670000,5,22486500,Bank transfer,Ibadan,Salesperson D,2
+S0705,2026-05-30,Toyota,Corolla,2017,Sedan,Used,Petrol,Automatic,133933,6040000,2,5919200,Bank transfer,Lagos,Salesperson H,4
+S0706,2026-05-31,Honda,CR-V,2023,SUV,Used,Petrol,Automatic,58199,20520000,2,20109600,Financing,Lagos,Salesperson H,3
+S0707,2026-05-31,Toyota,Corolla,2017,Sedan,Used,Petrol,Automatic,106948,5580000,5,5301000,Financing,Ibadan,Salesperson A,3
+S0708,2026-06-01,Ford,Ranger,2021,Pickup,Used,Diesel,Automatic,48633,21550000,3,20903500,Bank transfer,Lagos,Salesperson C,
+S0709,2026-06-01,Toyota,Corolla,2023,Sedan,Used,Petrol,Automatic,,12560000,2,12308800,Bank transfer,Lagos,Salesperson B,4
+S0710,2026-06-01,Honda,Accord,2021,Sedan,Used,Petrol,Automatic,65956,13220000,2,12955600,Bank transfer,Lagos,Salesperson H,5
+S0711,2026-06-02,Honda,CR-V,2016,SUV,Used,Petrol,Automatic,149296,7930000,0,7930000,Cash,Kano,Salesperson B,4
+S0712,2026-06-04,Honda,CR-V,2023,SUV,Used,Petrol,Automatic,37291,20500000,5,19475000,Bank transfer,Port Harcourt,Salesperson E,4
+S0713,2026-06-05,Lexus,RX 350,2015,SUV,Used,Petrol,Automatic,178565,13480000,0,13480000,Bank transfer,Kano,Salesperson F,1
+S0714,2026-06-05,Lexus,RX 350,2025,SUV,New,Petrol,Automatic,25,54360000,2,53272800,Bank transfer,Abuja,Salesperson C,5
+S0715,2026-06-06,Toyota,Corolla,2023,Sedan,Used,Petrol,Automatic,58223,13230000,10,11907000,Financing,Ibadan,Salesperson F,5
+S0716,2026-06-07,Hyundai,Elantra,2014,Sedan,Used,Petrol,Automatic,220572,3630000,0,3630000,Cash,Port Harcourt,Salesperson F,4
+S0717,2026-06-09,Toyota,Hilux,2018,Pickup,Used,Diesel,Automatic,106559,15230000,0,15230000,Bank transfer,Port Harcourt,Salesperson D,5
+S0718,2026-06-09,Honda,Accord,2021,Sedan,Used,Petrol,Automatic,,12570000,2,12318600,Bank transfer,Lagos,Salesperson H,2
+S0719,2026-06-09,Toyota,Corolla,2026,Sedan,New,Petrol,Automatic,130,18070000,0,18070000,Financing,Abuja,Salesperson C,3
+S0720,2026-06-10,Hyundai,Elantra,2025,Sedan,New,Hybrid,Automatic,69,17440000,0,17440000,Cash,Abuja,Salesperson A,4
+S0721,2026-06-11,Ford,Ranger,2016,Pickup,Used,Diesel,Automatic,131037,10880000,7,10118400,Bank transfer,Kano,Salesperson F,4
+S0722,2026-06-11,Honda,CR-V,2022,SUV,Used,Petrol,Automatic,67750,18380000,0,18380000,Financing,Lagos,Salesperson A,4
+S0723,2026-06-12,Toyota,Corolla,2019,Sedan,Used,Petrol,Automatic,148142,7410000,0,7410000,Bank transfer,Port Harcourt,Salesperson B,
+S0724,2026-06-12,Kia,Sportage,2025,SUV,New,Petrol,Automatic,43,27930000,5,26533500,Bank transfer,Abuja,Salesperson A,5
+S0725,2026-06-12,Kia,Sportage,2026,SUV,New,Hybrid,Automatic,87,26920000,0,26920000,Cash,Lagos,Salesperson C,3
+S0726,2026-06-13,Toyota,Corolla,2022,Sedan,Used,Petrol,Automatic,75034,11440000,7,10639200,Bank transfer,Port Harcourt,Salesperson E,
+S0727,2026-06-13,Lexus,RX 350,2026,SUV,New,Petrol,Automatic,82,55020000,3,53369400,Bank transfer,Kano,Salesperson H,3
+S0728,2026-06-13,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,83,19290000,0,19290000,Bank transfer,Ibadan,Salesperson B,5
+S0729,2026-06-15,Kia,Sportage,2018,SUV,Used,Petrol,Automatic,134041,9140000,7,8500200,Bank transfer,Abuja,Salesperson C,5
+S0730,2026-06-15,Honda,Accord,2025,Sedan,New,Petrol,Automatic,64,23960000,2,23480800,Cash,Lagos,Salesperson A,4
+S0731,2026-06-16,Toyota,Corolla,2026,Sedan,New,Petrol,Automatic,136,18210000,3,17663700,Bank transfer,Lagos,Salesperson F,4
+S0732,2026-06-16,Toyota,Camry,2025,Sedan,New,Petrol,Automatic,95,25420000,10,22878000,Financing,Port Harcourt,Salesperson E,5
+S0733,2026-06-17,Kia,Rio,2026,Hatchback,New,Petrol,Automatic,71,11830000,0,11830000,Cash,Lagos,Salesperson C,5
+S0734,2026-06-17,Toyota,Corolla,2026,Sedan,New,Petrol,Automatic,62,19360000,10,17424000,Bank transfer,Ibadan,Salesperson E,4
+S0735,2026-06-17,Toyota,Hilux,2025,Pickup,New,Diesel,Automatic,79,43160000,10,38844000,Financing,Lagos,Salesperson G,5
+S0736,2026-06-18,Kia,Sportage,2018,SUV,Used,Petrol,Automatic,135282,9180000,5,8721000,Bank transfer,Kano,Salesperson H,3
+S0737,2026-06-19,Toyota,Camry,2022,Sedan,Used,Petrol,Automatic,71782,14680000,0,14680000,Bank transfer,Kano,Salesperson G,3
+S0738,2026-06-20,Lexus,RX 350,2021,SUV,Used,Petrol,Automatic,73809,28690000,5,27255500,Bank transfer,Lagos,Salesperson G,3
+S0739,2026-06-20,Toyota,RAV4,2026,SUV,New,Petrol,Automatic,83,31810000,7,29583300,Financing,Lagos,Salesperson B,3
+S0740,2026-06-21,Kia,Sportage,2026,SUV,New,Petrol,Automatic,121,25740000,10,23166000,Bank transfer,Ibadan,Salesperson H,4
+S0741,2026-06-22,Honda,Accord,2025,Sedan,New,Petrol,Automatic,72,24320000,3,23590400,Financing,Ibadan,Salesperson C,3
+S0742,2026-06-24,Toyota,Camry,2026,Sedan,New,Petrol,Automatic,83,25670000,0,25670000,Bank transfer,Lagos,Salesperson H,4
+S0743,2026-06-24,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,,31500000,2,30870000,Bank transfer,Abuja,Salesperson C,4
+S0744,2026-06-25,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,77634,7730000,0,7730000,Bank transfer,Lagos,Salesperson D,3
+S0745,2026-06-26,Ford,Ranger,2015,Pickup,Used,Diesel,Automatic,201296,10110000,0,10110000,Cash,Lagos,Salesperson E,4
+S0746,2026-06-27,Honda,CR-V,2014,SUV,Used,Petrol,Automatic,233537,6760000,0,6760000,Financing,Abuja,Salesperson E,4
+S0747,2026-06-27,Toyota,Camry,2025,Sedan,New,Petrol,Automatic,6,25730000,2,25215400,Cash,Kano,Salesperson C,4
+S0748,2026-06-27,Hyundai,Tucson,2025,SUV,New,Petrol,Automatic,59,27780000,10,25002000,Bank transfer,Lagos,Salesperson D,5
+S0749,2026-06-28,Honda,Accord,2025,Sedan,New,Petrol,Automatic,115,25890000,0,25890000,Cash,Lagos,Salesperson E,5
+S0750,2026-06-28,Toyota,Camry,2025,Sedan,New,Petrol,Automatic,94,27280000,0,27280000,Cash,Abuja,Salesperson A,
+S0751,2026-06-28,Honda,Accord,2025,Sedan,New,Petrol,Automatic,74,26490000,0,26490000,Cash,Abuja,Salesperson H,4
+S0752,2026-06-28,Kia,Sportage,2026,SUV,New,Petrol,Automatic,31,27490000,3,26665300,Bank transfer,Kano,Salesperson G,5
+S0753,2026-06-30,Toyota,Camry,2022,Sedan,Used,Diesel,Automatic,83004,15450000,10,13905000,Bank transfer,Abuja,Salesperson E,5
+S0754,2026-06-30,Honda,CR-V,2026,SUV,New,Petrol,Automatic,52,28360000,0,28360000,Bank transfer,Abuja,Salesperson A,4
+S0755,2026-07-01,Toyota,Corolla,2026,Sedan,New,Petrol,Automatic,47,17500000,10,15750000,Cash,Abuja,Salesperson E,3
+S0756,2026-07-02,Toyota,Corolla,2026,Sedan,New,Petrol,Manual,62,17820000,0,17820000,Financing,Abuja,Salesperson B,5
+S0757,2026-07-03,Toyota,Camry,2017,Sedan,Used,Petrol,Automatic,139208,8620000,0,8620000,Bank transfer,Ibadan,Salesperson C,4
+S0758,2026-07-03,Toyota,RAV4,2015,SUV,Used,Petrol,Manual,92064,7840000,0,7840000,Bank transfer,Lagos,Salesperson F,
+S0759,2026-07-04,Honda,Accord,2025,Sedan,New,Petrol,Manual,23,26120000,10,23508000,Bank transfer,Kano,Salesperson E,3
+S0760,2026-07-06,Honda,CR-V,2020,SUV,Used,Petrol,Automatic,106006,13230000,7,12303900,Bank transfer,Port Harcourt,Salesperson H,4
+S0761,2026-07-06,Ford,Ranger,2020,Pickup,Used,Hybrid,Automatic,99695,19430000,2,19041400,Cash,Lagos,Salesperson F,5
+S0762,2026-07-06,Toyota,RAV4,2016,SUV,Used,Petrol,Automatic,183354,8340000,10,7506000,Bank transfer,Port Harcourt,Salesperson D,5
+S0763,2026-07-06,Honda,CR-V,2020,SUV,Used,Petrol,Automatic,115313,13440000,7,12499200,Cash,Abuja,Salesperson D,2
+S0764,2026-07-06,Honda,Accord,2023,Sedan,Used,Hybrid,Automatic,42639,16140000,0,16140000,Cash,Abuja,Salesperson C,5
+S0765,2026-07-07,Honda,CR-V,2019,SUV,Used,Petrol,Automatic,107931,12250000,2,12005000,Bank transfer,Abuja,Salesperson G,3
+S0766,2026-07-08,Kia,Rio,2015,Hatchback,Used,Petrol,Automatic,147486,3180000,3,3084600,Cash,Abuja,Salesperson H,5
+S0767,2026-07-08,Toyota,Corolla,2017,Sedan,Used,Petrol,Automatic,124181,5760000,5,5472000,Financing,Abuja,Salesperson D,2
+S0768,2026-07-09,Kia,Rio,2025,Hatchback,New,Petrol,Automatic,39,12980000,0,12980000,Cash,Lagos,Salesperson A,5
+S0769,2026-07-09,Kia,Sportage,2018,SUV,Used,Petrol,Automatic,143996,10130000,7,9420900,Bank transfer,Lagos,Salesperson G,5
+S0770,2026-07-09,Honda,CR-V,2022,SUV,Used,Petrol,Manual,52127,17790000,3,17256300,Cash,Lagos,Salesperson G,2
+S0771,2026-07-10,Kia,Sportage,2025,SUV,New,Petrol,Automatic,48,26370000,2,25842600,Bank transfer,Abuja,Salesperson D,5
+S0772,2026-07-11,Toyota,Corolla,2026,Sedan,New,Petrol,Automatic,55,17860000,5,16967000,Financing,Lagos,Salesperson A,3
+S0773,2026-07-11,Honda,CR-V,2026,SUV,New,Petrol,Automatic,92,30810000,3,29885700,Financing,Port Harcourt,Salesperson F,
+S0774,2026-07-12,Kia,Sportage,2022,SUV,Used,Hybrid,Automatic,84567,16630000,0,16630000,Bank transfer,Port Harcourt,Salesperson A,4
+S0775,2026-07-12,Honda,CR-V,2016,SUV,Used,Petrol,Automatic,147260,8550000,5,8122500,Financing,Lagos,Salesperson C,3
+S0776,2026-07-14,Toyota,Hilux,2016,Pickup,Used,Hybrid,Automatic,171441,11280000,0,11280000,Bank transfer,Kano,Salesperson H,5
+S0777,2026-07-16,Toyota,RAV4,2023,SUV,Used,Petrol,Automatic,43794,22200000,3,21534000,Cash,Kano,Salesperson F,3
+S0778,2026-07-17,Hyundai,Elantra,2020,Sedan,Used,Petrol,Manual,99945,7670000,10,6903000,Cash,Lagos,Salesperson C,3
+S0779,2026-07-18,Toyota,RAV4,2018,SUV,Used,Petrol,Automatic,100745,11730000,10,10557000,Financing,Ibadan,Salesperson H,5
+S0780,2026-07-18,Toyota,RAV4,2015,SUV,Used,Petrol,Manual,82002,7250000,0,7250000,Financing,Lagos,Salesperson C,4
+S0781,2026-07-18,Honda,CR-V,2017,SUV,Used,Hybrid,Manual,150720,9670000,10,8703000,Bank transfer,Kano,Salesperson E,3
+S0782,2026-07-18,Toyota,Corolla,2026,Sedan,New,Petrol,Automatic,17,19150000,7,17809500,Bank transfer,Port Harcourt,Salesperson A,5
+S0783,2026-07-19,Toyota,RAV4,2015,SUV,Used,Petrol,Automatic,181360,8010000,7,7449300,Financing,Kano,Salesperson D,5
+S0784,2026-07-19,Toyota,Hilux,2022,Pickup,Used,Diesel,Automatic,55319,23820000,0,23820000,Bank transfer,Lagos,Salesperson H,4
+S0785,2026-07-22,Hyundai,Tucson,2022,SUV,Used,Hybrid,Automatic,52498,16880000,5,16036000,Cash,Abuja,Salesperson G,4
+S0786,2026-07-27,Honda,CR-V,2022,SUV,Used,Petrol,Automatic,53639,18950000,3,18381500,Cash,Lagos,Salesperson D,3
+S0787,2026-07-27,Toyota,Corolla,2017,Sedan,Used,Petrol,Automatic,,5760000,7,5356800,Financing,Lagos,Salesperson B,5
+S0788,2026-07-27,toyota,RAV4,2026,SUV,New,Petrol,Automatic,17,29200000,3,28324000,Bank transfer,Port Harcourt,Salesperson D,2
+S0789,2026-07-28,Honda,CR-V,2025,SUV,New,Diesel,Automatic,111,31490000,5,29915500,Bank transfer,Lagos,Salesperson F,5
+S0790,2026-07-28,Honda,CR-V,2026,SUV,New,Petrol,Automatic,14,29030000,0,29030000,Bank transfer,Lagos,Salesperson B,4
+S0791,2026-07-29,Honda,Accord,2023,Sedan,Used,Petrol,Automatic,47174,16650000,0,16650000,Bank transfer,Port Harcourt,Salesperson C,4
+S0792,2026-07-30,Kia,Rio,2019,Hatchback,Used,Petrol,Automatic,72885,5090000,5,4835500,Financing,Lagos,Salesperson G,3
+S0793,2026-07-31,Toyota,Camry,2017,Sedan,Used,Petrol,Automatic,88349,8020000,7,7458600,Financing,Abuja,Salesperson H,5
+S0794,2026-07-31,Honda,CR-V,2023,SUV,Used,Petrol,Automatic,44435,19370000,7,18014100,Bank transfer,Lagos,Salesperson E,4
+S0795,2026-07-31,Toyota,Corolla,2025,Sedan,New,Petrol,Manual,22,18720000,7,17409600,Bank transfer,Lagos,Salesperson D,5
+S0796,2026-08-01,Toyota,Camry,2026,Sedan,New,Petrol,Automatic,91,24530000,5,23303500,Bank transfer,Lagos,Salesperson D,4
+S0797,2026-08-01,Toyota,Corolla,2020,Sedan,Used,Petrol,Automatic,62647,8140000,0,8140000,Cash,Abuja,Salesperson H,3
+S0798,2026-08-01,Toyota,RAV4,2023,SUV,Used,Petrol,Automatic,53847,20450000,2,20041000,Bank transfer,Lagos,Salesperson G,3
+S0799,2026-08-02,Toyota,Hilux,2018,Pickup,Used,Diesel,Automatic,122892,15160000,3,14705200,Bank transfer,Lagos,Salesperson C,4
+S0800,2026-08-03,Honda,Accord,2018,Sedan,Used,Petrol,Automatic,129493,8730000,3,8468100,Cash,Abuja,Salesperson A,5
+S0801,2026-08-05,Toyota,Corolla,2018,Sedan,Used,Petrol,Automatic,112482,6410000,2,6281800,Financing,Lagos,Salesperson C,5
+S0802,2026-08-05,Honda,CR-V,2020,SUV,Used,Petrol,Automatic,68945,13510000,0,13510000,Financing,Kano,Salesperson E,3
+S0803,2026-08-06,Toyota,Camry,2022,Sedan,Used,Petrol,Automatic,50089,15930000,7,14814900,Cash,Abuja,Salesperson D,5
+S0804,2026-08-06,Toyota,Camry,2023,Sedan,Used,Petrol,Automatic,30312,17440000,0,17440000,Financing,Abuja,Salesperson A,4
+S0805,2026-08-06,Honda,CR-V,2017,SUV,Used,Petrol,Automatic,170671,9550000,0,9550000,Financing,Lagos,Salesperson H,4
+S0806,2026-08-07,Toyota,Corolla,2021,Sedan,Used,Petrol,Automatic,54937,9690000,5,9205500,Bank transfer,Abuja,Salesperson H,3
+S0807,2026-08-07,Honda,Accord,2022,Sedan,Used,Petrol,Automatic,75702,15480000,0,15480000,Financing,Abuja,Salesperson C,4
+S0808,2026-08-07,Toyota,Hilux,2023,Pickup,Used,Hybrid,Automatic,31198,29660000,3,28770200,Bank transfer,Kano,Salesperson F,4
+S0809,2026-08-08,Toyota,Corolla,2026,Sedan,New,Hybrid,Automatic,9,19350000,0,19350000,Bank transfer,Port Harcourt,Salesperson E,
+S0810,2026-08-09,Honda,Accord,2014,Sedan,Used,Petrol,Automatic,203290,5290000,0,5290000,Cash,Kano,Salesperson C,5
+S0811,2026-08-10,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,19,18490000,5,17565500,Bank transfer,Abuja,Salesperson C,4
+S0812,2026-08-10,honda,CR-V,2016,SUV,Used,Petrol,Manual,165270,8370000,10,7533000,Cash,Lagos,Salesperson G,5
+S0813,2026-08-12,Hyundai,Elantra,2026,Sedan,New,Petrol,Automatic,122,16720000,0,16720000,Cash,Abuja,Salesperson G,4
+S0814,2026-08-12,Toyota,Camry,2023,Sedan,Used,Petrol,Automatic,62213,17750000,10,15975000,Financing,Lagos,Salesperson E,3
+S0815,2026-08-14,Toyota,RAV4,2018,SUV,Used,Petrol,Automatic,135703,11520000,0,11520000,Cash,Abuja,Salesperson D,3
+S0816,2026-08-16,Toyota,Corolla,2021,Sedan,Used,Petrol,Manual,56331,9370000,0,9370000,Financing,Ibadan,Salesperson E,5
+S0817,2026-08-17,Hyundai,Elantra,2018,Sedan,Used,Petrol,Automatic,88727,6290000,0,6290000,Financing,Kano,Salesperson G,4
+S0818,2026-08-18,Toyota,Camry,2022,Sedan,Used,Petrol,Automatic,54708,16230000,3,15743100,Cash,Abuja,Salesperson A,3
+S0819,2026-08-18,Toyota,RAV4,2016,SUV,Used,Petrol,Manual,173544,8910000,3,8642700,Cash,Ibadan,Salesperson G,4
+S0820,2026-08-19,Toyota,Camry,2020,Sedan,Used,Petrol,Automatic,85584,11780000,5,11191000,Financing,Abuja,Salesperson E,1
+S0821,2026-08-20,Toyota,Camry,2026,Sedan,New,Petrol,Automatic,44,25610000,3,24841700,Bank transfer,Port Harcourt,Salesperson H,3
+S0822,2026-08-20,Kia,Sportage,2026,SUV,New,Petrol,Automatic,97,25900000,7,24087000,Financing,Kano,Salesperson H,4
+S0823,2026-08-20,Toyota,Corolla,2014,Sedan,Used,Petrol,Automatic,148130,4130000,5,3923500,Bank transfer,Lagos,Salesperson F,3
+S0824,2026-08-20,Toyota,RAV4,2016,SUV,Used,Petrol,Automatic,146200,8550000,0,8550000,Bank transfer,Lagos,Salesperson D,4
+S0825,2026-08-21,Toyota,Hilux,2026,Pickup,New,Petrol,Manual,74,41720000,0,41720000,Bank transfer,Ibadan,Salesperson H,
+S0826,2026-08-22,Kia,Sportage,2025,SUV,New,Petrol,Manual,131,26460000,2,25930800,Bank transfer,Abuja,Salesperson C,3
+S0827,2026-08-22,Kia,Rio,2014,Hatchback,Used,Petrol,Automatic,177489,2670000,0,2670000,Cash,Ibadan,Salesperson D,4
+S0828,2026-08-22,Honda,Accord,2026,Sedan,New,Petrol,Manual,134,24280000,2,23794400,Bank transfer,Abuja,Salesperson F,3
+S0829,2026-08-23,Honda,Accord,2016,Sedan,Used,Hybrid,Automatic,157597,6830000,7,6351900,Financing,Kano,Salesperson E,4
+S0830,2026-08-24,Toyota,Corolla,2026,Sedan,New,Hybrid,Automatic,46,18620000,7,17316600,Cash,Abuja,Salesperson F,4
+S0831,2026-08-25,Toyota,Camry,2025,Sedan,New,Petrol,Automatic,132,26550000,7,24691500,Financing,Abuja,Salesperson D,4
+S0832,2026-08-25,Kia,Rio,2025,Hatchback,New,Hybrid,Automatic,46,13180000,10,11862000,Bank transfer,Lagos,Salesperson E,4
+S0833,2026-08-28,Toyota,Corolla,2016,Sedan,Used,Petrol,Automatic,140947,5430000,2,5321400,Financing,Port Harcourt,Salesperson H,5
+S0834,2026-08-29,Honda,CR-V,2017,SUV,Used,Petrol,Automatic,122678,8950000,0,8950000,Bank transfer,Lagos,Salesperson C,4
+S0835,2026-08-29,Kia,Rio,2018,Hatchback,Used,Petrol,Automatic,103471,4740000,0,4740000,Bank transfer,Lagos,Salesperson C,1
+S0836,2026-08-29,Honda,CR-V,2015,SUV,Used,Hybrid,Automatic,147123,7440000,7,6919200,Bank transfer,Port Harcourt,Salesperson G,3
+S0837,2026-08-30,Toyota,Corolla,2026,Sedan,New,Petrol,Automatic,19,19490000,0,19490000,Cash,Lagos,Salesperson C,4
+S0838,2026-09-02,Toyota,Camry,2021,Sedan,Used,Petrol,Automatic,45346,14180000,0,14180000,Bank transfer,Lagos,Salesperson A,5
+S0839,2026-09-02,Kia,Rio,2025,Hatchback,New,Petrol,Automatic,,12070000,5,11466500,Bank transfer,Lagos,Salesperson E,5
+S0840,2026-09-03,Ford,Ranger,2017,Pickup,Used,Diesel,Automatic,171299,12500000,5,11875000,Bank transfer,Ibadan,Salesperson A,4
+S0841,2026-09-03,Hyundai,Elantra,2018,Sedan,Used,Petrol,Automatic,,6010000,0,6010000,Financing,Lagos,Salesperson H,1
+S0842,2026-09-03,Lexus,RX 350,2015,SUV,Used,Petrol,Automatic,119507,13550000,5,12872500,Bank transfer,Ibadan,Salesperson G,5
+S0843,2026-09-04,Kia,Rio,2025,Hatchback,New,Petrol,Automatic,40,13120000,0,13120000,Bank transfer,Port Harcourt,Salesperson E,4
+S0844,2026-09-05,Honda,Accord,2025,Sedan,New,Petrol,Automatic,46,25070000,0,25070000,Bank transfer,Lagos,Salesperson E,3
+S0845,2026-09-05,Honda,CR-V,2025,SUV,New,Hybrid,Automatic,69,31390000,7,29192700,Bank transfer,Lagos,Salesperson G,4
+S0846,2026-09-06,Toyota,Corolla,2020,Sedan,Used,Hybrid,Automatic,123293,8520000,5,8094000,Bank transfer,Abuja,Salesperson G,4
+S0847,2026-09-07,Kia,Sportage,2025,SUV,New,Petrol,Automatic,9,27920000,0,27920000,Financing,Lagos,Salesperson C,4
+S0848,2026-09-08,Hyundai,Elantra,2017,Sedan,Used,Petrol,Automatic,151857,5080000,0,5080000,Bank transfer,Lagos,Salesperson G,4
+S0849,2026-09-08,Honda,Accord,2017,Sedan,Used,Petrol,Automatic,103552,7970000,5,7571500,Bank transfer,Port Harcourt,Salesperson E,1
+S0850,2026-09-08,Hyundai,Tucson,2014,SUV,Used,Petrol,Automatic,192269,5690000,0,5690000,Bank transfer,Ibadan,Salesperson F,2
+S0851,2026-09-08,Honda,CR-V,2026,SUV,New,Petrol,Automatic,23,28530000,7,26532900,Financing,Abuja,Salesperson D,4
+S0852,2026-09-09,Ford,Ranger,2025,Pickup,New,Diesel,Automatic,116,38810000,0,38810000,Financing,Ibadan,Salesperson F,3
+S0853,2026-09-10,Kia,Rio,2025,Hatchback,New,Petrol,Automatic,58,12210000,0,12210000,Financing,Port Harcourt,Salesperson E,4
+S0854,2026-09-11,Ford,Ranger,2023,Pickup,Used,Diesel,Automatic,41652,25880000,3,25103600,Bank transfer,Port Harcourt,Salesperson F,4
+S0855,2026-09-11,Honda,CR-V,2022,SUV,Used,Petrol,Automatic,55126,16970000,10,15273000,Bank transfer,Port Harcourt,Salesperson H,5
+S0856,2026-09-11,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,73,19610000,0,19610000,Bank transfer,Abuja,Salesperson E,5
+S0857,2026-09-12,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,35,30280000,0,30280000,Bank transfer,Lagos,Salesperson G,3
+S0858,2026-09-12,Lexus,RX 350,2019,SUV,Used,Petrol,Automatic,97475,21670000,5,20586500,Bank transfer,Ibadan,Salesperson D,4
+S0859,2026-09-15,Honda,Accord,2020,Sedan,Used,Petrol,Automatic,84986,10990000,2,10770200,Bank transfer,Ibadan,Salesperson H,4
+S0860,2026-09-16,Hyundai,Elantra,2023,Sedan,Used,Petrol,Automatic,61563,11150000,2,10927000,Bank transfer,Port Harcourt,Salesperson D,4
+S0861,2026-09-17,Honda,CR-V,2026,SUV,New,Petrol,Automatic,56,28980000,10,26082000,Bank transfer,Port Harcourt,Salesperson H,4
+S0862,2026-09-17,Hyundai,Tucson,2021,SUV,Used,Hybrid,Automatic,74291,15530000,0,15530000,Financing,Lagos,Salesperson D,4
+S0863,2026-09-17,Lexus,RX 350,2020,SUV,Used,Petrol,Automatic,101159,26300000,0,26300000,Cash,Abuja,Salesperson H,5
+S0864,2026-09-18,Toyota,RAV4,2026,SUV,New,Petrol,Automatic,102,31700000,2,31066000,Bank transfer,Port Harcourt,Salesperson G,3
+S0865,2026-09-18,Toyota,Hilux,2018,Pickup,Used,Diesel,Automatic,139480,14690000,2,14396200,Financing,Abuja,Salesperson B,4
+S0866,2026-09-19,Toyota,Camry,2015,Sedan,Used,Petrol,Automatic,159191,6720000,0,6720000,Bank transfer,Port Harcourt,Salesperson H,2
+S0867,2026-09-19,Hyundai,Tucson,2018,SUV,Used,Petrol,Automatic,114571,10460000,0,10460000,Bank transfer,Port Harcourt,Salesperson C,3
+S0868,2026-09-21,Honda,Accord,2019,Sedan,Used,Hybrid,Automatic,70312,10220000,0,10220000,Financing,Abuja,Salesperson A,4
+S0869,2026-09-21,Kia,Sportage,2025,SUV,New,Petrol,Automatic,62,27540000,2,26989200,Bank transfer,Port Harcourt,Salesperson D,2
+S0870,2026-09-22,Honda,Accord,2019,Sedan,Used,Petrol,Automatic,97146,9800000,3,9506000,Bank transfer,Lagos,Salesperson A,4
+S0871,2026-09-22,Hyundai,Elantra,2026,Sedan,New,Petrol,Automatic,88,17770000,5,16881500,Financing,Lagos,Salesperson F,4
+S0872,2026-09-22,Toyota,Camry,2014,Sedan,Used,Hybrid,Automatic,197422,5770000,5,5481500,Financing,Lagos,Salesperson G,4
+S0873,2026-09-23,Lexus,RX 350,2014,SUV,Used,Petrol,Automatic,141318,11930000,0,11930000,Bank transfer,Lagos,Salesperson D,1
+S0874,2026-09-23,Honda,CR-V,2026,SUV,New,Petrol,Automatic,100,28770000,5,27331500,Bank transfer,Lagos,Salesperson D,2
+S0875,2026-09-23,Toyota,Hilux,2026,Pickup,New,Diesel,Automatic,35,43180000,0,43180000,Financing,Port Harcourt,Salesperson F,2
+S0876,2026-09-23,Honda,Accord,2014,Sedan,Used,Petrol,Automatic,157909,5410000,0,5410000,Bank transfer,Abuja,Salesperson E,4
+S0877,2026-09-25,Toyota,Hilux,2021,Pickup,Used,Hybrid,Automatic,83714,22280000,10,20052000,Bank transfer,Ibadan,Salesperson B,5
+S0878,2026-09-27,Toyota,Corolla,2021,Sedan,Used,Petrol,Automatic,92483,9850000,5,9357500,Bank transfer,Lagos,Salesperson F,5
+S0879,2026-09-30,Toyota,RAV4,2026,SUV,New,Petrol,Automatic,145,30540000,5,29013000,Bank transfer,Lagos,Salesperson B,5
+S0880,2026-10-01,Toyota,Camry,2026,Sedan,New,Diesel,Automatic,118,26840000,0,26840000,Financing,Lagos,Salesperson E,4
+S0881,2026-10-01,Lexus,RX 350,2025,SUV,New,Petrol,Manual,77,53470000,7,49727100,Bank transfer,Port Harcourt,Salesperson C,4
+S0882,2026-10-01,Honda,Accord,2026,Sedan,New,Petrol,Automatic,14,26320000,7,24477600,Bank transfer,Abuja,Salesperson G,
+S0883,2026-10-01,Toyota,Camry,2021,Sedan,Used,Petrol,Automatic,57803,13150000,7,12229500,Bank transfer,Abuja,Salesperson F,5
+S0884,2026-10-01,Hyundai,Tucson,2020,SUV,Used,Petrol,Automatic,81455,13740000,2,13465200,Financing,Abuja,Salesperson C,4
+S0885,2026-10-02,Hyundai,Tucson,2020,SUV,Used,Petrol,Automatic,112686,12490000,3,12115300,Bank transfer,Kano,Salesperson F,5
+S0886,2026-10-02,Toyota,Camry,2019,Sedan,Used,Petrol,Automatic,115519,11010000,10,9909000,Bank transfer,Lagos,Salesperson C,2
+S0887,2026-10-02,Hyundai,Tucson,2019,SUV,Used,Petrol,Automatic,68775,11540000,10,10386000,Bank transfer,Ibadan,Salesperson E,2
+S0888,2026-10-02,Kia,Rio,2023,Hatchback,Used,Petrol,Automatic,38244,9010000,7,8379300,Cash,Lagos,Salesperson E,5
+S0889,2026-10-03,Toyota,Camry,2018,Sedan,Used,Petrol,Automatic,136181,9640000,0,9640000,Bank transfer,Lagos,Salesperson G,4
+S0890,2026-10-03,Kia,Rio,2017,Hatchback,Used,Petrol,Automatic,100973,3740000,0,3740000,Financing,Port Harcourt,Salesperson G,4
+S0891,2026-10-05,Toyota,Corolla,2019,Sedan,Used,Petrol,Automatic,138296,7700000,0,7700000,Bank transfer,Lagos,Salesperson H,4
+S0892,2026-10-05,Toyota,Camry,2020,Sedan,Used,Petrol,Automatic,93143,12680000,0,12680000,Bank transfer,Ibadan,Salesperson E,5
+S0893,2026-10-06,Hyundai,Tucson,2021,SUV,Used,Petrol,Automatic,90554,14940000,2,14641200,Bank transfer,Ibadan,Salesperson F,4
+S0894,2026-10-06,Toyota,Camry,2022,Sedan,Used,Hybrid,Automatic,62936,14660000,2,14366800,Financing,Ibadan,Salesperson D,4
+S0895,2026-10-07,Honda,CR-V,2021,SUV,Used,Petrol,Automatic,64370,16560000,5,15732000,Financing,Port Harcourt,Salesperson E,2
+S0896,2026-10-07,Ford,Ranger,2018,Pickup,Used,Diesel,Automatic,152134,14080000,7,13094400,Bank transfer,Port Harcourt,Salesperson H,5
+S0897,2026-10-07,Honda,Accord,2020,Sedan,Used,Petrol,Automatic,86751,11730000,5,11143500,Cash,Abuja,Salesperson B,3
+S0898,2026-10-07,Hyundai,Elantra,2015,Sedan,Used,Hybrid,Automatic,148327,4120000,0,4120000,Bank transfer,Abuja,Salesperson F,5
+S0899,2026-10-07,Toyota,Camry,2015,Sedan,Used,Petrol,Automatic,123309,6310000,7,5868300,Financing,Lagos,Salesperson G,4
+S0900,2026-10-08,Toyota,Corolla,2022,Sedan,Used,Petrol,Automatic,80248,10800000,0,10800000,Financing,Ibadan,Salesperson G,4
+S0901,2026-10-09,Honda,Accord,2014,Sedan,Used,Petrol,Automatic,131530,5290000,0,5290000,Bank transfer,Port Harcourt,Salesperson G,5
+S0902,2026-10-09,Kia,Rio,2025,Hatchback,New,Petrol,Automatic,46,12590000,0,12590000,Bank transfer,Lagos,Salesperson C,4
+S0903,2026-10-11,Honda,Accord,2020,Sedan,Used,Petrol,Automatic,117043,11050000,5,10497500,Bank transfer,Ibadan,Salesperson C,4
+S0904,2026-10-11,Kia,Sportage,2018,SUV,Used,Petrol,Automatic,149846,10000000,2,9800000,Bank transfer,Abuja,Salesperson C,4
+S0905,2026-10-11,Toyota,Hilux,2016,Pickup,Used,Diesel,Manual,178510,11520000,2,11289600,Cash,Lagos,Salesperson D,5
+S0906,2026-10-12,Toyota,Corolla,2020,Sedan,Used,Petrol,Automatic,72264,8100000,3,7857000,Financing,Lagos,Salesperson A,4
+S0907,2026-10-12,Hyundai,Tucson,2025,SUV,New,Petrol,Automatic,49,29190000,7,27146700,Bank transfer,Abuja,Salesperson A,4
+S0908,2026-10-12,Hyundai,Tucson,2020,SUV,Used,Petrol,Automatic,90018,13780000,0,13780000,Bank transfer,Kano,Salesperson C,5
+S0909,2026-10-12,Ford,Ranger,2021,Pickup,Used,Diesel,Automatic,74445,20690000,0,20690000,Bank transfer,Port Harcourt,Salesperson G,3
+S0910,2026-10-14,Ford,Ranger,2020,Pickup,Used,Diesel,Automatic,95481,18210000,0,18210000,Bank transfer,Lagos,Salesperson E,4
+S0911,2026-10-14,Toyota,RAV4,2020,SUV,Used,Petrol,Manual,96015,13730000,3,13318100,Bank transfer,Kano,Salesperson A,4
+S0912,2026-10-16,Toyota,Corolla,2025,Sedan,New,Hybrid,Automatic,123,18810000,5,17869500,Bank transfer,Abuja,Salesperson C,3
+S0913,2026-10-16,Toyota,Corolla,2017,Sedan,Used,Petrol,Manual,133296,6040000,5,5738000,Bank transfer,Ibadan,Salesperson B,3
+S0914,2026-10-17,Toyota,Hilux,2014,Pickup,Used,Diesel,Automatic,131631,9530000,0,9530000,Bank transfer,Lagos,Salesperson G,5
+S0915,2026-10-17,Lexus,RX 350,2025,SUV,New,Petrol,Manual,23,56720000,2,55585600,Bank transfer,Lagos,Salesperson A,4
+S0916,2026-10-17,Hyundai,Tucson,2020,SUV,Used,Petrol,Automatic,72911,13150000,5,12492500,Bank transfer,Port Harcourt,Salesperson H,5
+S0917,2026-10-17,Toyota,Hilux,2025,Pickup,New,Diesel,Manual,119,44030000,10,39627000,Cash,Ibadan,Salesperson A,3
+S0918,2026-10-18,Honda,CR-V,2026,SUV,New,Petrol,Automatic,117,30050000,0,30050000,Cash,Abuja,Salesperson G,4
+S0919,2026-10-18,Lexus,RX 350,2026,SUV,New,Petrol,Automatic,44,54090000,5,51385500,Bank transfer,Lagos,Salesperson H,3
+S0920,2026-10-19,Toyota,RAV4,2021,SUV,Used,Petrol,Automatic,94891,16910000,3,16402700,Bank transfer,Abuja,Salesperson F,2
+S0921,2026-10-20,Hyundai,Elantra,2022,Sedan,Used,Petrol,Automatic,87617,9690000,3,9399300,Bank transfer,Kano,Salesperson D,5
+S0922,2026-10-20,Hyundai,Elantra,2025,Sedan,New,Petrol,Manual,137,17640000,0,17640000,Bank transfer,Lagos,Salesperson G,5
+S0923,2026-10-20,Toyota,Camry,2022,Sedan,Used,Petrol,Manual,40473,14680000,0,14680000,Cash,Ibadan,Salesperson A,4
+S0924,2026-10-22,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,18,29440000,10,26496000,Bank transfer,Port Harcourt,Salesperson C,3
+S0925,2026-10-23,Honda,Accord,2025,Sedan,New,Petrol,Automatic,122,23660000,0,23660000,Bank transfer,Port Harcourt,Salesperson B,3
+S0926,2026-10-26,Toyota,Camry,2020,Sedan,Used,Hybrid,Manual,106756,11930000,10,10737000,Cash,Abuja,Salesperson B,3
+S0927,2026-10-27,Hyundai,Tucson,2025,SUV,New,Hybrid,Manual,78,27080000,2,26538400,Cash,Abuja,Salesperson A,5
+S0928,2026-10-28,Toyota,RAV4,2015,SUV,Used,Petrol,Automatic,156411,7220000,0,7220000,Bank transfer,Lagos,Salesperson C,3
+S0929,2026-10-29,Kia,Rio,2026,Hatchback,New,Petrol,Automatic,29,12380000,0,12380000,Bank transfer,Ibadan,Salesperson F,5
+S0930,2026-10-31,Toyota,Corolla,2023,Sedan,Used,Petrol,Automatic,58504,12540000,0,12540000,Bank transfer,Abuja,Salesperson G,3
+S0931,2026-10-31,Toyota,Camry,2019,Sedan,Used,Petrol,Automatic,56322,10780000,10,9702000,Bank transfer,Abuja,Salesperson E,4
+S0932,2026-11-01,Toyota,Camry,2014,Sedan,Used,Petrol,Automatic,179531,5790000,10,5211000,Bank transfer,Lagos,Salesperson E,5
+S0933,2026-11-01,Ford,Ranger,2017,Pickup,Used,Diesel,Automatic,126263,13070000,0,13070000,Cash,Ibadan,Salesperson G,5
+S0934,2026-11-01,Honda,CR-V,2025,SUV,New,Petrol,Automatic,36,30050000,10,27045000,Bank transfer,Ibadan,Salesperson E,4
+S0935,2026-11-01,Hyundai,Elantra,2025,Sedan,New,Petrol,Manual,9,17630000,5,16748500,Bank transfer,Lagos,Salesperson A,5
+S0936,2026-11-02,Honda,Accord,2015,Sedan,Used,Petrol,Automatic,117977,6110000,5,5804500,Cash,Port Harcourt,Salesperson G,4
+S0937,2026-11-02,Toyota,RAV4,2017,SUV,Used,Hybrid,Automatic,140339,9240000,5,8778000,Financing,Lagos,Salesperson H,2
+S0938,2026-11-02,Kia,Rio,2020,Hatchback,Used,Petrol,Automatic,91381,5500000,3,5335000,Bank transfer,Lagos,Salesperson F,2
+S0939,2026-11-04,Hyundai,Tucson,2014,SUV,Used,Petrol,Automatic,171163,5790000,7,5384700,Cash,Ibadan,Salesperson A,4
+S0940,2026-11-05,Hyundai,Tucson,2016,SUV,Used,Petrol,Automatic,176677,7960000,0,7960000,Cash,Ibadan,Salesperson F,4
+S0941,2026-11-07,Toyota,Hilux,2018,Pickup,Used,Hybrid,Automatic,97524,15290000,0,15290000,Bank transfer,Port Harcourt,Salesperson A,4
+S0942,2026-11-07,Toyota,Camry,2023,Sedan,Used,Petrol,Automatic,49305,18750000,0,18750000,Cash,Lagos,Salesperson H,5
+S0943,2026-11-07,Toyota,RAV4,2016,SUV,Used,Petrol,Automatic,192536,8230000,0,8230000,Bank transfer,Lagos,Salesperson D,3
+S0944,2026-11-09,Toyota,Camry,2016,Sedan,Used,Petrol,Automatic,138399,7670000,5,7286500,Financing,Port Harcourt,Salesperson G,4
+S0945,2026-11-10,Toyota,RAV4,2019,SUV,Used,Petrol,Automatic,113491,13000000,10,11700000,Bank transfer,Abuja,Salesperson C,5
+S0946,2026-11-10,Toyota,RAV4,2022,SUV,Used,Petrol,Automatic,51246,19680000,0,19680000,Cash,Abuja,Salesperson G,4
+S0947,2026-11-11,Honda,Accord,2017,Sedan,Used,Petrol,Automatic,163927,7670000,5,7286500,Bank transfer,Port Harcourt,Salesperson C,2
+S0948,2026-11-13,Lexus,RX 350,2020,SUV,Used,Petrol,Automatic,54071,25630000,7,23835900,Cash,Port Harcourt,Salesperson G,4
+S0949,2026-11-14,Ford,Ranger,2018,Pickup,Used,Petrol,Automatic,101816,15230000,3,14773100,Bank transfer,Lagos,Salesperson D,3
+S0950,2026-11-15,Hyundai,Tucson,2016,SUV,Used,Petrol,Automatic,164192,8170000,0,8170000,Bank transfer,Port Harcourt,Salesperson E,4
+S0951,2026-11-16,Kia,Rio,2014,Hatchback,Used,Petrol,Automatic,,2830000,5,2688500,Cash,Lagos,Salesperson B,5
+S0952,2026-11-19,Toyota,Camry,2017,Sedan,Used,Petrol,Automatic,126032,7740000,2,7585200,Bank transfer,Lagos,Salesperson G,4
+S0953,2026-11-20,Lexus,RX 350,2014,SUV,Used,Petrol,Automatic,,11740000,2,11505200,Financing,Lagos,Salesperson G,5
+S0954,2026-11-21,Toyota,Camry,2025,Sedan,New,Petrol,Automatic,45,25180000,2,24676400,Cash,Ibadan,Salesperson C,3
+S0955,2026-11-23,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,60970,8300000,0,8300000,Bank transfer,Lagos,Salesperson H,4
+S0956,2026-11-24,Kia,Sportage,2014,SUV,Used,Petrol,Automatic,170511,5720000,5,5434000,Financing,Port Harcourt,Salesperson A,5
+S0957,2026-11-25,Lexus,RX 350,2014,SUV,Used,Petrol,Automatic,178368,11990000,0,11990000,Financing,Ibadan,Salesperson G,5
+S0958,2026-11-26,Toyota,Camry,2026,Sedan,New,Petrol,Automatic,133,25600000,2,25088000,Bank transfer,Lagos,Salesperson B,2
+S0959,2026-11-26,Lexus,RX 350,2026,SUV,New,Petrol,Automatic,118,52610000,0,52610000,Financing,Port Harcourt,Salesperson D,5
+S0960,2026-11-26,Toyota,Camry,2021,Sedan,Used,Petrol,Automatic,43593,14140000,2,13857200,Bank transfer,Abuja,Salesperson G,4
+S0961,2026-11-29,Toyota,Corolla,2014,Sedan,Used,Petrol,Automatic,152040,4160000,5,3952000,Cash,Kano,Salesperson G,5
+S0962,2026-11-30,Toyota,Corolla,2018,Sedan,Used,Petrol,Automatic,94755,6510000,5,6184500,Cash,Lagos,Salesperson H,1
+S0963,2026-11-30,Toyota,RAV4,2017,SUV,Used,Petrol,Automatic,167727,10140000,10,9126000,Bank transfer,Lagos,Salesperson D,4
+S0964,2026-11-30,Toyota,Camry,2017,Sedan,Used,Petrol,Automatic,133325,8530000,0,8530000,Bank transfer,Abuja,Salesperson G,3
+S0965,2026-12-01,Honda,Accord,2014,Sedan,Used,Petrol,Automatic,139752,5610000,7,5217300,Cash,Port Harcourt,Salesperson F,5
+S0966,2026-12-02,Kia,Sportage,2023,SUV,Used,Petrol,Automatic,42475,18050000,5,17147500,Bank transfer,Lagos,Salesperson D,3
+S0967,2026-12-02,Toyota,Camry,2025,Sedan,New,Petrol,Automatic,14,25570000,0,25570000,Cash,Ibadan,Salesperson B,3
+S0968,2026-12-03,Toyota,RAV4,2016,SUV,Used,Petrol,Automatic,161733,8210000,7,7635300,Bank transfer,Lagos,Salesperson F,5
+S0969,2026-12-03,Toyota,Hilux,2025,Pickup,New,Diesel,Automatic,129,43110000,2,42247800,Cash,Lagos,Salesperson B,3
+S0970,2026-12-03,Honda,Accord,2020,Sedan,Used,Hybrid,Automatic,108824,11860000,0,11860000,Cash,Lagos,Salesperson F,
+S0971,2026-12-03,Kia,Sportage,2015,SUV,Used,Petrol,Automatic,205487,6570000,0,6570000,Bank transfer,Port Harcourt,Salesperson A,3
+S0972,2026-12-03,Toyota,Corolla,2025,Sedan,New,Petrol,Automatic,80,18950000,3,18381500,Bank transfer,Ibadan,Salesperson D,5
+S0973,2026-12-04,Hyundai,Elantra,2026,Sedan,New,Petrol,Automatic,9,16320000,5,15504000,Bank transfer,Lagos,Salesperson A,3
+S0974,2026-12-05,Hyundai,Tucson,2018,SUV,Used,Petrol,Automatic,130359,10240000,3,9932800,Cash,Abuja,Salesperson G,1
+S0975,2026-12-05,Toyota,Corolla,2014,Sedan,Used,Petrol,Automatic,155766,3870000,10,3483000,Bank transfer,Abuja,Salesperson E,3
+S0976,2026-12-05,toyota,Corolla,2016,Sedan,Used,Petrol,Automatic,169014,5360000,10,4824000,Financing,Lagos,Salesperson E,4
+S0977,2026-12-05,Toyota,Hilux,2026,Pickup,New,Diesel,Automatic,28,41500000,7,38595000,Cash,Lagos,Salesperson B,3
+S0978,2026-12-07,Hyundai,Tucson,2016,SUV,Used,Petrol,Automatic,137481,8160000,2,7996800,Financing,Kano,Salesperson F,3
+S0979,2026-12-07,Toyota,Hilux,2026,Pickup,New,Diesel,Automatic,122,42740000,10,38466000,Cash,Ibadan,Salesperson B,3
+S0980,2026-12-09,Toyota,Hilux,2021,Pickup,Used,Diesel,Automatic,79248,23490000,5,22315500,Bank transfer,Abuja,Salesperson H,5
+S0981,2026-12-09,Hyundai,Tucson,2025,SUV,New,Petrol,Manual,66,27530000,7,25602900,Bank transfer,Lagos,Salesperson A,4
+S0982,2026-12-12,Lexus,RX 350,2023,SUV,Used,Petrol,Automatic,41857,35770000,7,33266100,Bank transfer,Lagos,Salesperson F,5
+S0983,2026-12-12,Lexus,RX 350,2017,SUV,Used,Hybrid,Automatic,138027,17850000,3,17314500,Cash,Lagos,Salesperson G,4
+S0984,2026-12-12,Kia,Rio,2026,Hatchback,New,Petrol,Automatic,148,11770000,3,11416900,Cash,Abuja,Salesperson D,5
+S0985,2026-12-13,Kia,Rio,2019,Hatchback,Used,Petrol,Manual,46021,5000000,3,4850000,Financing,Abuja,Salesperson G,4
+S0986,2026-12-13,Toyota,Corolla,2014,Sedan,Used,Petrol,Automatic,149823,3810000,3,3695700,Bank transfer,Port Harcourt,Salesperson A,4
+S0987,2026-12-16,Kia,Rio,2017,Hatchback,Used,Hybrid,Automatic,150442,3720000,5,3534000,Bank transfer,Abuja,Salesperson B,
+S0988,2026-12-17,Lexus,RX 350,2017,SUV,Used,Petrol,Automatic,135013,17370000,5,16501500,Bank transfer,Abuja,Salesperson D,5
+S0989,2026-12-17,Hyundai,Elantra,2014,Sedan,Used,Petrol,Automatic,217270,3490000,0,3490000,Financing,Abuja,Salesperson D,
+S0990,2026-12-18,Toyota,RAV4,2025,SUV,New,Petrol,Automatic,100,32290000,0,32290000,Cash,Port Harcourt,Salesperson B,3
+S0991,2026-12-19,Kia,Rio,2021,Hatchback,Used,Petrol,Automatic,75219,6240000,3,6052800,Cash,Ibadan,Salesperson F,5
+S0992,2026-12-19,Kia,Rio,2017,Hatchback,Used,Petrol,Manual,144360,4180000,0,4180000,Bank transfer,Kano,Salesperson H,4
+S0993,2026-12-20,Toyota,Camry,2022,Sedan,Used,Petrol,Automatic,41103,15880000,0,15880000,Financing,Lagos,Salesperson A,3
+S0994,2026-12-20,Hyundai,Elantra,2025,Sedan,New,Petrol,Automatic,73,16850000,0,16850000,Bank transfer,Port Harcourt,Salesperson G,1
+S0995,2026-12-20,Hyundai,Elantra,2020,Sedan,Used,Petrol,Automatic,75878,8090000,5,7685500,Bank transfer,Lagos,Salesperson A,5
+S0996,2026-12-22,Lexus,RX 350,2025,SUV,New,Hybrid,Automatic,66,54990000,2,53890200,Bank transfer,Ibadan,Salesperson A,5
+S0997,2026-12-23,Toyota,RAV4,2023,SUV,Used,Petrol,Automatic,33402,21660000,3,21010200,Bank transfer,Lagos,Salesperson H,4
+S0998,2026-12-23,Lexus,RX 350,2023,SUV,Used,Petrol,Automatic,,38030000,10,34227000,Financing,Abuja,Salesperson C,5
+S0999,2026-12-23,Toyota,Camry,2025,Sedan,New,Petrol,Automatic,70,27490000,2,26940200,Bank transfer,Ibadan,Salesperson F,3
+S1000,2026-12-23,Hyundai,Elantra,2025,Sedan,New,Petrol,Manual,28,16190000,0,16190000,Bank transfer,Kano,Salesperson G,4
