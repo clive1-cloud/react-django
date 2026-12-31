@@ -277,7 +277,7 @@ In `Dashboard.jsx`: a controlled ticker input, `error` and `loading` states, and
 | POST | `/api/v1/token/refresh/` | none | `{refresh}` | `200 {access}` | `axioInstance.js` |
 | GET | `/api/v1/protected-view/` | Bearer | none | `200 {status: "request was permitted"}` | `Dashboard.jsx` |
 | POST | `/api/v1/predict/` | none yet | `{ticker}` | `200 {status, plot_img, plot_100_dma, plot_200_dma, plot_prediction, mse, rmse, r2}`; `404 {error}` if no data | `Dashboard.jsx` |
-| GET | `/media/<TICKER>_plot.png` (and `_100_dma`, `_200_dma`) | none | none | the PNG chart (only while `DEBUG=True`) | `<img>` in `Dashboard.jsx` |
+| GET | `/media/<TICKER>_plot.png` (and `_100_dma`, `_200_dma`, `_final_prediction`) | none | none | the PNG chart (only while `DEBUG=True`) | `<img>` in `Dashboard.jsx` |
 
 ---
 
@@ -503,14 +503,13 @@ None of these has been changed in the code; each one is marked with a `NOTE` com
 
 | Where | Issue | Suggestion |
 |---|---|---|
-| `api/views.py` Step 9 | **Bug:** the prediction chart is saved as `<TICKER>_200_dma.png`, the same name as chart 3. It overwrites chart 3, so the Dashboard shows the prediction twice and the 200-day chart never. | `plot_img_path = f'{ticker}_final_prediction.png'` |
 | `api/views.py` | Invalid input (e.g. no `ticker`) makes `post()` return `None`, so DRF answers **500** instead of 400. | Add `return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)` at the end of `post()`. |
 | `api/views.py` | The model is loaded on every request, which is slow. | Load it once at the top of the file. |
 | `api/views.py` | The scaler is fitted on the test data (`fit_transform(final_df)`), as in the notebook. | Fine for a demo; for a fair score, fit on the training part and only `transform` the test part. |
 | `api/utils.py` | `media/` is git-ignored, so `savefig()` fails on a fresh clone. | `os.makedirs(settings.MEDIA_ROOT, exist_ok=True)` in `save_plot()`. |
 | `api/views.py` | No `permission_classes`, so anyone can call it. | `IsAuthenticated`. |
 | `api/views.py` | `datetime(now.year-10, now.month, now.day)` fails on 29 February. | `now - timedelta(days=3650)` or `pd.DateOffset(years=10)`. |
-| `api/views.py` | Chart titles and labels: `of{ticker}` has no space; chart 3 labels the 200-day line "100 DMA"; chart 4's title is copied from chart 3. `print(df)`, `render` and `os` are unused. | Fix the strings; remove the print and unused imports. |
+| `api/views.py` | `print(df)`, `render` and `os` are unused. | Remove the print and unused imports. |
 | `api/serializers.py` | The ticker becomes part of a file name; any text up to 20 characters is accepted. | `serializers.RegexField(r'^[A-Za-z0-9.\-]{1,20}$')`. |
 | `requirements.txt` | `yfinance`, `matplotlib`, `pandas`, `scikit-learn`, `tensorflow` are not pinned. | Add them with versions (`pip freeze`). |
 | `Dashboard.jsx` | Scores are shown with many decimals; `<img>` tags have no `alt` text. | `Number(mse).toFixed(2)`; add `alt`. |
