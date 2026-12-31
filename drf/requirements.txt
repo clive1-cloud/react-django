@@ -3,3 +3,6 @@ djangorestframework==3.18.3
 djangorestframework_simplejwt==5.5.1
 django-cors-headers==4.9.0
 python-decouple==3.8
+numpy<2.6  # numpy 2.6 breaks 'import tensorflow' (tf_export on np.issubdtype)
+# Prediction feature (api/views.py) also needs, not pinned yet:
+#   yfinance matplotlib pandas scikit-learn tensorflow

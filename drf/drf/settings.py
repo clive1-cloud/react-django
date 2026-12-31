@@ -173,3 +173,15 @@ SIMPLE_JWT = {
     "ACCESS_TOKEN_LIFETIME": timedelta(minutes=120),
     "REFRESH_TOKEN_LIFETIME": timedelta(days=1),
 }
+
+# ---------------------------------------------------------------------------
+# Media files: files the app creates or users upload at run time
+# (here: the price charts drawn by api/views.py -> StockPredictionAPIView).
+# ---------------------------------------------------------------------------
+# MEDIA_URL  = the address prefix in the browser: /media/GOOG_plot.png
+# MEDIA_ROOT = the folder on disk:                drf/media/GOOG_plot.png
+# drf/urls.py links the two with static(), which works only while DEBUG=True.
+# In production a web server (e.g. Nginx) or cloud storage serves this folder.
+# The folder is in .gitignore, so create it after cloning (mkdir drf/media).
+MEDIA_URL ='/media/'
+MEDIA_ROOT = BASE_DIR /'media'

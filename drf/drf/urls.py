@@ -29,8 +29,16 @@ Including another URLconf
 """
 from django.contrib import admin
 from django.urls import path,include
+from django.conf import settings
+from django.conf.urls.static import static
+
+# `+ static(...)` at the end adds one more route: /media/<file> is answered
+# with the file from MEDIA_ROOT (settings.py). That makes the chart saved by
+# StockPredictionAPIView reachable at http://127.0.0.1:8000/media/GOOG_plot.png.
+# static() returns an empty list when DEBUG=False, so it only helps in
+# development.
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('api/v1/', include('api.urls'))   # see api/urls.py for the endpoints
-]
+]+ static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

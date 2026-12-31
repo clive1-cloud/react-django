@@ -1,7 +1,7 @@
 # Stock Prediction Portal: Project Documentation
 
 A full-stack web app with a **Django REST Framework (DRF)** backend and a **React (Vite)** frontend.
-Right now it covers user **registration**, **JWT login**, **logout**, **protected pages** and **automatic token refresh**. These form the base for the stock prediction features to come.
+It covers user **registration**, **JWT login**, **logout**, **protected pages** and **automatic token refresh**, plus the **stock prediction** feature: the Dashboard sends a ticker, Django downloads 10 years of prices, runs a trained LSTM model, and returns four charts and three accuracy scores (see [section 10](#10-stock-prediction-feature)).
 
 ---
 
@@ -16,6 +16,7 @@ Right now it covers user **registration**, **JWT login**, **logout**, **protecte
 7. [Request flows (end to end)](#7-request-flows-end-to-end)
 8. [How to add a new feature](#8-how-to-add-a-new-feature)
 9. [Known issues and suggested improvements](#9-known-issues-and-suggested-improvements)
+10. [Stock prediction feature](#10-stock-prediction-feature)
 
 ---
 
@@ -29,10 +30,12 @@ Right now it covers user **registration**, **JWT login**, **logout**, **protecte
 │ Register.jsx ── axios ───────────┼─────────────►│ /api/v1/register/      RegisterView│
 │ Login.jsx    ── axios ───────────┼─────────────►│ /api/v1/token/         (simplejwt)│
 │ Dashboard.jsx── axioInstance ────┼─────────────►│ /api/v1/protected-view/ ProtectedView│
+│ Dashboard.jsx── axioInstance ────┼─────────────►│ /api/v1/predict/ StockPredictionAPIView│
+│ <img src=…/media/GOOG_plot.png> ─┼─────────────►│ /media/… (charts, DEBUG only)    │
 │ axioInstance (auto refresh) ─────┼─────────────►│ /api/v1/token/refresh/ (simplejwt)│
 │                                  │◄─────────────┤                                  │
 │ localStorage: accessToken,       │   CORS allows│ SQLite db: auth_user table       │
-│               refreshToken       │   :5173      │                                  │
+│               refreshToken       │   :5173      │ yfinance → pandas → Keras LSTM   │
 └──────────────────────────────────┘              └──────────────────────────────────┘
 ```
 
@@ -61,10 +64,16 @@ backend/
 │   ├── accounts/             ← app: user serializer + views
 │   │   ├── serializers.py
 │   │   └── views.py
-│   └── api/                  ← app: all /api/v1/ routes
-│       └── urls.py
+│   ├── api/                  ← app: all /api/v1/ routes + prediction feature
+│   │   ├── urls.py
+│   │   ├── serializers.py    ← StockPredictionSerializer
+│   │   ├── utils.py          ← save_plot(): save a chart, return its /media/ URL
+│   │   └── views.py          ← StockPredictionAPIView
+│   ├── stock_prediction-portal.ipynb ← notebook where the model was trained
+│   └── media/                ← charts saved at run time (not committed)
+├── resources/                ← other notebooks, CSVs and stock_prediction_model.keras
 └── frontend-react/           ← REACT FRONTEND
-    ├── .env                  ← VITE_BACKEND_BASE_API (not committed)
+    ├── .env                  ← VITE_BACKEND_BASE_API, VITE_BACKEND_ROOT (not committed)
     ├── index.html            ← the single HTML page; loads Bootstrap + main.jsx
     ├── package.json          ← npm scripts and dependencies
     ├── vite.config.js
@@ -102,6 +111,8 @@ source .venv/bin/activate
 
 cd drf
 pip install -r requirements.txt
+pip install yfinance matplotlib pandas scikit-learn tensorflow   # prediction feature (not pinned yet)
+mkdir media                             # charts are saved here (folder is git-ignored)
 ```
 
 Create **`drf/.env`**:
@@ -132,7 +143,12 @@ Create **`frontend-react/.env`**:
 
 ```
 VITE_BACKEND_BASE_API=http://127.0.0.1:8000/api/v1/
+VITE_BACKEND_ROOT=http://127.0.0.1:8000
 ```
+
+* `VITE_BACKEND_BASE_API` is the start of every API address (used by `axioInstance.js`).
+* `VITE_BACKEND_ROOT` is put in front of the chart paths (`/media/...`) in `Dashboard.jsx`. Leave off the slash at the end.
+* Vite reads `.env` only when it starts, so restart `npm run dev` after changing it.
 
 ```bash
 npm run dev                           # http://localhost:5173
@@ -142,7 +158,8 @@ npm run dev                           # http://localhost:5173
 1. Open http://localhost:5173 and click **register** to create an account.
 2. Click **login** and sign in. The header now shows **Dashboard** and **Logout**.
 3. Open **Dashboard**. The browser console (F12) should show `success: {status: "request was permitted"}`.
-4. Click **Logout**. If you then go to `/dashboard`, you are redirected to `/login`.
+4. On the Dashboard, type a ticker such as `AAPL` and click **See prediction**. After a few seconds you see four charts and the MSE, RMSE and R² scores. An unknown ticker shows **No data found for the given ticker.** in red.
+5. Click **Logout**. If you then go to `/dashboard`, you are redirected to `/login`.
 
 ---
 
@@ -222,6 +239,19 @@ pip install djangorestframework-simplejwt
 
 Dashboard calls `protected-view/` through this instance.
 
+### Step 12: Train the model in a notebook
+In `drf/stock_prediction-portal.ipynb`: download 10 years of prices with `yfinance`, plot them and the 100/200-day moving averages, split 70/30, scale to 0..1 with `MinMaxScaler`, build 100-day windows, train an LSTM with Keras and save it as `stock_prediction_model.keras` (kept in `resources/`).
+
+### Step 13: Prediction endpoint
+* `api/serializers.py`: `StockPredictionSerializer` with one `ticker` field.
+* `api/utils.py`: `save_plot()` saves the current chart in `MEDIA_ROOT` and returns its `/media/...` address.
+* `api/views.py`: `StockPredictionAPIView.post()` repeats the notebook steps on the requested ticker, loads the saved model, predicts, and returns the chart addresses and the scores. The 11 steps are listed at the top of the file.
+* `api/urls.py`: `path('predict/', StockPredictionAPIView.as_view())`.
+* `settings.py`: `MEDIA_URL = '/media/'`, `MEDIA_ROOT = BASE_DIR / 'media'`; root `urls.py`: `+ static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)`.
+
+### Step 14: Show the results in React
+In `Dashboard.jsx`: a controlled ticker input, `error` and `loading` states, and one state per result. After a successful `POST predict/`, put `VITE_BACKEND_ROOT` in front of each `plot_*` path, store them in state, and render `<img>` tags and the scores.
+
 ---
 
 ## 5. How DRF and React are integrated
@@ -246,6 +276,8 @@ Dashboard calls `protected-view/` through this instance.
 | POST | `/api/v1/token/` | none | `{username, password}` | `200 {access, refresh}` | `Login.jsx` |
 | POST | `/api/v1/token/refresh/` | none | `{refresh}` | `200 {access}` | `axioInstance.js` |
 | GET | `/api/v1/protected-view/` | Bearer | none | `200 {status: "request was permitted"}` | `Dashboard.jsx` |
+| POST | `/api/v1/predict/` | none yet | `{ticker}` | `200 {status, plot_img, plot_100_dma, plot_200_dma, plot_prediction, mse, rmse, r2}`; `404 {error}` if no data | `Dashboard.jsx` |
+| GET | `/media/<TICKER>_plot.png` (and `_100_dma`, `_200_dma`) | none | none | the PNG chart (only while `DEBUG=True`) | `<img>` in `Dashboard.jsx` |
 
 ---
 
@@ -260,7 +292,11 @@ Each file also has comments in the code. This table explains how the files work 
 | `manage.py` | Command-line tool: `runserver`, `migrate`, `startapp`… | `drf/settings.py` |
 | `drf/settings.py` | Configuration: apps, middleware, DB, **CORS**, **REST_FRAMEWORK**, **SIMPLE_JWT**; reads `.env` | every app |
 | `drf/urls.py` | Root router: `/admin/`, `/api/v1/` → `api.urls` | `api/urls.py` |
-| `api/urls.py` | List of all API endpoints | `accounts/views.py`, simplejwt views |
+| `api/urls.py` | List of all API endpoints | `accounts/views.py`, `api/views.py`, simplejwt views |
+| `api/serializers.py` | `StockPredictionSerializer`: checks that `ticker` is a string of at most 20 characters | `StockPredictionAPIView` |
+| `api/utils.py` | `save_plot()`: save the current chart in `MEDIA_ROOT`, close it, return its URL | `StockPredictionAPIView` |
+| `api/views.py` | `StockPredictionAPIView`: downloads prices, draws 3 charts, runs the LSTM, draws actual vs predicted, scores it | serializer, `save_plot`, yfinance, pandas, scikit-learn, Keras |
+| `stock_prediction-portal.ipynb` | Notebook where the model was explored and trained | `resources/stock_prediction_model.keras` |
 | `accounts/serializers.py` | `UserSerializer`: validates sign-up data and hashes the password | `RegisterView` |
 | `accounts/views.py` | `RegisterView` (create user), `ProtectedView` (auth test) | serializer, `api/urls.py` |
 | `accounts/models.py`, `api/models.py` | Empty: the built-in `User` model is used | (none) |
@@ -283,7 +319,7 @@ Each file also has comments in the code. This table explains how the files work 
 | `components/Main.jsx` | Home page content | Button |
 | `components/Register.jsx` | Sign-up form → `POST register/` | `RegisterView` |
 | `components/Login.jsx` | Login form → `POST token/`; stores tokens | `AuthContext`, simplejwt |
-| `components/Dashboard/Dashboard.jsx` | Protected page; calls `protected-view/` | `axioInstance`, `ProtectedView` |
+| `components/Dashboard/Dashboard.jsx` | Protected page; checks `protected-view/`; ticker form → `POST predict/`; shows 4 charts + scores | `axioInstance`, `ProtectedView`, `StockPredictionAPIView`, `VITE_BACKEND_ROOT` |
 | `assets/css/style.css` | Dark theme + sticky footer layout | App |
 | `vite.config.js` | Dev server / bundler config | (none) |
 
@@ -337,6 +373,8 @@ Header.jsx handleLogout() → remove tokens → setIsLoggedIn(false) → navigat
 ## 8. How to add a new feature
 
 Example: a protected endpoint that returns a stock prediction, plus a React page that shows it.
+
+> The prediction endpoint in [section 10](#10-stock-prediction-feature) was built with exactly these steps, so it is a worked example.
 
 **Backend**
 1. Put the logic in a view. In `api/views.py`:
@@ -393,3 +431,87 @@ These were spotted while writing this documentation. None of them has been chang
 | `settings.py` | `ALLOWED_HOSTS = []` and `DEBUG` from `.env` | Set real hosts, `DEBUG=False` and production CORS origins before deploying. |
 | Several files | Unused imports (`React`, `useState`, `axios`, `render`) make `npm run lint` fail. | Remove them. |
 | Security note | Tokens in `localStorage` can be read by any script running on the page (XSS). | Fine for learning; for production, consider httpOnly cookies. |
+
+---
+
+## 10. Stock prediction feature
+
+### 10.1 What exists now
+
+| Layer | File | What it does |
+|---|---|---|
+| ML research | `drf/stock_prediction-portal.ipynb` | Downloads prices, computes 100/200-day moving averages, trains an LSTM on 100-day windows and saves `stock_prediction_model.keras` |
+| Trained model | `resources/stock_prediction_model.keras` | Loaded by the view on each request |
+| Input check | `drf/api/serializers.py` | `StockPredictionSerializer` with one field, `ticker` |
+| Chart helper | `drf/api/utils.py` | `save_plot(name)` → saves in `media/`, returns `/media/name` |
+| Endpoint | `drf/api/views.py` | `StockPredictionAPIView.post()`: the 11 steps in 10.2 |
+| Route | `drf/api/urls.py` | `predict/` → `/api/v1/predict/` |
+| File serving | `drf/drf/settings.py`, `drf/drf/urls.py` | `MEDIA_URL`/`MEDIA_ROOT` + `static()` serve the PNGs at `/media/...` |
+| UI | `frontend-react/src/components/Dashboard/Dashboard.jsx` | Ticker form, 4 charts, MSE/RMSE/R², red error text |
+
+### 10.2 What the endpoint does, step by step
+
+| Step | Code | Result |
+|---|---|---|
+| 1 | `StockPredictionSerializer(data=request.data).is_valid()` | the cleaned `ticker` |
+| 2 | `yf.download(ticker, start, end)` (10 years) | DataFrame with one row per trading day; empty → `404 {error}` |
+| 3 | plot `df.Close` → `save_plot('GOOG_plot.png')` | `plot_img` |
+| 4 | `df.Close.rolling(100).mean()` → plot → `GOOG_100_dma.png` | `plot_100_dma` |
+| 5 | 100- and 200-day averages → plot → `GOOG_200_dma.png` | `plot_200_dma` |
+| 6 | first 70 % = training, last 30 % = testing; `MinMaxScaler(0, 1)` | scaled data |
+| 7 | `load_model(BASE_DIR.parent / 'resources' / 'stock_prediction_model.keras')` | the LSTM |
+| 8 | last 100 training days + test days → windows of 100 → `model.predict(x_test)` | scaled predictions |
+| 9 | `scaler.inverse_transform(...)` → plot real vs predicted | `plot_prediction` |
+| 10 | `mean_squared_error`, `np.sqrt`, `r2_score` | `mse`, `rmse`, `r2` |
+| 11 | `Response({...})` | JSON for React |
+
+**How to read the scores**
+
+* **MSE**: the average squared error, in dollars². Lower is better.
+* **RMSE**: the square root of MSE, in dollars: "the prediction is about this many dollars off on average".
+* **R²**: 1.0 is a perfect fit; 0 means no better than always guessing the average price.
+
+### 10.3 Request flow
+
+```
+Dashboard.jsx  handleSubmit()
+   ├─ setError(''), setLoading(true)
+   └─ axioInstance.post('/predict/', {ticker: 'GOOG'})        (token added automatically)
+        └─ Django: drf/urls.py → api/urls.py → StockPredictionAPIView.post()
+             ├─ Steps 1-2: validate, download   (empty → 404 {"error"} → catch → red text)
+             ├─ Steps 3-5: three charts → media/GOOG_plot.png, _100_dma.png, _200_dma.png
+             ├─ Steps 6-10: scale, load model, predict, chart 4, scores
+             └─ 200 {status, plot_img, plot_100_dma, plot_200_dma, plot_prediction, mse, rmse, r2}
+   ├─ VITE_BACKEND_ROOT + each plot path → setPlot / setMA100 / setMA200 / setPrediction
+   ├─ setMSE / setRMSE / setR2 → React redraws → <img> tags load the PNGs from /media/
+   finally → setLoading(false)
+```
+
+### 10.4 How the pieces were built (recipe to reuse)
+
+1. **Explore in a notebook first**. Get the data, plots and model working there, then copy only the needed lines into a view.
+2. **Serializer** for the input, even when nothing is saved: `serializers.Serializer` (not `ModelSerializer`) with plain fields.
+3. **APIView with `post()`**: validate, use `validated_data`, return `Response(dict, status=...)`. Send errors as `{"error": "..."}`, so React can always read `error.response.data.error`.
+4. **Images from the server**: `plt.switch_backend('AGG')`, draw, then a helper (`save_plot`) that calls `savefig()` into `MEDIA_ROOT`, `plt.close()`, and returns `MEDIA_URL + filename`.
+5. **Serve media in development**: `MEDIA_URL`/`MEDIA_ROOT` in settings, plus `+ static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)` in the root `urls.py`.
+6. **Use the model exactly as in training**: same window length (100), same scaling (0..1), then `inverse_transform` to get prices back.
+7. **React form pattern**: controlled input + `error` + `loading` state; `try` / `catch` / `finally`; `onSubmit` only on the `<form>`, so the request is not sent twice. Keep each result in its own state and render it only when it is set.
+
+### 10.5 Known issues in the prediction feature
+
+None of these has been changed in the code; each one is marked with a `NOTE` comment in the file.
+
+| Where | Issue | Suggestion |
+|---|---|---|
+| `api/views.py` Step 9 | **Bug:** the prediction chart is saved as `<TICKER>_200_dma.png`, the same name as chart 3. It overwrites chart 3, so the Dashboard shows the prediction twice and the 200-day chart never. | `plot_img_path = f'{ticker}_final_prediction.png'` |
+| `api/views.py` | Invalid input (e.g. no `ticker`) makes `post()` return `None`, so DRF answers **500** instead of 400. | Add `return Response(serializer.errors, status=status.HTTP_400_BAD_REQUEST)` at the end of `post()`. |
+| `api/views.py` | The model is loaded on every request, which is slow. | Load it once at the top of the file. |
+| `api/views.py` | The scaler is fitted on the test data (`fit_transform(final_df)`), as in the notebook. | Fine for a demo; for a fair score, fit on the training part and only `transform` the test part. |
+| `api/utils.py` | `media/` is git-ignored, so `savefig()` fails on a fresh clone. | `os.makedirs(settings.MEDIA_ROOT, exist_ok=True)` in `save_plot()`. |
+| `api/views.py` | No `permission_classes`, so anyone can call it. | `IsAuthenticated`. |
+| `api/views.py` | `datetime(now.year-10, now.month, now.day)` fails on 29 February. | `now - timedelta(days=3650)` or `pd.DateOffset(years=10)`. |
+| `api/views.py` | Chart titles and labels: `of{ticker}` has no space; chart 3 labels the 200-day line "100 DMA"; chart 4's title is copied from chart 3. `print(df)`, `render` and `os` are unused. | Fix the strings; remove the print and unused imports. |
+| `api/serializers.py` | The ticker becomes part of a file name; any text up to 20 characters is accepted. | `serializers.RegexField(r'^[A-Za-z0-9.\-]{1,20}$')`. |
+| `requirements.txt` | `yfinance`, `matplotlib`, `pandas`, `scikit-learn`, `tensorflow` are not pinned. | Add them with versions (`pip freeze`). |
+| `Dashboard.jsx` | Scores are shown with many decimals; `<img>` tags have no `alt` text. | `Number(mse).toFixed(2)`; add `alt`. |
+| Performance | Download, 4 charts and the model run during the request, so each click takes several seconds. | Fine for now; later, cache results per ticker per day. |
