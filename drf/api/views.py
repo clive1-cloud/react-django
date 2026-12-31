@@ -113,7 +113,7 @@ class StockPredictionAPIView(APIView):
             plt.switch_backend('AGG')
             plt.figure(figsize=(12, 5))           # width x height in inches
             plt.plot(df.Close, label='Closing Price')
-            plt.title(f'closing price of{ticker}')  # NOTE: missing space: 'of {ticker}'
+            plt.title(f'Closing price of {ticker}')
             plt.xlabel('Days')
             plt.ylabel(' price')
             plt.legend()
@@ -152,7 +152,7 @@ class StockPredictionAPIView(APIView):
             plt.figure(figsize=(12, 5))
             plt.plot(df.Close, label='Closing Price')
             plt.plot(ma100,'r', label='100 DMA ')        # red
-            plt.plot(ma200, 'b', label='100 DMA  ')      # blue. NOTE: label should be '200 DMA'
+            plt.plot(ma200, 'b', label='200 DMA')      # blue
             plt.title(f'200 days moving average of {ticker}')
             plt.xlabel('Days')
             plt.ylabel('price')
@@ -213,16 +213,12 @@ class StockPredictionAPIView(APIView):
             plt.figure(figsize=(12, 5))
             plt.plot(y_test, 'b',label='Original Price')       # blue = real
             plt.plot(y_predicted, 'g', label='predicted Price') # green = model
-            # NOTE: the title is copied from chart 3; it should say e.g.
-            # f'Final prediction for {ticker}'.
-            plt.title(f'200 days moving average of {ticker}')
+            plt.title(f'Actual vs predicted price of {ticker}')
             plt.xlabel('Days')
             plt.ylabel('price')
             plt.legend()
-            # NOTE (bug): this is the same file name as chart 3, so this chart
-            # overwrites GOOG_200_dma.png and the Dashboard shows the
-            # prediction twice. Use e.g. f'{ticker}_final_prediction.png'.
-            plot_img_path = f'{ticker}_200_dma.png'
+            # Each chart needs its own file name, or it overwrites another one.
+            plot_img_path = f'{ticker}_final_prediction.png'
             plot_prediction  = save_plot(plot_img_path)
 
 
